@@ -247,11 +247,9 @@ export function PracticeRunner({ questions }: { questions: QuestionWithGroup[] }
         Tip: press 1–5 to choose an answer · Enter to submit, then move to the next.
       </p>
 
-      {/* Floating calculator (Data Insights) */}
+      {/* Floating calculator (Data Insights) — self-positioning + draggable */}
       {isDI && showCalc && (
-        <div id="di-calculator" className="fixed bottom-4 right-4 z-50">
-          <Calculator />
-        </div>
+        <Calculator id="di-calculator" onClose={() => setShowCalc(false)} />
       )}
     </div>
   );

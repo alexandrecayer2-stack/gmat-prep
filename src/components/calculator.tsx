@@ -1,15 +1,23 @@
 'use client';
 
-import { useState } from 'react';
+import { useRef, useState } from 'react';
+import { GripHorizontal, X } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 // A basic four-function calculator, matching the on-screen calculator allowed on
 // the GMAT Data Insights section. Immediate-execution state machine (no eval).
-export function Calculator() {
+// Floats over the question and is draggable (like the real exam's calculator) so
+// it never traps the answer choices or the Submit button on small screens.
+export function Calculator({ id, onClose }: { id?: string; onClose?: () => void }) {
   const [display, setDisplay] = useState('0');
   const [stored, setStored] = useState<number | null>(null);
   const [op, setOp] = useState<string | null>(null);
   const [fresh, setFresh] = useState(true); // next digit starts a new entry
+
+  // Drag: `pos` is null until the user moves it (default = bottom-right via CSS).
+  const [pos, setPos] = useState<{ x: number; y: number } | null>(null);
+  const rootRef = useRef<HTMLDivElement>(null);
+  const dragOffset = useRef<{ dx: number; dy: number } | null>(null);
 
   const current = () => parseFloat(display);
 
@@ -90,9 +98,41 @@ export function Calculator() {
     } else if (k === 'Backspace') {
       e.preventDefault();
       backspace();
-    } else if (k === 'Escape') clearAll();
-    else return; // let Tab and others bubble normally
+    } else if (k === 'Escape') {
+      if (onClose) onClose();
+      else clearAll();
+    } else return; // let Tab and others bubble normally
     e.stopPropagation();
+  }
+
+  // ---- Drag handling (pointer events → works for mouse + touch) ----
+  function onHandleDown(e: React.PointerEvent) {
+    const rect = rootRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    dragOffset.current = { dx: e.clientX - rect.left, dy: e.clientY - rect.top };
+    try {
+      e.currentTarget.setPointerCapture(e.pointerId);
+    } catch {
+      /* pointer capture is best-effort */
+    }
+  }
+  function onHandleMove(e: React.PointerEvent) {
+    const off = dragOffset.current;
+    const el = rootRef.current;
+    if (!off || !el) return;
+    const w = el.offsetWidth;
+    const h = el.offsetHeight;
+    const x = Math.max(4, Math.min(e.clientX - off.dx, window.innerWidth - w - 4));
+    const y = Math.max(4, Math.min(e.clientY - off.dy, window.innerHeight - h - 4));
+    setPos({ x, y });
+  }
+  function onHandleUp(e: React.PointerEvent) {
+    dragOffset.current = null;
+    try {
+      e.currentTarget.releasePointerCapture(e.pointerId);
+    } catch {
+      /* no-op */
+    }
   }
 
   function formatResult(n: number): string {
@@ -132,12 +172,40 @@ export function Calculator() {
 
   return (
     <div
+      id={id}
+      ref={rootRef}
       role="group"
       aria-label="Calculator"
       tabIndex={0}
       onKeyDown={handleKey}
-      className="w-56 rounded-xl border border-border bg-card p-3 shadow-[var(--shadow-md)]"
+      style={pos ? { left: pos.x, top: pos.y } : undefined}
+      className={cn(
+        'fixed z-50 w-56 rounded-xl border border-border bg-card p-3 shadow-[var(--shadow-md)]',
+        !pos && 'bottom-4 right-4',
+      )}
     >
+      {/* Drag handle + close */}
+      <div
+        onPointerDown={onHandleDown}
+        onPointerMove={onHandleMove}
+        onPointerUp={onHandleUp}
+        className="mb-2 flex touch-none cursor-grab items-center gap-1.5 active:cursor-grabbing"
+      >
+        <GripHorizontal className="size-4 shrink-0 text-muted-foreground" aria-hidden="true" />
+        <span className="text-xs font-medium text-muted-foreground">Calculator</span>
+        {onClose && (
+          <button
+            type="button"
+            onClick={onClose}
+            onPointerDown={(e) => e.stopPropagation()}
+            aria-label="Close calculator"
+            className="ml-auto rounded p-0.5 text-muted-foreground transition-colors hover:bg-muted hover:text-foreground"
+          >
+            <X className="size-4" />
+          </button>
+        )}
+      </div>
+
       <div
         role="status"
         aria-live="polite"

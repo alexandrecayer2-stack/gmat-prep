@@ -156,8 +156,8 @@ function TwoPart({ question, selected, onChange, revealed }: AnswerInputsProps) 
         <thead className="bg-muted/60">
           <tr>
             {cols.map((c) => (
-              <th key={c.key} scope="col" className="w-28 px-3 py-2 text-center font-medium">
-                {c.label}
+              <th key={c.key} scope="col" className="w-20 px-3 py-2 text-center font-medium sm:w-28">
+                <InlineMarkdown>{c.label}</InlineMarkdown>
               </th>
             ))}
             <th scope="col" className="px-3 py-2 text-left font-medium">
