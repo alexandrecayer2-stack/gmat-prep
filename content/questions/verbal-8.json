@@ -662,7 +662,7 @@
     "section": "verbal",
     "type": "critical_reasoning",
     "topic": "boldface",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "A memo about parking policy states that **the first boldfaced statement** reports that the lot was full on only three weekdays last month. **The second boldfaced statement** concludes that the city should not build another garage yet. The boldfaced portions are best described as which of the following?",
     "choices": [
       {
@@ -709,7 +709,7 @@
     "section": "verbal",
     "type": "critical_reasoning",
     "topic": "flaw",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "A student says her class must have improved because its average score rose after she began studying with a new app. Which flaw is most clearly illustrated?",
     "choices": [
       {
@@ -850,7 +850,7 @@
     "section": "verbal",
     "type": "reading_comprehension",
     "topic": "main idea",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "groupId": "rc-b1",
     "stem": "Which option best states the main idea of the passage?",
     "choices": [
@@ -994,7 +994,7 @@
     "section": "verbal",
     "type": "reading_comprehension",
     "topic": "function_tone",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "groupId": "rc-b1",
     "stem": "The final sentence of the passage primarily serves to do which of the following?",
     "choices": [
@@ -1234,7 +1234,7 @@
     "section": "verbal",
     "type": "reading_comprehension",
     "topic": "main idea",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "groupId": "rc-b3",
     "stem": "Which option best states the main idea of the passage?",
     "choices": [

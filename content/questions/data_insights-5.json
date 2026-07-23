@@ -1,6 +1,6 @@
 [
   {
-    "id": "ds5-system", "section": "data_insights", "type": "data_sufficiency", "topic": "algebra", "difficulty": "medium",
+    "id": "ds5-system", "section": "data_insights", "type": "data_sufficiency", "topic": "algebra", "difficulty": "easy",
     "stem": "What is the value of $x$?\n(1) $x + y = 12$\n(2) $x - y = 4$",
     "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
@@ -401,7 +401,7 @@
     "estimatedTimeSeconds": 105
   },
   {
-    "id": "msr-fest-yesno", "section": "data_insights", "type": "multi_source_reasoning", "topic": "multi-source reasoning", "difficulty": "hard",
+    "id": "msr-fest-yesno", "section": "data_insights", "type": "multi_source_reasoning", "topic": "multi-source reasoning", "difficulty": "medium",
     "groupId": "msr-festival", "orderIndex": 3,
     "stem": "Based on the sources, select Yes for each statement that must be true and No otherwise.",
     "assets": { "dichotomous": { "labels": ["Yes", "No"] } },

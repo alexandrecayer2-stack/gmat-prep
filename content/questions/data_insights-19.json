@@ -366,7 +366,7 @@
   "section": "data_insights",
   "type": "table_analysis",
   "topic": "table analysis",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
   "assets": {
    "table": {

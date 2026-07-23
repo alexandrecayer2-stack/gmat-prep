@@ -142,7 +142,7 @@
     "section": "verbal",
     "type": "critical_reasoning",
     "topic": "inference",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "All public charging stations in the town are downtown. The town has at least one public charging station. Which statement can be inferred?",
     "choices": [
       {
@@ -928,7 +928,7 @@
     "section": "verbal",
     "type": "reading_comprehension",
     "topic": "inference",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "Which inference is best supported by the passage?",
     "choices": [
       {
@@ -976,7 +976,7 @@
     "section": "verbal",
     "type": "reading_comprehension",
     "topic": "function",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "stem": "What is the function of the passage's final sentence?",
     "choices": [
       {
@@ -1072,7 +1072,7 @@
     "section": "verbal",
     "type": "reading_comprehension",
     "topic": "detail",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "stem": "According to the passage, what has reduced accidental loss of fragile layers in some restorations?",
     "choices": [
       {
@@ -1168,7 +1168,7 @@
     "section": "verbal",
     "type": "reading_comprehension",
     "topic": "function",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "stem": "What is the function of the sentence, 'The technique does not replace judgment, because some spectral signatures overlap and can be misread'?",
     "choices": [
       {
@@ -1360,7 +1360,7 @@
     "section": "verbal",
     "type": "reading_comprehension",
     "topic": "function",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "stem": "What is the function of the final sentence, in which the authors argue that wind farms should be evaluated site by site?",
     "choices": [
       {

@@ -381,7 +381,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "coordinate geometry",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "What is the distance between the points $(1,-2)$ and $(7,6)$?",
     "choices": [
       {
@@ -852,7 +852,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "percents",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "A city had 1,600 residents last year and 1,840 residents this year. By what percent did the population increase?",
     "choices": [
       {
@@ -899,7 +899,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "fractions",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "If $\\frac{x}{y}=\\frac{4}{7}$ and $x+y=55$, what is $y$?",
     "choices": [
       {
@@ -1135,7 +1135,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "number properties",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "What is the greatest common divisor of 84 and 126?",
     "choices": [
       {
@@ -1182,7 +1182,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "exponents",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "What is the remainder when $5^4$ is divided by 6?",
     "choices": [
       {
@@ -1417,7 +1417,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "geometry",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "A triangle is similar to a triangle with side lengths 3, 4, and 5. If the scale factor from the smaller triangle to the larger triangle is 2, what is the perimeter of the larger triangle?",
     "choices": [
       {

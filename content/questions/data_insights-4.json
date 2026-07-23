@@ -230,7 +230,7 @@
     "section": "data_insights",
     "type": "table_analysis",
     "topic": "table analysis",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "stem": "The table shows five films with their production budget, box-office gross, and audience rating (all monetary figures in millions of dollars). You may sort the table. For each statement, select True or False.",
     "assets": {
       "table": {

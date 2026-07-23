@@ -188,7 +188,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "number properties",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "What is the remainder when $7^3+5$ is divided by 6?",
     "choices": [
       {
@@ -326,7 +326,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "coordinate geometry",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "What is the distance between the points $(2,1)$ and $(8,5)$?",
     "choices": [
       {
@@ -510,7 +510,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "exponents",
-    "difficulty": "easy",
+    "difficulty": "medium",
     "stem": "Simplify $2^6\\cdot 4^3$.",
     "choices": [
       {
@@ -832,7 +832,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "percents",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "A price increases from 80 to 92. By what percent did the price increase?",
     "choices": [
       {
@@ -1338,7 +1338,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "algebra",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "If $x+2y=14$ and $x-y=5$, what is the value of $x$?",
     "choices": [
       {

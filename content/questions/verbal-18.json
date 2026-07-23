@@ -56,7 +56,7 @@
   "section": "verbal",
   "type": "reading_comprehension",
   "topic": "inference",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "groupId": "rc-new-oss",
   "orderIndex": 3,
   "stem": "The passage suggests that a shared open-source codebase can benefit the firm that releases it because",

@@ -92,7 +92,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Prime reasoning with a modular argument",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 2,
     "stem": "If $p$ and $p^{2}+8$ are both prime numbers, what is the value of $p^{3}+4$?",
     "choices": [
@@ -224,7 +224,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Prime factorization of a factorial (Legendre) with a composite base",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 5,
     "stem": "What is the greatest integer $k$ for which $6^{k}$ is a divisor of $30!$ ?",
     "choices": [
@@ -620,7 +620,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Number Properties — combined congruences, counting solutions in a range",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 14,
     "stem": "How many integers $n$ with $1\\le n\\le 1000$ satisfy both $n\\equiv 2\\pmod 5$ and $n\\equiv 3\\pmod 7$?",
     "choices": [
@@ -928,7 +928,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Clever substitution / hidden branch",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 21,
     "stem": "What is the sum of all real solutions of the equation $(x^2 - x - 6)(x^2 - x - 4) = 24$?",
     "choices": [
@@ -1015,7 +1015,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Series / factorials",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 23,
     "stem": "What is the value of $\\dfrac{1}{2!}+\\dfrac{2}{3!}+\\dfrac{3}{4!}+\\dfrac{4}{5!}+\\dfrac{5}{6!}+\\dfrac{6}{7!}$ ?",
     "choices": [
@@ -1058,7 +1058,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Exponential growth",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 24,
     "stem": "A colony of algae increases its mass by $50\\%$ every week. At the start of a study the colony has a mass of $16$ grams. To the nearest gram, what will its mass be at the start of the $5$th week (that is, after $4$ weeks of growth)?",
     "choices": [
@@ -1189,7 +1189,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Work - fill/drain with mid-task change",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 27,
     "stem": "An empty tank has an inlet pipe that alone fills it in $6$ hours and a drain that alone empties a full tank in $9$ hours. Both the inlet and the drain are opened at the same time. After exactly $3$ hours, the drain is closed while the inlet continues. In total, how many hours after the inlet is first opened does the tank become full?",
     "choices": [
@@ -1233,7 +1233,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Rates - rate change with downtime",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 28,
     "stem": "A printer runs a $900$-page job. It prints at $18$ pages per minute until it jams; clearing the jam takes $5$ minutes during which nothing prints; it then prints the rest of the job at $24$ pages per minute. From start to finish the job takes $45$ minutes. How many pages were printed before the jam?",
     "choices": [
@@ -1277,7 +1277,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Work - combined fill with a constant leak",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 29,
     "stem": "Pump A alone fills a reservoir in $4$ hours and pump B alone fills it in $6$ hours. There is also a leak that, by itself, would drain a full reservoir in $12$ hours, and the leak is open the entire time. Starting from empty, pump A runs alone for the first hour; then pump B is switched on as well, both pumps running until the reservoir is full. In total, how many hours does it take to fill the reservoir?",
     "choices": [
@@ -1365,7 +1365,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Successive percent changes - base trap",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 31,
     "stem": "Last year Mara's rent equaled $60\\%$ of her annual salary, and she saved whatever was left after paying rent. This year her salary rose by $20\\%$ while her rent rose by $30\\%$. By approximately what percent did her annual savings change from last year to this year?",
     "choices": [
@@ -1452,7 +1452,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Ratio shift after removal and addition",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 33,
     "stem": "A vessel contains milk and water in the ratio $5:1$. After 12 liters of the mixture are drawn off and 12 liters of water are added, the milk-to-water ratio becomes $3:1$. How many liters of milk did the vessel originally contain?",
     "choices": [
@@ -1496,7 +1496,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Successive percent changes - common base",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 34,
     "stem": "A company's annual revenue in 2023 was $25\\%$ greater than its revenue in 2022. Its revenue in 2024 was $10\\%$ less than its revenue in 2022. By what percent did the company's revenue change from 2023 to 2024?",
     "choices": [
@@ -1539,7 +1539,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Compound interest - back out rate",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 35,
     "stem": "A principal is invested at a fixed annual rate of compound interest, compounded once per year. The investment grows to \\$6,400 at the end of 2 years and to \\$8,000 at the end of 3 years. How much interest, in dollars, does the investment earn during the 4th year alone?",
     "choices": [
@@ -1583,7 +1583,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Mixtures - repeated replacement count",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 36,
     "stem": "A 50-liter vessel is filled with pure spirit. Repeatedly, the same fixed volume of liquid is drawn off and the vessel is topped back up to 50 liters with water. After the first such operation the vessel is $80\\%$ spirit by volume. After how many operations in total will the vessel first contain less than $40\\%$ spirit by volume?",
     "choices": [
@@ -1671,7 +1671,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Probability — at-least via complement (dice)",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 38,
     "stem": "Three fair six-sided dice are rolled. What is the probability that at least two of the three dice show the same number?",
     "choices": [
@@ -2064,7 +2064,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Geometry: right triangle, altitude on hypotenuse, geometric mean",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 47,
     "stem": "In right triangle $ABC$, the right angle is at $C$. The altitude from $C$ meets the hypotenuse $AB$ at $H$, and $CH=12$. The two segments of the hypotenuse differ in length by $7$. What is the area of triangle $ABC$?",
     "choices": [
@@ -2152,7 +2152,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Geometry: 3D rectangular solid from face areas",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 49,
     "stem": "The three faces of a rectangular box that meet at one corner have areas $6$, $10$, and $15$. What is the volume of the box?",
     "choices": [
@@ -2240,7 +2240,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "Absolute value: integer solutions of a sum-of-distances inequality",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 51,
     "stem": "How many integer values of $x$ satisfy $|x-2|+|x+3|<9$ ?",
     "choices": [

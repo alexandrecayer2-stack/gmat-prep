@@ -80,7 +80,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "rates",
-    "difficulty": "medium",
+    "difficulty": "easy",
     "stem": "Two stations are $300$ miles apart. At the same moment, a train leaves each station traveling toward the other, one at $50$ miles per hour and the other at $70$ miles per hour. How many hours pass before the two trains meet?",
     "choices": [
       { "key": "A", "text": "$2$" },

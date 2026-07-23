@@ -126,7 +126,7 @@
     "estimatedTimeSeconds": 70
   },
   {
-    "id": "rc-pat-inference", "section": "verbal", "type": "reading_comprehension", "topic": "inference", "difficulty": "easy",
+    "id": "rc-pat-inference", "section": "verbal", "type": "reading_comprehension", "topic": "inference", "difficulty": "medium",
     "groupId": "rc-patents", "orderIndex": 3,
     "stem": "It can be inferred that, in a field where innovation is cumulative, a single patent holder",
     "choices": [
@@ -210,7 +210,7 @@
     "estimatedTimeSeconds": 70
   },
   {
-    "id": "rc-haw-inference", "section": "verbal", "type": "reading_comprehension", "topic": "inference", "difficulty": "easy",
+    "id": "rc-haw-inference", "section": "verbal", "type": "reading_comprehension", "topic": "inference", "difficulty": "medium",
     "groupId": "rc-hawthorne", "orderIndex": 3,
     "stem": "Recent reexaminations of the original data suggest that the productivity gains may have been caused mainly by",
     "choices": [

@@ -268,7 +268,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "combined work",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 6,
     "stem": "Machine X alone can complete a production run in $3$ hours and machine Y alone can complete the same run in $6$ hours. The two machines start the run together, but after exactly $1$ hour machine X jams and stops permanently; machine Y then continues alone until the run is finished. How many hours does the entire run take?",
     "choices": [
@@ -312,7 +312,7 @@
     "section": "quant",
     "type": "problem_solving",
     "topic": "percents",
-    "difficulty": "hard",
+    "difficulty": "medium",
     "orderIndex": 7,
     "stem": "A retailer first raises the price of an item by $25\\%$. The item does not sell, so the retailer then takes $20\\%$ off the new, higher price. To finish the season with a price that is $50\\%$ above the item's original price, by what percent must the retailer now increase the current price?",
     "choices": [

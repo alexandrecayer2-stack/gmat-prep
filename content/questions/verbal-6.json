@@ -188,7 +188,7 @@
   "section": "verbal",
   "type": "critical_reasoning",
   "topic": "paradox",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "stem": "A bookstore raised the price of its bestselling novel by 15 percent. Despite the higher price, the store's total revenue from that novel increased substantially in the month after the change.\n\nWhich of the following, if true, best helps to explain this result?",
   "choices": [
    {
@@ -786,7 +786,7 @@
   "section": "verbal",
   "type": "critical_reasoning",
   "topic": "inference",
-  "difficulty": "hard",
+  "difficulty": "medium",
   "stem": "The only trains that stop at Lindenville are local trains. All local trains that run on this line stop at both Lindenville and Oakdale. The 5:15 train does not stop at Oakdale.\n\nIf the statements above are true, which of the following must be true of the 5:15 train?",
   "choices": [
    {
@@ -1115,7 +1115,7 @@
   "section": "verbal",
   "type": "reading_comprehension",
   "topic": "inference",
-  "difficulty": "easy",
+  "difficulty": "medium",
   "stem": "The passage implies that membership in a guild was",
   "choices": [
    {
