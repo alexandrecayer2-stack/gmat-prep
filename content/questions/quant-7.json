@@ -343,7 +343,7 @@
       },
       {
         "key": "D",
-        "text": "sqrt(52)"
+        "text": "2sqrt(5)"
       },
       {
         "key": "E",
@@ -357,7 +357,7 @@
     "distractorRationale": {
       "A": "This is $\\sqrt{40}=2\\sqrt{10}$, from squaring the differences wrong; the legs are $6$ and $4$, giving $\\sqrt{36+16}=\\sqrt{52}=2\\sqrt{13}$.",
       "B": "This is $2\\sqrt{11}=\\sqrt{44}$, a near-miss; the correct sum is $36+16=52$, so the distance is $2\\sqrt{13}$.",
-      "D": "This is $\\sqrt{52}$, which equals the correct answer but left unsimplified; $\\sqrt{52}=2\\sqrt{13}$, so C is the simplified form.",
+      "D": "This is $\\sqrt{20}=2\\sqrt{5}$, from subtracting the squared legs ($36-16$) instead of adding them; the distance formula adds, giving $\\sqrt{36+16}=\\sqrt{52}=2\\sqrt{13}$.",
       "E": "This is $4\\sqrt{3}=\\sqrt{48}$, a near-miss; $\\sqrt{(8-2)^2+(5-1)^2}=\\sqrt{52}=2\\sqrt{13}$."
     },
     "explanation": "Use the distance formula: $\\sqrt{(8-2)^2+(5-1)^2}=\\sqrt{6^2+4^2}=\\sqrt{52}=2\\sqrt{13}$. The correct choice is C.",
