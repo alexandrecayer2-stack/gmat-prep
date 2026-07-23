@@ -490,7 +490,7 @@
     "topic": "Number Properties — units digit (power tower, exponent ≡ 0 mod period, with borrow)",
     "difficulty": "hard",
     "orderIndex": 11,
-    "stem": "What is the units digit of $2^{\\left(2^{10}\\right)} - 7^{\\left(7^{10}\\right)}$?",
+    "stem": "What is the units digit of $2^{\\left(2^{100}\\right)} - 7^{\\left(7^{10}\\right)}$?",
     "choices": [
       {
         "key": "A",
@@ -523,7 +523,7 @@
       "C": "$5$ does not arise from the units-digit arithmetic; $6$ minus $7$ with a borrow gives $16-7=9$.",
       "D": "$6$ is the units digit of $2^{(2^{10})}$ alone and ignores the subtraction; subtracting the $7$-ending term gives $9$."
     },
-    "explanation": "Units digits of powers of $2$ cycle $2,4,8,6$ with period $4$; the position is determined by the exponent mod $4$, where a residue of $0$ corresponds to the 4th entry ($6$), not to $2^0$. The exponent is $2^{10}=1024$, and $1024\\equiv 0\\pmod 4$, so $2^{(2^{10})}$ ends in $6$ — the key trap is writing $2^0=1$. For $7$: powers cycle $7,9,3,1$ with period $4$; the exponent is $7^{10}$, and $7\\equiv 3\\pmod 4$ with $3^{10}=(3^2)^5\\equiv 1^5=1\\pmod 4$, so $7^{10}\\equiv 1\\pmod 4$, giving $7^{(7^{10})}$ a units digit of $7^1=7$. Now subtract units digits: a number ending in $6$ minus a number ending in $7$. Since $6<7$, borrow: $16-7=9$. The units digit is $9$. Choice (D) $6$ ignores the subtraction; (B) $1$ uses the $2^0=1$ trap.",
+    "explanation": "Units digits of powers of $2$ cycle $2,4,8,6$ with period $4$; the position is determined by the exponent mod $4$, where a residue of $0$ corresponds to the 4th entry ($6$), not to $2^0$. The exponent is $2^{100}$, which is divisible by $4$, so $2^{(2^{100})}$ ends in $6$ — the key trap is writing $2^0=1$. For $7$: powers cycle $7,9,3,1$ with period $4$; the exponent is $7^{10}$, and $7\\equiv 3\\pmod 4$ with $3^{10}=(3^2)^5\\equiv 1^5=1\\pmod 4$, so $7^{10}\\equiv 1\\pmod 4$, giving $7^{(7^{10})}$ a units digit of $7^1=7$. Note $2^{(2^{100})}$ is far larger than $7^{(7^{10})}$, so the difference is positive. Now subtract units digits: a number ending in $6$ minus a number ending in $7$. Since $6<7$, borrow: $16-7=9$. The units digit is $9$. Choice (D) $6$ ignores the subtraction; (B) $1$ uses the $2^0=1$ trap.",
     "estimatedTimeSeconds": 150,
     "answerCheck": "num(text(answer)) === 9"
   },
