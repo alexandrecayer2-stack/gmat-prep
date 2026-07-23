@@ -218,7 +218,7 @@
       "D": "Statement (2) alone ($x>0$) does not guarantee $x<1$, so the statements are not each sufficient; only (1) is.",
       "E": "Statement (1), $x^2<1$, means $-1<x<1$, so $x<1$ is definitely true; the question is answerable from (1) alone."
     },
-    "explanation": "(1) gives $-1<x<1$, which is insufficient. (2) gives $x>0$, which is insufficient. Together, $0<x<1$, so yes, $x<1$.",
+    "explanation": "(1) $x^2<1$ means $-1<x<1$, so $x<1$ is always true — sufficient. (2) $x>0$ alone allows $x=0.5$ (yes) or $x=2$ (no) — insufficient. Statement (1) alone answers the question, so the answer is A.",
     "estimatedTimeSeconds": 100,
     "tags": [
       "inequalities"
