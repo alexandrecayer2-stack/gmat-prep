@@ -1,0 +1,210 @@
+[
+ {
+  "id": "rc-os-1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "medium",
+  "groupId": "rc-new-oss",
+  "orderIndex": 1,
+  "stem": "The primary purpose of the passage is to",
+  "choices": [
+   { "key": "A", "text": "warn companies that depending on open-source software exposes them to serious security risks" },
+   { "key": "B", "text": "explain why giving away software code can be commercially rational once the true source of value is identified" },
+   { "key": "C", "text": "trace the history of open-source projects from obscurity to dominance" },
+   { "key": "D", "text": "argue that open-source contributors deserve more financial support than they receive" },
+   { "key": "E", "text": "compare open-source software with proprietary software feature by feature" }
+  ],
+  "correctAnswer": { "format": "single", "value": "B" },
+  "distractorRationale": {
+   "A": "Security risk is one qualification the passage raises, not its central point, which is why releasing code can make business sense.",
+   "C": "The rise of open source is context in the opening, not the passage's purpose.",
+   "D": "Under-funded maintenance is noted as a tension, but the passage does not advocate for contributors' pay.",
+   "E": "The passage never runs a feature-by-feature comparison; it explains an economic logic."
+  },
+  "explanation": "The passage poses the paradox of giving code away, then resolves it by relocating value to expertise, assurance, and support — an explanation of why open source is commercially rational. That is its purpose.",
+  "estimatedTimeSeconds": 100
+ },
+ {
+  "id": "rc-os-2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "medium",
+  "groupId": "rc-new-oss",
+  "orderIndex": 2,
+  "stem": "According to the passage, for most software companies the scarce assets include which of the following?",
+  "choices": [
+   { "key": "A", "text": "Exclusive legal ownership of the source code" },
+   { "key": "B", "text": "The number of volunteer contributors a project attracts" },
+   { "key": "C", "text": "The physical servers on which the software runs" },
+   { "key": "D", "text": "The expertise to deploy the software and the assurance that it is secure and maintained" },
+   { "key": "E", "text": "The marketing budget devoted to promoting the software" }
+  ],
+  "correctAnswer": { "format": "single", "value": "D" },
+  "distractorRationale": {
+   "A": "The passage says the code itself is not the scarce asset, so exclusive ownership of it is precisely what is not scarce.",
+   "B": "Contributors are described as a benefit of releasing code, not as one of the scarce assets a firm sells.",
+   "C": "Servers are mentioned only as something open-source software runs, not as a scarce asset.",
+   "E": "Marketing budget is never cited among the scarce assets."
+  },
+  "explanation": "The passage lists the scarce assets as the expertise to deploy the software, the assurance that it is secure and maintained, and the speed of fixing problems — captured by D.",
+  "estimatedTimeSeconds": 90
+ },
+ {
+  "id": "rc-os-3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "hard",
+  "groupId": "rc-new-oss",
+  "orderIndex": 3,
+  "stem": "The passage suggests that a shared open-source codebase can benefit the firm that releases it because",
+  "choices": [
+   { "key": "A", "text": "once it becomes a de facto standard, competitors find it costly to displace" },
+   { "key": "B", "text": "it guarantees that the software will never contain security flaws" },
+   { "key": "C", "text": "it removes the firm's need to sell any related services" },
+   { "key": "D", "text": "volunteers will always fund the software's ongoing maintenance" },
+   { "key": "E", "text": "it prevents rival firms from reading or modifying the code" }
+  ],
+  "correctAnswer": { "format": "single", "value": "A" },
+  "distractorRationale": {
+   "B": "The passage warns the opposite — under-maintained libraries have caused security flaws — so no such guarantee exists.",
+   "C": "Releasing code is compatible with, and even supports, selling services; it does not remove that need.",
+   "D": "The passage cautions that volunteer projects can wither if maintenance goes unfunded, contradicting any guarantee.",
+   "E": "Open-source code is by definition readable and modifiable by anyone, including rivals."
+  },
+  "explanation": "The passage states that a shared codebase becomes a de facto standard that is expensive for rivals to displace — a competitive benefit to the releasing firm. A captures this.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "rc-os-4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "function",
+  "difficulty": "medium",
+  "groupId": "rc-new-oss",
+  "orderIndex": 4,
+  "stem": "The sentence noting that \"free software still carries costs, merely ones that are easy to ignore until they surface\" primarily serves to",
+  "choices": [
+   { "key": "A", "text": "reject the claim that open-source software has any economic value" },
+   { "key": "B", "text": "argue that companies should never rely on components they do not control" },
+   { "key": "C", "text": "prove that proprietary software is always safer than open-source software" },
+   { "key": "D", "text": "recommend a specific way to fund open-source maintenance" },
+   { "key": "E", "text": "qualify the passage's favorable account by acknowledging a real limitation" }
+  ],
+  "correctAnswer": { "format": "single", "value": "E" },
+  "distractorRationale": {
+   "A": "The passage affirms open source's value; the sentence tempers that view rather than denying it.",
+   "B": "It flags a risk of depending on uncontrolled components but does not issue a blanket prohibition.",
+   "C": "No general claim about proprietary software's safety is made or proven.",
+   "D": "The sentence identifies a cost; it does not propose a funding mechanism."
+  },
+  "explanation": "After several sentences on open source's advantages, this line concedes a genuine downside, balancing the account. Its function is to qualify the favorable case, which is E.",
+  "estimatedTimeSeconds": 100
+ },
+ {
+  "id": "rc-fg-1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "medium",
+  "groupId": "rc-new-forget",
+  "orderIndex": 1,
+  "stem": "Which of the following best expresses the main idea of the passage?",
+  "choices": [
+   { "key": "A", "text": "Individuals with near-perfect memory are healthier than those who forget normally." },
+   { "key": "B", "text": "Molecular research has finally explained every aspect of how memory works." },
+   { "key": "C", "text": "Forgetting is better understood as an active, adaptive process than as a simple failure of memory." },
+   { "key": "D", "text": "Digital archives and note-taking systems have made human memory obsolete." },
+   { "key": "E", "text": "The brain retains almost all of the information it acquires each day." }
+  ],
+  "correctAnswer": { "format": "single", "value": "C" },
+  "distractorRationale": {
+   "A": "The passage says the opposite — people with near-total recall find it exhausting, not beneficial.",
+   "B": "It reports supporting experiments but makes no claim that memory is now fully explained.",
+   "D": "Digital archives are mentioned as marketing a questionable ideal, not as replacing memory.",
+   "E": "The passage stresses that most acquired information is irrelevant and is discarded, not retained."
+  },
+  "explanation": "The passage reframes forgetting as an active, useful, adaptive process rather than a mere lapse — its central claim, captured by C.",
+  "estimatedTimeSeconds": 100
+ },
+ {
+  "id": "rc-fg-2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "medium",
+  "groupId": "rc-new-forget",
+  "orderIndex": 2,
+  "stem": "According to the passage, in people the memories that fade fastest are often those that",
+  "choices": [
+   { "key": "A", "text": "conflict with newer, more accurate information" },
+   { "key": "B", "text": "were formed during early childhood" },
+   { "key": "C", "text": "are associated with strong emotions" },
+   { "key": "D", "text": "have been deliberately written down" },
+   { "key": "E", "text": "concern where food or safe routes were located" }
+  ],
+  "correctAnswer": { "format": "single", "value": "A" },
+  "distractorRationale": {
+   "B": "The passage does not single out childhood memories as the fastest to fade.",
+   "C": "Emotional strength is never cited as the factor governing which memories fade fastest.",
+   "D": "Written records relate to the perfect-recall ideal, not to which memories decay quickest.",
+   "E": "Outdated food or route locations illustrate the benefit of flexibility, not the class of fastest-fading memories."
+  },
+  "explanation": "The passage states that the memories that fade fastest are often those that conflict with newer, more accurate information, as if the mind were updating. A matches directly.",
+  "estimatedTimeSeconds": 90
+ },
+ {
+  "id": "rc-fg-3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "hard",
+  "groupId": "rc-new-forget",
+  "orderIndex": 3,
+  "stem": "The passage implies that the ideal of perfect recall is questionable because",
+  "choices": [
+   { "key": "A", "text": "no technology can actually store that much information" },
+   { "key": "B", "text": "memory experts have proven it impossible for the brain to achieve" },
+   { "key": "C", "text": "retaining every detail would make people better at adapting to change" },
+   { "key": "D", "text": "forgetting outdated information is itself valuable for adapting to a changing world" },
+   { "key": "E", "text": "people who forget normally cannot learn new information" }
+  ],
+  "correctAnswer": { "format": "single", "value": "D" },
+  "distractorRationale": {
+   "A": "The passage's objection is about desirability, not storage capacity of technology.",
+   "B": "It cites people who do have near-perfect recall, so it does not claim the feat is impossible.",
+   "C": "The passage argues the reverse: clinging to every detail, including outdated rules, hinders adaptation.",
+   "E": "Normal forgetters are not said to be unable to learn; forgetting is presented as aiding, not blocking, updating."
+  },
+  "explanation": "The passage ties the value of forgetting to flexibility — letting go of outdated rules helps a creature cope with change — which is why total recall is not obviously desirable. D states that inference.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "rc-fg-4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "function",
+  "difficulty": "medium",
+  "groupId": "rc-new-forget",
+  "orderIndex": 4,
+  "stem": "The author mentions the rare individuals who \"remember nearly every day of their lives\" primarily in order to",
+  "choices": [
+   { "key": "A", "text": "prove that perfect recall can be taught through the right techniques" },
+   { "key": "B", "text": "provide evidence that near-total recall is burdensome rather than enviable" },
+   { "key": "C", "text": "identify the biological mechanism that erases memory traces" },
+   { "key": "D", "text": "show that forgetting is caused by a failure of attention" },
+   { "key": "E", "text": "argue that such individuals have a clear advantage in a changing world" }
+  ],
+  "correctAnswer": { "format": "single", "value": "B" },
+  "distractorRationale": {
+   "A": "These individuals are presented as naturally possessing recall, not as proof it can be taught.",
+   "C": "The molecular erasure mechanism is discussed separately; the example is about the experience of total recall.",
+   "D": "The example concerns the cost of remembering too much, not a failure of attention.",
+   "E": "The passage uses them to suggest the opposite — that total recall is exhausting, not advantageous."
+  },
+  "explanation": "The example is offered as evidence that remembering almost everything is exhausting rather than enviable, supporting the claim that total recall is not desirable. That is its function, as in B.",
+  "estimatedTimeSeconds": 95
+ }
+]
