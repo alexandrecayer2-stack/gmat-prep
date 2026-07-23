@@ -9,18 +9,36 @@
   "orderIndex": 1,
   "stem": "A subscriber on the Pro plan, billed monthly, uses 800 GB of storage in a month. What is that month's total charge, in dollars?",
   "choices": [
-   { "key": "A", "text": "20" },
-   { "key": "B", "text": "26" },
-   { "key": "C", "text": "6" },
-   { "key": "D", "text": "36" },
-   { "key": "E", "text": "29" }
+   {
+    "key": "A",
+    "text": "6"
+   },
+   {
+    "key": "B",
+    "text": "20"
+   },
+   {
+    "key": "C",
+    "text": "26"
+   },
+   {
+    "key": "D",
+    "text": "29"
+   },
+   {
+    "key": "E",
+    "text": "36"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "B" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
   "distractorRationale": {
-   "A": "This is only the base fee. Pro includes 500 GB, so 800 GB is $300$ GB over quota — $3$ full 100-GB blocks at $2$ each, i.e. $6$ of overage on top of the $20$ base.",
-   "C": "This is the overage alone. The monthly charge also includes the $20$ base fee, for $20+6=26$.",
-   "D": "This applies overage to all 800 GB ($8\\times 2=16$) instead of only the $300$ GB above the 500 GB quota. Only the excess is billed: $3\\times 2=6$, so $20+6=26$.",
-   "E": "This uses Basic's overage rate of $3$ per 100 GB ($3\\times 3=9$). Pro's rate is $2$, giving $3\\times 2=6$ and a total of $26$."
+   "A": "This is the overage alone. The monthly charge also includes the $20$ base fee, for $20+6=26$.",
+   "B": "This is only the base fee. Pro includes 500 GB, so 800 GB is $300$ GB over quota — $3$ full 100-GB blocks at $2$ each, i.e. $6$ of overage on top of the $20$ base.",
+   "D": "This uses Basic's overage rate of $3$ per 100 GB ($3\\times 3=9$). Pro's rate is $2$, giving $3\\times 2=6$ and a total of $26$.",
+   "E": "This applies overage to all 800 GB ($8\\times 2=16$) instead of only the $300$ GB above the 500 GB quota. Only the excess is billed: $3\\times 2=6$, so $20+6=26$."
   },
   "explanation": "Pro's base fee is $20$ and its quota is 500 GB. Usage of 800 GB is $300$ GB over quota, which is $3$ full 100-GB blocks. Pro's overage rate is $2$ per block, so overage is $3\\times 2=6$. Total $=20+6=26$.",
   "estimatedTimeSeconds": 150,
@@ -36,18 +54,36 @@
   "orderIndex": 2,
   "stem": "A Business subscriber pays annually and never exceeds the storage quota. What is the total amount paid for one year, in dollars?",
   "choices": [
-   { "key": "A", "text": "600" },
-   { "key": "B", "text": "500" },
-   { "key": "C", "text": "550" },
-   { "key": "D", "text": "480" },
-   { "key": "E", "text": "400" }
+   {
+    "key": "A",
+    "text": "400"
+   },
+   {
+    "key": "B",
+    "text": "480"
+   },
+   {
+    "key": "C",
+    "text": "500"
+   },
+   {
+    "key": "D",
+    "text": "550"
+   },
+   {
+    "key": "E",
+    "text": "600"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "B" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
   "distractorRationale": {
-   "A": "This charges all $12$ months at $50$. Annual billing charges for only $10$ months (two months free), so $10\\times 50=500$.",
-   "C": "This charges $11$ months. The terms give two free months, not one, so the count is $10$: $10\\times 50=500$.",
-   "D": "This discounts the monthly fee to $40$ and multiplies by $12$. The discount is instead two free months at the full $50$ fee: $10\\times 50=500$.",
-   "E": "This charges only $8$ months. Annual billing charges $10$ months: $10\\times 50=500$."
+   "A": "This charges only $8$ months. Annual billing charges $10$ months: $10\\times 50=500$.",
+   "B": "This discounts the monthly fee to $40$ and multiplies by $12$. The discount is instead two free months at the full $50$ fee: $10\\times 50=500$.",
+   "D": "This charges $11$ months. The terms give two free months, not one, so the count is $10$: $10\\times 50=500$.",
+   "E": "This charges all $12$ months at $50$. Annual billing charges for only $10$ months (two months free), so $10\\times 50=500$."
   },
   "explanation": "Annual billing charges for $10$ months instead of $12$ (two months free). With no overage, the year costs $10\\times 50=500$.",
   "estimatedTimeSeconds": 150,
@@ -63,13 +99,31 @@
   "orderIndex": 3,
   "stem": "A team needs 8 user seats and expects to use 2,300 GB per month. Billed monthly, what is the lowest possible total monthly cost, in dollars, on a single plan that can accommodate the team?",
   "choices": [
-   { "key": "A", "text": "20" },
-   { "key": "B", "text": "26" },
-   { "key": "C", "text": "50" },
-   { "key": "D", "text": "53" },
-   { "key": "E", "text": "56" }
+   {
+    "key": "A",
+    "text": "20"
+   },
+   {
+    "key": "B",
+    "text": "26"
+   },
+   {
+    "key": "C",
+    "text": "50"
+   },
+   {
+    "key": "D",
+    "text": "53"
+   },
+   {
+    "key": "E",
+    "text": "56"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "D" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
   "distractorRationale": {
    "A": "Pro is cheaper but supports at most $5$ seats, so it cannot host an 8-seat team. Only Business qualifies.",
    "B": "This is Pro's cost with overage, but Pro caps at $5$ seats and cannot host $8$. Business is required.",
@@ -90,18 +144,36 @@
   "orderIndex": 1,
   "stem": "A parcel weighing 8 kg is shipped to a Zone 2 destination, without insurance. What is the total charge, in dollars?",
   "choices": [
-   { "key": "A", "text": "38" },
-   { "key": "B", "text": "48" },
-   { "key": "C", "text": "20" },
-   { "key": "D", "text": "30" },
-   { "key": "E", "text": "43" }
+   {
+    "key": "A",
+    "text": "20"
+   },
+   {
+    "key": "B",
+    "text": "30"
+   },
+   {
+    "key": "C",
+    "text": "38"
+   },
+   {
+    "key": "D",
+    "text": "43"
+   },
+   {
+    "key": "E",
+    "text": "48"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
   "distractorRationale": {
-   "B": "This adds the $10$ heavy-parcel surcharge, but that applies only above $20$ kg; an 8-kg parcel does not incur it.",
-   "C": "This is the per-kilogram charge alone ($8\\times 2.5=20$) and omits the Zone 2 base fee of $18$.",
-   "D": "This uses the Zone 3 base fee of $30$. The Zone 2 base fee is $18$: $18+8\\times 2.5=38$.",
-   "E": "This adds the optional $5$ insurance, which was not selected."
+   "A": "This is the per-kilogram charge alone ($8\\times 2.5=20$) and omits the Zone 2 base fee of $18$.",
+   "B": "This uses the Zone 3 base fee of $30$. The Zone 2 base fee is $18$: $18+8\\times 2.5=38$.",
+   "D": "This adds the optional $5$ insurance, which was not selected.",
+   "E": "This adds the $10$ heavy-parcel surcharge, but that applies only above $20$ kg; an 8-kg parcel does not incur it."
   },
   "explanation": "Zone 2 charges a base fee of $18$ plus $2.5$ per kg. For 8 kg: $18+8\\times 2.5=18+20=38$. The parcel is under 20 kg (no surcharge) and uninsured.",
   "estimatedTimeSeconds": 150,
@@ -117,17 +189,35 @@
   "orderIndex": 2,
   "stem": "A 25 kg parcel is shipped to a Zone 1 destination with insurance selected. What is the total charge, in dollars?",
   "choices": [
-   { "key": "A", "text": "77" },
-   { "key": "B", "text": "67" },
-   { "key": "C", "text": "72" },
-   { "key": "D", "text": "62" },
-   { "key": "E", "text": "87" }
+   {
+    "key": "A",
+    "text": "62"
+   },
+   {
+    "key": "B",
+    "text": "67"
+   },
+   {
+    "key": "C",
+    "text": "72"
+   },
+   {
+    "key": "D",
+    "text": "77"
+   },
+   {
+    "key": "E",
+    "text": "87"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
   "distractorRationale": {
+   "A": "This omits both the surcharge and the insurance ($12+50=62$). Both apply here, giving $77$.",
    "B": "This omits the $10$ heavy-parcel surcharge; at $25$ kg (over $20$) it applies. Total $=12+50+10+5=77$.",
    "C": "This omits the $5$ insurance charge, which was selected. Total $=12+50+10+5=77$.",
-   "D": "This omits both the surcharge and the insurance ($12+50=62$). Both apply here, giving $77$.",
    "E": "This adds the $10$ surcharge twice. It applies once: $12+50+10+5=77$."
   },
   "explanation": "Zone 1: base $12$ plus $2$ per kg, so $12+25\\times 2=62$. The parcel exceeds $20$ kg, adding the $10$ surcharge, and insurance adds $5$: $62+10+5=77$.",
@@ -144,16 +234,34 @@
   "orderIndex": 3,
   "stem": "A 30 kg parcel is shipped to a Zone 3 destination, without insurance. What is the total charge, in dollars?",
   "choices": [
-   { "key": "A", "text": "160" },
-   { "key": "B", "text": "150" },
-   { "key": "C", "text": "120" },
-   { "key": "D", "text": "165" },
-   { "key": "E", "text": "170" }
+   {
+    "key": "A",
+    "text": "120"
+   },
+   {
+    "key": "B",
+    "text": "150"
+   },
+   {
+    "key": "C",
+    "text": "160"
+   },
+   {
+    "key": "D",
+    "text": "165"
+   },
+   {
+    "key": "E",
+    "text": "170"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
   "distractorRationale": {
+   "A": "This is the per-kilogram charge alone ($30\\times 4=120$) and omits the base fee and the surcharge.",
    "B": "This omits the $10$ heavy-parcel surcharge; at $30$ kg (over $20$) it applies: $30+120+10=160$.",
-   "C": "This is the per-kilogram charge alone ($30\\times 4=120$) and omits the base fee and the surcharge.",
    "D": "This adds the $5$ insurance, which was not selected: the correct total is $160$.",
    "E": "This adds the $10$ surcharge twice ($30+120+10+10$). It applies once, giving $160$."
   },
@@ -171,16 +279,34 @@
   "orderIndex": 1,
   "stem": "A non-member registers for a Standard pass on April 5 and attends 5 workshops. What is the total cost, in dollars?",
   "choices": [
-   { "key": "A", "text": "250" },
-   { "key": "B", "text": "150" },
-   { "key": "C", "text": "200" },
-   { "key": "D", "text": "275" },
-   { "key": "E", "text": "300" }
+   {
+    "key": "A",
+    "text": "150"
+   },
+   {
+    "key": "B",
+    "text": "200"
+   },
+   {
+    "key": "C",
+    "text": "250"
+   },
+   {
+    "key": "D",
+    "text": "275"
+   },
+   {
+    "key": "E",
+    "text": "300"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
   "distractorRationale": {
-   "B": "This is the early-bird price only. April 5 is past the March 31 cutoff, so the regular price applies, and it ignores the extra-workshop fees.",
-   "C": "This is the regular pass price with no workshop fees. The pass includes $3$ credits; $2$ of the $5$ workshops are extra, adding $2\\times 25=50$.",
+   "A": "This is the early-bird price only. April 5 is past the March 31 cutoff, so the regular price applies, and it ignores the extra-workshop fees.",
+   "B": "This is the regular pass price with no workshop fees. The pass includes $3$ credits; $2$ of the $5$ workshops are extra, adding $2\\times 25=50$.",
    "D": "This charges for $3$ extra workshops. Standard includes $3$ credits, so only $5-3=2$ are extra: $200+2\\times 25=250$.",
    "E": "This charges $4$ extra workshops, as if only $1$ were included. Standard includes $3$: $200+2\\times 25=250$."
   },
@@ -198,18 +324,36 @@
   "orderIndex": 2,
   "stem": "An association member registers for a Premium pass on March 10 and attends 6 workshops. What is the total cost, in dollars?",
   "choices": [
-   { "key": "A", "text": "270" },
-   { "key": "B", "text": "300" },
-   { "key": "C", "text": "342" },
-   { "key": "D", "text": "380" },
-   { "key": "E", "text": "295" }
+   {
+    "key": "A",
+    "text": "270"
+   },
+   {
+    "key": "B",
+    "text": "295"
+   },
+   {
+    "key": "C",
+    "text": "300"
+   },
+   {
+    "key": "D",
+    "text": "342"
+   },
+   {
+    "key": "E",
+    "text": "380"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
   "distractorRationale": {
-   "B": "This omits the 10% member discount. The early-bird Premium price is $300$; a member pays $300\\times 0.9=270$.",
-   "C": "This discounts the regular price ($380\\times 0.9=342$). March 10 qualifies for the early-bird price of $300$, so the member pays $270$.",
-   "D": "This is the regular price with no discount. The early-bird price applies and the member discount reduces it to $270$.",
-   "E": "This adds one workshop fee. Premium includes $6$ credits, and $6$ workshops are attended, so nothing is extra: $270$."
+   "B": "This adds one workshop fee. Premium includes $6$ credits, and $6$ workshops are attended, so nothing is extra: $270$.",
+   "C": "This omits the 10% member discount. The early-bird Premium price is $300$; a member pays $300\\times 0.9=270$.",
+   "D": "This discounts the regular price ($380\\times 0.9=342$). March 10 qualifies for the early-bird price of $300$, so the member pays $270$.",
+   "E": "This is the regular price with no discount. The early-bird price applies and the member discount reduces it to $270$."
   },
   "explanation": "March 10 is on or before March 31, so the early-bird Premium price of $300$ applies. The member discount takes 10% off the pass: $300\\times 0.9=270$. All $6$ workshops fall within the $6$ included credits, so there is no workshop fee.",
   "estimatedTimeSeconds": 180,
@@ -225,18 +369,36 @@
   "orderIndex": 3,
   "stem": "A non-member registers for a Student pass on April 20 and attends 4 workshops. What is the total cost, in dollars?",
   "choices": [
-   { "key": "A", "text": "165" },
-   { "key": "B", "text": "135" },
-   { "key": "C", "text": "90" },
-   { "key": "D", "text": "190" },
-   { "key": "E", "text": "115" }
+   {
+    "key": "A",
+    "text": "90"
+   },
+   {
+    "key": "B",
+    "text": "115"
+   },
+   {
+    "key": "C",
+    "text": "135"
+   },
+   {
+    "key": "D",
+    "text": "165"
+   },
+   {
+    "key": "E",
+    "text": "190"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
   "distractorRationale": {
-   "B": "This uses the early-bird price ($60+3\\times 25=135$). April 20 is past March 31, so the regular price of $90$ applies.",
-   "C": "This is the pass price only. Student includes $1$ credit, so $3$ of the $4$ workshops are extra: $90+3\\times 25=165$.",
-   "D": "This charges all $4$ workshops as extra ($90+4\\times 25=190$). One is covered by the included credit, leaving $3$ extra.",
-   "E": "This charges only $1$ extra workshop. With $1$ credit included and $4$ attended, $3$ are extra: $90+3\\times 25=165$."
+   "A": "This is the pass price only. Student includes $1$ credit, so $3$ of the $4$ workshops are extra: $90+3\\times 25=165$.",
+   "B": "This charges only $1$ extra workshop. With $1$ credit included and $4$ attended, $3$ are extra: $90+3\\times 25=165$.",
+   "C": "This uses the early-bird price ($60+3\\times 25=135$). April 20 is past March 31, so the regular price of $90$ applies.",
+   "E": "This charges all $4$ workshops as extra ($90+4\\times 25=190$). One is covered by the included credit, leaving $3$ extra."
   },
   "explanation": "April 20 is after March 31, so the regular Student price of $90$ applies. The pass includes $1$ workshop credit, so $3$ of the $4$ workshops are extra at $25$ each: $90+3\\times 25=165$.",
   "estimatedTimeSeconds": 150,
@@ -252,18 +414,36 @@
   "orderIndex": 1,
   "stem": "In July, what is the household's net payment from the grid, in dollars? (A positive number means the household is paid.)",
   "choices": [
-   { "key": "A", "text": "15" },
-   { "key": "B", "text": "37.5" },
-   { "key": "C", "text": "45" },
-   { "key": "D", "text": "30" },
-   { "key": "E", "text": "22.5" }
+   {
+    "key": "A",
+    "text": "15"
+   },
+   {
+    "key": "B",
+    "text": "22.5"
+   },
+   {
+    "key": "C",
+    "text": "30"
+   },
+   {
+    "key": "D",
+    "text": "37.5"
+   },
+   {
+    "key": "E",
+    "text": "45"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
   "distractorRationale": {
-   "B": "This prices the surplus at the $0.25$ buy rate ($150\\times 0.25=37.5$). Exports earn the $0.10$ feed-in rate: $150\\times 0.10=15$.",
-   "C": "This pays the feed-in rate on all $450$ kWh generated. Only the $150$ kWh exported above consumption earns it: $150\\times 0.10=15$.",
-   "D": "This applies the feed-in rate to the $300$ kWh consumed. Payment is earned only on the exported surplus of $150$ kWh.",
-   "E": "This uses a $0.15$ rate ($150\\times 0.15$). The feed-in rate is $0.10$, giving $15$."
+   "B": "This uses a $0.15$ rate ($150\\times 0.15$). The feed-in rate is $0.10$, giving $15$.",
+   "C": "This applies the feed-in rate to the $300$ kWh consumed. Payment is earned only on the exported surplus of $150$ kWh.",
+   "D": "This prices the surplus at the $0.25$ buy rate ($150\\times 0.25=37.5$). Exports earn the $0.10$ feed-in rate: $150\\times 0.10=15$.",
+   "E": "This pays the feed-in rate on all $450$ kWh generated. Only the $150$ kWh exported above consumption earns it: $150\\times 0.10=15$."
   },
   "explanation": "July generation is $450$ kWh against $300$ kWh consumed, so $150$ kWh is exported. Exports earn $0.10$ per kWh: $150\\times 0.10=15$.",
   "estimatedTimeSeconds": 150,
@@ -279,18 +459,36 @@
   "orderIndex": 2,
   "stem": "In January, what amount does the household owe the grid, in dollars?",
   "choices": [
-   { "key": "A", "text": "20" },
-   { "key": "B", "text": "8" },
-   { "key": "C", "text": "75" },
-   { "key": "D", "text": "55" },
-   { "key": "E", "text": "30" }
+   {
+    "key": "A",
+    "text": "8"
+   },
+   {
+    "key": "B",
+    "text": "20"
+   },
+   {
+    "key": "C",
+    "text": "30"
+   },
+   {
+    "key": "D",
+    "text": "55"
+   },
+   {
+    "key": "E",
+    "text": "75"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
   "distractorRationale": {
-   "B": "This uses the $0.10$ feed-in rate on the $80$ kWh shortfall. Purchases are billed at $0.25$: $80\\times 0.25=20$.",
-   "C": "This buys all $300$ kWh consumed at $0.25$, ignoring the household's own $220$ kWh of generation. Only the $80$ kWh shortfall is purchased.",
+   "A": "This uses the $0.10$ feed-in rate on the $80$ kWh shortfall. Purchases are billed at $0.25$: $80\\times 0.25=20$.",
+   "C": "This applies the $0.10$ rate to the $300$ kWh consumed. The billed quantity is the $80$ kWh shortfall at $0.25$, i.e. $20$.",
    "D": "This charges the $220$ kWh generated at $0.25$. Generation is used first; only the $80$ kWh shortfall is bought.",
-   "E": "This applies the $0.10$ rate to the $300$ kWh consumed. The billed quantity is the $80$ kWh shortfall at $0.25$, i.e. $20$."
+   "E": "This buys all $300$ kWh consumed at $0.25$, ignoring the household's own $220$ kWh of generation. Only the $80$ kWh shortfall is purchased."
   },
   "explanation": "January generation is $220$ kWh against $300$ kWh consumed, a shortfall of $80$ kWh, purchased at $0.25$ per kWh: $80\\times 0.25=20$.",
   "estimatedTimeSeconds": 150,
@@ -306,18 +504,36 @@
   "orderIndex": 3,
   "stem": "Across all four listed months, what is the household's total feed-in payment earned, in dollars? (Ignore amounts owed for grid purchases.)",
   "choices": [
-   { "key": "A", "text": "21" },
-   { "key": "B", "text": "51" },
-   { "key": "C", "text": "15" },
-   { "key": "D", "text": "6" },
-   { "key": "E", "text": "30" }
+   {
+    "key": "A",
+    "text": "6"
+   },
+   {
+    "key": "B",
+    "text": "15"
+   },
+   {
+    "key": "C",
+    "text": "21"
+   },
+   {
+    "key": "D",
+    "text": "30"
+   },
+   {
+    "key": "E",
+    "text": "51"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
   "distractorRationale": {
-   "B": "This treats October's $300$ kWh as exported ($+30$). October generation equals consumption, so nothing is exported: total is $6+15=21$.",
-   "C": "This counts only July ($150\\times 0.10=15$). April also exports $60$ kWh, adding $6$.",
-   "D": "This counts only April ($60\\times 0.10=6$). July also exports $150$ kWh, adding $15$.",
-   "E": "This counts only October, treating its $300$ kWh as an export. October exports nothing; April and July give $6+15=21$."
+   "A": "This counts only April ($60\\times 0.10=6$). July also exports $150$ kWh, adding $15$.",
+   "B": "This counts only July ($150\\times 0.10=15$). April also exports $60$ kWh, adding $6$.",
+   "D": "This counts only October, treating its $300$ kWh as an export. October exports nothing; April and July give $6+15=21$.",
+   "E": "This treats October's $300$ kWh as exported ($+30$). October generation equals consumption, so nothing is exported: total is $6+15=21$."
   },
   "explanation": "Exports occur only when generation exceeds $300$ kWh: April exports $60$ kWh ($=6$) and July exports $150$ kWh ($=15$). October equals consumption ($0$) and January is a net importer ($0$). Total feed-in $=6+15=21$.",
   "estimatedTimeSeconds": 180,
@@ -333,18 +549,36 @@
   "orderIndex": 1,
   "stem": "A researcher submits a Travel expense of 3,500 dollars, with all required approvals in place. How much is reimbursed for Travel, in dollars?",
   "choices": [
-   { "key": "A", "text": "3000" },
-   { "key": "B", "text": "3500" },
-   { "key": "C", "text": "500" },
-   { "key": "D", "text": "2500" },
-   { "key": "E", "text": "0" }
+   {
+    "key": "A",
+    "text": "0"
+   },
+   {
+    "key": "B",
+    "text": "500"
+   },
+   {
+    "key": "C",
+    "text": "2500"
+   },
+   {
+    "key": "D",
+    "text": "3000"
+   },
+   {
+    "key": "E",
+    "text": "3500"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
   "distractorRationale": {
-   "B": "This reimburses the full request, but it exceeds the $3000$ Travel cap; reimbursement is limited to the cap.",
-   "C": "This is the amount denied ($3500-3000$), not the amount reimbursed.",
-   "D": "This uses the Materials cap of $2500$. The Travel cap is $3000$.",
-   "E": "Travel does not require pre-approval; only Equipment does. Travel is reimbursed up to its $3000$ cap."
+   "A": "Travel does not require pre-approval; only Equipment does. Travel is reimbursed up to its $3000$ cap.",
+   "B": "This is the amount denied ($3500-3000$), not the amount reimbursed.",
+   "C": "This uses the Materials cap of $2500$. The Travel cap is $3000$.",
+   "E": "This reimburses the full request, but it exceeds the $3000$ Travel cap; reimbursement is limited to the cap."
   },
   "explanation": "The Travel cap is $3000$. A request of $3500$ is reimbursed only up to the cap, so $3000$. (Pre-approval matters only for Equipment.)",
   "estimatedTimeSeconds": 135,
@@ -360,18 +594,36 @@
   "orderIndex": 2,
   "stem": "A researcher submits an Equipment expense of 3,800 dollars but did not obtain prior written approval. How much is reimbursed for Equipment, in dollars?",
   "choices": [
-   { "key": "A", "text": "0" },
-   { "key": "B", "text": "3800" },
-   { "key": "C", "text": "4000" },
-   { "key": "D", "text": "200" },
-   { "key": "E", "text": "1900" }
+   {
+    "key": "A",
+    "text": "0"
+   },
+   {
+    "key": "B",
+    "text": "200"
+   },
+   {
+    "key": "C",
+    "text": "1900"
+   },
+   {
+    "key": "D",
+    "text": "3800"
+   },
+   {
+    "key": "E",
+    "text": "4000"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
   "distractorRationale": {
-   "B": "Equipment without prior written approval is reimbursed at zero, regardless of the amount.",
-   "C": "This is the Equipment cap, but the cap is irrelevant without the required pre-approval — reimbursement is zero.",
-   "D": "This is the headroom under the cap ($4000-3800$), which is not how reimbursement works; without approval it is zero.",
-   "E": "There is no half-reimbursement rule. Missing pre-approval makes Equipment reimbursement zero."
+   "B": "This is the headroom under the cap ($4000-3800$), which is not how reimbursement works; without approval it is zero.",
+   "C": "There is no half-reimbursement rule. Missing pre-approval makes Equipment reimbursement zero.",
+   "D": "Equipment without prior written approval is reimbursed at zero, regardless of the amount.",
+   "E": "This is the Equipment cap, but the cap is irrelevant without the required pre-approval — reimbursement is zero."
   },
   "explanation": "Equipment requires prior written approval. Without it, the expense is reimbursed at zero regardless of the $4000$ cap.",
   "estimatedTimeSeconds": 135,
@@ -387,17 +639,35 @@
   "orderIndex": 3,
   "stem": "A researcher submits Travel 2,000, Equipment 4,500 (with prior approval), Materials 2,800, and Publication 1,000, all in dollars. What is the total reimbursement, in dollars?",
   "choices": [
-   { "key": "A", "text": "9500" },
-   { "key": "B", "text": "10300" },
-   { "key": "C", "text": "9800" },
-   { "key": "D", "text": "10000" },
-   { "key": "E", "text": "11000" }
+   {
+    "key": "A",
+    "text": "9500"
+   },
+   {
+    "key": "B",
+    "text": "9800"
+   },
+   {
+    "key": "C",
+    "text": "10000"
+   },
+   {
+    "key": "D",
+    "text": "10300"
+   },
+   {
+    "key": "E",
+    "text": "11000"
+   }
   ],
-  "correctAnswer": { "format": "single", "value": "A" },
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
   "distractorRationale": {
-   "B": "This sums the raw requests ($2000+4500+2800+1000$) without applying the Equipment and Materials caps.",
-   "C": "This caps Equipment to $4000$ but leaves Materials uncapped at $2800$. Materials is capped at $2500$: total $9500$.",
-   "D": "This caps Materials but leaves Equipment uncapped at $4500$ (or hits the ceiling). Both caps apply, giving $9500$, which is under the ceiling.",
+   "B": "This caps Equipment to $4000$ but leaves Materials uncapped at $2800$. Materials is capped at $2500$: total $9500$.",
+   "C": "This caps Materials but leaves Equipment uncapped at $4500$ (or hits the ceiling). Both caps apply, giving $9500$, which is under the ceiling.",
+   "D": "This sums the raw requests ($2000+4500+2800+1000$) without applying the Equipment and Materials caps.",
    "E": "This reimburses each category at its full cap ($3000+4000+2500+1500$), ignoring the smaller actual requests for Travel and Publication."
   },
   "explanation": "Apply each cap: Travel $2000$ (under $3000$), Equipment $\\min(4500,4000)=4000$, Materials $\\min(2800,2500)=2500$, Publication $1000$ (under $1500$). Sum $=2000+4000+2500+1000=9500$, which is below the $10000$ ceiling.",
