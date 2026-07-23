@@ -1,1424 +1,1424 @@
 [
-  {
-    "id": "qc-cr-01",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "assumption",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A city council notes that bicycle traffic rose after new lanes were painted on several streets. It concludes that repainting all old lanes will significantly reduce car congestion next year.\n\nWhich of the following is an assumption on which the council's conclusion depends?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Bike use rises whenever lanes are repainted."
-      },
-      {
-        "key": "B",
-        "text": "Most new cyclists previously drove cars on the same streets."
-      },
-      {
-        "key": "C",
-        "text": "Congestion is caused only by cars, not by trucks."
-      },
-      {
-        "key": "D",
-        "text": "The city can repaint lanes without changing traffic signals."
-      },
-      {
-        "key": "E",
-        "text": "Car congestion has been falling for several years already."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Restates the observed correlation as a general rule, but the conclusion is about reducing car congestion, not just raising bike use; the gap that must be bridged is whether new cyclists are former drivers.",
-      "C": "Whether trucks cause congestion is irrelevant; the argument needs the assumption that cyclists are coming out of cars, which is what B supplies.",
-      "D": "A logistical detail about signals; the conclusion about cutting car traffic depends on where the new cyclists come from, not on signal timing.",
-      "E": "A pre-existing downward trend would actually undermine the claim that repainting causes the reduction; the required assumption is that cyclists are former drivers (B)."
-    },
-    "explanation": "The correct answer is B. Most new cyclists previously drove cars on the same streets.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "assumption"
-    ]
+ {
+  "id": "qc-cr-01",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "assumption",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A city council notes that bicycle traffic rose after new lanes were painted on several streets. It concludes that repainting all old lanes will significantly reduce car congestion next year.\n\nWhich of the following is an assumption on which the council's conclusion depends?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Bike use rises whenever lanes are repainted."
+   },
+   {
+    "key": "B",
+    "text": "Most new cyclists previously drove cars on the same streets."
+   },
+   {
+    "key": "C",
+    "text": "Congestion is caused only by cars, not by trucks."
+   },
+   {
+    "key": "D",
+    "text": "The city can repaint lanes without changing traffic signals."
+   },
+   {
+    "key": "E",
+    "text": "Car congestion has been falling for several years already."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
   },
-  {
-    "id": "qc-cr-02",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "weaken",
-    "difficulty": "easy",
-    "orderIndex": 0,
-    "stem": "A bakery says that switching to a smaller oven will reduce monthly energy costs because the smaller oven consumes less power per hour.\n\nWhich of the following, if true, most weakens the bakery's reasoning?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The smaller oven consumes even less power per hour than the bakery had expected."
-      },
-      {
-        "key": "B",
-        "text": "The bakery will need to run the smaller oven for many more hours to meet demand."
-      },
-      {
-        "key": "C",
-        "text": "The smaller oven uses the same type of electricity as the current oven."
-      },
-      {
-        "key": "D",
-        "text": "The smaller oven heats up more quickly than the current oven does."
-      },
-      {
-        "key": "E",
-        "text": "The current oven is rarely run at its full capacity."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Strengthens the bakery's case rather than weakening it; lower power per hour only helps. The weakener is that total hours rise, so total energy may not fall (B).",
-      "C": "Same type of electricity is irrelevant to total cost; the flaw is that per-hour savings can be erased by running the oven far longer (B).",
-      "D": "Faster heat-up slightly helps the bakery, not hurts it; the argument is undermined only by the increase in total run time (B).",
-      "E": "If the current oven is rarely run at full capacity, that does not show the smaller oven costs more; the weakener is the need for many more run hours (B)."
-    },
-    "explanation": "The correct answer is B. The bakery will need to run the smaller oven for many more hours to meet demand.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "weaken"
-    ]
+  "distractorRationale": {
+   "A": "Restates the observed correlation as a general rule, but the conclusion is about reducing car congestion, not just raising bike use; the gap that must be bridged is whether new cyclists are former drivers.",
+   "C": "Whether trucks cause congestion is irrelevant; the argument needs the assumption that cyclists are coming out of cars, which is what B supplies.",
+   "D": "A logistical detail about signals; the conclusion about cutting car traffic depends on where the new cyclists come from, not on signal timing.",
+   "E": "A pre-existing downward trend would actually undermine the claim that repainting causes the reduction; the required assumption is that cyclists are former drivers (B)."
   },
-  {
-    "id": "qc-cr-03",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "strengthen",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A hospital introduced a new triage checklist and found that average wait times in the emergency room fell during the next month.\n\nWhich of the following, if true, most strengthens the hospital's conclusion that the checklist caused the reduction?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The emergency room was renovated at the same time."
-      },
-      {
-        "key": "B",
-        "text": "The number of patients was higher than usual during the month."
-      },
-      {
-        "key": "C",
-        "text": "Other nearby hospitals did not change their triage procedures during the month."
-      },
-      {
-        "key": "D",
-        "text": "Some staff members preferred the old checklist."
-      },
-      {
-        "key": "E",
-        "text": "The hospital also increased its parking capacity."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "A simultaneous renovation introduces an alternative cause for the shorter waits, which weakens rather than strengthens the checklist claim.",
-      "C": "That other hospitals kept their procedures says nothing about whether their wait times also fell, so it establishes no comparison that would isolate the checklist's effect.",
-      "D": "Staff preference for the old checklist is irrelevant to whether the new one caused shorter waits.",
-      "E": "Parking capacity has nothing to do with in-ER wait times."
-    },
-    "explanation": "To support the causal claim, B shows the wait-time drop occurred even though patient volume was higher than usual — ruling out 'fewer patients' as the cause and showing the improvement held up against a headwind. (C notes only that other hospitals kept their procedures; without their wait-time outcomes it establishes no comparison.)",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "strengthen"
-    ]
+  "explanation": "The correct answer is B. Most new cyclists previously drove cars on the same streets.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "assumption"
+  ]
+ },
+ {
+  "id": "qc-cr-02",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "weaken",
+  "difficulty": "easy",
+  "orderIndex": 0,
+  "stem": "A bakery says that switching to a smaller oven will reduce monthly energy costs because the smaller oven consumes less power per hour.\n\nWhich of the following, if true, most weakens the bakery's reasoning?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The smaller oven consumes even less power per hour than the bakery had expected."
+   },
+   {
+    "key": "B",
+    "text": "The smaller oven uses the same type of electricity as the current oven."
+   },
+   {
+    "key": "C",
+    "text": "The smaller oven heats up more quickly than the current oven does."
+   },
+   {
+    "key": "D",
+    "text": "The bakery will need to run the smaller oven for many more hours to meet demand."
+   },
+   {
+    "key": "E",
+    "text": "The current oven is rarely run at its full capacity."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
   },
-  {
-    "id": "qc-cr-04",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "inference",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "In a survey, nearly all students who attended the optional review session later passed the exam, but many students who skipped the session also passed.\n\nWhich of the following can be properly inferred?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Students who attended the session were more likely to pass than those who skipped it."
-      },
-      {
-        "key": "B",
-        "text": "Attending the session was the most effective way for a student to prepare for the exam."
-      },
-      {
-        "key": "C",
-        "text": "Attending the session may have helped some students, but it was not necessary for passing."
-      },
-      {
-        "key": "D",
-        "text": "Most students who passed the exam had attended the review session."
-      },
-      {
-        "key": "E",
-        "text": "Attending the session was enough, by itself, to guarantee that a student would pass."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "C"
-    },
-    "distractorRationale": {
-      "A": "Tempting, but the premise gives raw counts, not rates, so we cannot conclude attendees were more likely to pass; we can only infer the session was not necessary (C).",
-      "B": "Goes too far: nothing compares the session to other prep methods, so 'most effective' is unsupported. The valid inference is that it was not required (C).",
-      "D": "Cannot be inferred because many skippers also passed; the numbers do not establish that most passers attended. The safe inference is non-necessity (C).",
-      "E": "Overstates the evidence as a guarantee; near-certainty for attendees is not the same as sufficiency. The supported claim is only that the session was not necessary (C)."
-    },
-    "explanation": "The correct answer is C. Attending the session may have helped some students, but it was not necessary for passing.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "inference"
-    ]
+  "distractorRationale": {
+   "A": "Strengthens the bakery's case rather than weakening it; lower power per hour only helps. The weakener is that total hours rise, so total energy may not fall (D).",
+   "B": "Same type of electricity is irrelevant to total cost; the flaw is that per-hour savings can be erased by running the oven far longer (D).",
+   "C": "Faster heat-up slightly helps the bakery, not hurts it; the argument is undermined only by the increase in total run time (D).",
+   "E": "If the current oven is rarely run at full capacity, that does not show the smaller oven costs more; the weakener is the need for many more run hours (D)."
   },
-  {
-    "id": "qc-cr-05",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "boldface",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "Some analysts argue that **higher minimum wages inevitably reduce employment**. Other economists reply that **labor markets may adjust through lower turnover and higher productivity**.\n\nIn the argument, the first boldface statement plays which of the following roles?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "A conclusion challenged by the second boldface statement."
-      },
-      {
-        "key": "B",
-        "text": "An example used to support the second boldface statement."
-      },
-      {
-        "key": "C",
-        "text": "A policy proposal endorsed by the second boldface statement."
-      },
-      {
-        "key": "D",
-        "text": "A premise offered as evidence for the second boldface statement."
-      },
-      {
-        "key": "E",
-        "text": "A definition introduced by the second boldface statement."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "The first statement is not an example feeding the second; the two are opposing claims, with the first being the conclusion the second rebuts (A).",
-      "C": "Neither statement is a policy proposal, and the second disputes rather than endorses the first; the first is a challenged conclusion (A).",
-      "D": "The first is a conclusion, not a premise supporting the second; in fact the second pushes back against it (A).",
-      "E": "The second statement is a rebuttal, not a definition; the first functions as the conclusion it challenges (A)."
-    },
-    "explanation": "The correct answer is A. A conclusion challenged by the second boldface statement.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "boldface"
-    ]
+  "explanation": "The correct answer is D. The bakery will need to run the smaller oven for many more hours to meet demand.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "weaken"
+  ]
+ },
+ {
+  "id": "qc-cr-03",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "strengthen",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A hospital introduced a new triage checklist and found that average wait times in the emergency room fell during the next month.\n\nWhich of the following, if true, most strengthens the hospital's conclusion that the checklist caused the reduction?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The number of patients was higher than usual during the month."
+   },
+   {
+    "key": "B",
+    "text": "The emergency room was renovated at the same time."
+   },
+   {
+    "key": "C",
+    "text": "Other nearby hospitals did not change their triage procedures during the month."
+   },
+   {
+    "key": "D",
+    "text": "Some staff members preferred the old checklist."
+   },
+   {
+    "key": "E",
+    "text": "The hospital also increased its parking capacity."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
   },
-  {
-    "id": "qc-cr-06",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "paradox",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A city expanded its bus network, yet average bus travel time increased during the following year. City officials note that bus ridership also rose sharply in the same period.\n\nWhich of the following, if true, best resolves the apparent paradox?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The city added more bus routes to neighborhoods that previously had none."
-      },
-      {
-        "key": "B",
-        "text": "Several streets became bus-only lanes."
-      },
-      {
-        "key": "C",
-        "text": "The new riders were concentrated on a few heavily congested routes."
-      },
-      {
-        "key": "D",
-        "text": "Bus fares remained unchanged during the year."
-      },
-      {
-        "key": "E",
-        "text": "Some riders preferred standing to sitting."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "C"
-    },
-    "distractorRationale": {
-      "A": "Adding routes to underserved areas does not explain why average travel time rose; the resolution is that new riders crowded already-congested routes (C).",
-      "B": "Bus-only lanes would tend to speed buses up, deepening the paradox rather than resolving it; the answer is the concentration of riders on busy routes (C).",
-      "D": "Unchanged fares have no bearing on travel time; the paradox is resolved by where the surge in riders went (C).",
-      "E": "A seating preference does not affect travel time; the resolution is that new ridership piled onto congested routes (C)."
-    },
-    "explanation": "The correct answer is C. The new riders were concentrated on a few heavily congested routes.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "paradox"
-    ]
+  "distractorRationale": {
+   "B": "A simultaneous renovation introduces an alternative cause for the shorter waits, which weakens rather than strengthens the checklist claim.",
+   "C": "That other hospitals kept their procedures says nothing about whether their wait times also fell, so it establishes no comparison that would isolate the checklist's effect.",
+   "D": "Staff preference for the old checklist is irrelevant to whether the new one caused shorter waits.",
+   "E": "Parking capacity has nothing to do with in-ER wait times."
   },
-  {
-    "id": "qc-cr-07",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "assumption",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A software firm claims that because its newest product has the highest customer rating in the market, it will capture the largest share of sales next year.\n\nWhich of the following is an assumption required by the argument?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Customers care more about ratings than about price, compatibility, and brand loyalty."
-      },
-      {
-        "key": "B",
-        "text": "The firm spent less on advertising than its rivals."
-      },
-      {
-        "key": "C",
-        "text": "The rating system was created by an independent firm."
-      },
-      {
-        "key": "D",
-        "text": "The product was released after several competitors' products."
-      },
-      {
-        "key": "E",
-        "text": "Customer ratings are updated every month."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "Lower ad spending does not help link top ratings to top sales, and could even hurt; the needed assumption is that ratings drive purchases over other factors (A).",
-      "C": "Who created the rating system does not bridge rating to market share; the argument assumes ratings outweigh price, compatibility, and loyalty (A).",
-      "D": "Release timing relative to rivals is irrelevant to the leap from rating to sales; the required assumption is A.",
-      "E": "How often ratings update does not connect a high rating to the largest sales share; the assumption is that ratings matter more than other buying factors (A)."
-    },
-    "explanation": "The correct answer is A. Customers care more about ratings than about price, compatibility, and brand loyalty.",
-    "estimatedTimeSeconds": 120,
-    "tags": [
-      "assumption"
-    ]
+  "explanation": "To support the causal claim, B shows the wait-time drop occurred even though patient volume was higher than usual — ruling out 'fewer patients' as the cause and showing the improvement held up against a headwind. (C notes only that other hospitals kept their procedures; without their wait-time outcomes it establishes no comparison.)",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "strengthen"
+  ]
+ },
+ {
+  "id": "qc-cr-04",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "inference",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "In a survey, nearly all students who attended the optional review session later passed the exam, but many students who skipped the session also passed.\n\nWhich of the following can be properly inferred?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Students who attended the session were more likely to pass than those who skipped it."
+   },
+   {
+    "key": "B",
+    "text": "Attending the session was the most effective way for a student to prepare for the exam."
+   },
+   {
+    "key": "C",
+    "text": "Attending the session may have helped some students, but it was not necessary for passing."
+   },
+   {
+    "key": "D",
+    "text": "Most students who passed the exam had attended the review session."
+   },
+   {
+    "key": "E",
+    "text": "Attending the session was enough, by itself, to guarantee that a student would pass."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
   },
-  {
-    "id": "qc-cr-08",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "weaken",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A town argues that building a new parking garage will revive its downtown businesses because more drivers will be able to park nearby.\n\nWhich of the following, if true, most weakens the argument?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The garage will be built two blocks from the main shopping street."
-      },
-      {
-        "key": "B",
-        "text": "Most downtown customers already arrive on foot or by public transit."
-      },
-      {
-        "key": "C",
-        "text": "Parking rates in nearby lots are expected to rise."
-      },
-      {
-        "key": "D",
-        "text": "The town has a seasonal festival every summer."
-      },
-      {
-        "key": "E",
-        "text": "Several stores plan to renovate their facades."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "A two-block distance is a minor detail and does not undercut the core link between parking and revival as decisively as the fact that customers do not drive (B).",
-      "C": "Rising rates at other lots would make the new garage more attractive, strengthening the plan rather than weakening it; the weakener is that customers arrive on foot or transit (B).",
-      "D": "A summer festival is irrelevant to whether more parking revives business; the argument is undercut by customers not driving (B).",
-      "E": "Facade renovations would help downtown, not hurt the argument; the weakener shows parking is not the binding constraint (B)."
-    },
-    "explanation": "The correct answer is B. Most downtown customers already arrive on foot or by public transit.",
-    "estimatedTimeSeconds": 120,
-    "tags": [
-      "weaken"
-    ]
+  "distractorRationale": {
+   "A": "Tempting, but the premise gives raw counts, not rates, so we cannot conclude attendees were more likely to pass; we can only infer the session was not necessary (C).",
+   "B": "Goes too far: nothing compares the session to other prep methods, so 'most effective' is unsupported. The valid inference is that it was not required (C).",
+   "D": "Cannot be inferred because many skippers also passed; the numbers do not establish that most passers attended. The safe inference is non-necessity (C).",
+   "E": "Overstates the evidence as a guarantee; near-certainty for attendees is not the same as sufficiency. The supported claim is only that the session was not necessary (C)."
   },
-  {
-    "id": "qc-cr-09",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "strengthen",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A researcher found that students who slept at least seven hours before an exam scored higher on average than students who slept less.\n\nWhich of the following, if true, most strengthens the conclusion that sleep contributed to the higher scores?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Students who slept more also studied roughly the same number of hours as students who slept less."
-      },
-      {
-        "key": "B",
-        "text": "The exam was graded by a single instructor."
-      },
-      {
-        "key": "C",
-        "text": "Students chose their own bedtime on the night before the exam."
-      },
-      {
-        "key": "D",
-        "text": "The campus library was open late that night."
-      },
-      {
-        "key": "E",
-        "text": "The exam covered material from two chapters."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "A single grader controls for grading bias, but the threat here is that sleepers also studied differently; the strengthener holds study time roughly equal (A).",
-      "C": "Letting students pick their own bedtime introduces self-selection, which weakens causal inference rather than strengthening it; equal study time is what supports it (A).",
-      "D": "Library hours do not isolate sleep as the cause; the conclusion is strengthened by ruling out a study-time difference (A).",
-      "E": "The number of chapters covered is irrelevant to whether sleep caused higher scores; the strengthener equalizes study effort (A)."
-    },
-    "explanation": "The correct answer is A. Students who slept more also studied roughly the same number of hours as students who slept less.",
-    "estimatedTimeSeconds": 120,
-    "tags": [
-      "strengthen"
-    ]
+  "explanation": "The correct answer is C. Attending the session may have helped some students, but it was not necessary for passing.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "inference"
+  ]
+ },
+ {
+  "id": "qc-cr-05",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "boldface",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "Some analysts argue that **higher minimum wages inevitably reduce employment**. Other economists reply that **labor markets may adjust through lower turnover and higher productivity**.\n\nIn the argument, the first boldface statement plays which of the following roles?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "An example used to support the second boldface statement."
+   },
+   {
+    "key": "B",
+    "text": "A policy proposal endorsed by the second boldface statement."
+   },
+   {
+    "key": "C",
+    "text": "A premise offered as evidence for the second boldface statement."
+   },
+   {
+    "key": "D",
+    "text": "A definition introduced by the second boldface statement."
+   },
+   {
+    "key": "E",
+    "text": "A conclusion challenged by the second boldface statement."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
   },
-  {
-    "id": "qc-cr-10",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "inference",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A museum reported that attendance rose after it replaced paper labels with short audio guides in every gallery, but visitor surveys showed mixed opinions about the new format.\n\nWhich of the following can be inferred from the statements above?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The audio guides were universally popular."
-      },
-      {
-        "key": "B",
-        "text": "The museum changed more than one aspect of the visitor experience."
-      },
-      {
-        "key": "C",
-        "text": "Attendance rose because the audio guides were cheaper to produce."
-      },
-      {
-        "key": "D",
-        "text": "Visitor surveys are unreliable in general."
-      },
-      {
-        "key": "E",
-        "text": "Paper labels always reduce attendance."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Contradicted by the survey's mixed opinions, so it cannot be inferred; what follows is that more than one thing changed at once (B).",
-      "C": "The passage never states the guides were cheaper, so this added cause is unsupported; only the multiple-change inference holds (B).",
-      "D": "Mixed survey results do not make surveys unreliable in general; that is an overreach beyond the multi-factor inference (B).",
-      "E": "Nothing supports a sweeping claim that paper labels always cut attendance; the supportable inference is that multiple aspects changed (B)."
-    },
-    "explanation": "The correct answer is B. The museum changed more than one aspect of the visitor experience.",
-    "estimatedTimeSeconds": 135,
-    "tags": [
-      "inference"
-    ]
+  "distractorRationale": {
+   "A": "The first statement is not an example feeding the second; the two are opposing claims, with the first being the conclusion the second rebuts (E).",
+   "B": "Neither statement is a policy proposal, and the second disputes rather than endorses the first; the first is a challenged conclusion (E).",
+   "C": "The first is a conclusion, not a premise supporting the second; in fact the second pushes back against it (E).",
+   "D": "The second statement is a rebuttal, not a definition; the first functions as the conclusion it challenges (E)."
   },
-  {
-    "id": "qc-cr-11",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "evaluate",
-    "difficulty": "easy",
-    "orderIndex": 0,
-    "stem": "A retailer believes that extending store hours will increase annual profit.\n\nWhich of the following would be most useful to evaluate the belief?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Whether customers who shop late buy more per visit than daytime customers."
-      },
-      {
-        "key": "B",
-        "text": "Whether employees prefer shorter shifts."
-      },
-      {
-        "key": "C",
-        "text": "Whether the retailer uses self-checkout machines."
-      },
-      {
-        "key": "D",
-        "text": "Whether the store sells seasonal products."
-      },
-      {
-        "key": "E",
-        "text": "Whether nearby stores have similar hours."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "Employee shift preferences bear on morale, not on whether longer hours raise profit; the useful question is whether late shoppers spend more (A).",
-      "C": "Whether self-checkout is used does not test the profit claim; evaluating per-visit spending of late customers does (A).",
-      "D": "Selling seasonal products is too tangential to assess the profit of extended hours; the key issue is late-shopper spending (A).",
-      "E": "What neighboring stores do does not directly test this retailer's profit from staying open later; late-customer spending does (A)."
-    },
-    "explanation": "The correct answer is A. Whether customers who shop late buy more per visit than daytime customers.",
-    "estimatedTimeSeconds": 120,
-    "tags": [
-      "evaluate"
-    ]
+  "explanation": "The correct answer is E. A conclusion challenged by the second boldface statement.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "boldface"
+  ]
+ },
+ {
+  "id": "qc-cr-06",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "paradox",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A city expanded its bus network, yet average bus travel time increased during the following year. City officials note that bus ridership also rose sharply in the same period.\n\nWhich of the following, if true, best resolves the apparent paradox?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The city added more bus routes to neighborhoods that previously had none."
+   },
+   {
+    "key": "B",
+    "text": "The new riders were concentrated on a few heavily congested routes."
+   },
+   {
+    "key": "C",
+    "text": "Several streets became bus-only lanes."
+   },
+   {
+    "key": "D",
+    "text": "Bus fares remained unchanged during the year."
+   },
+   {
+    "key": "E",
+    "text": "Some riders preferred standing to sitting."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
   },
-  {
-    "id": "qc-cr-12",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "boldface",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "One economist argues that **taxes on sugary drinks unfairly restrict consumer choice**. Another economist replies that **the taxes are justified because they offset public health costs**.\n\nIn the argument, the second boldface statement most likely serves as which of the following?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "A conclusion that directly restates the first boldface statement."
-      },
-      {
-        "key": "B",
-        "text": "A counterclaim that supports the policy criticized by the first boldface statement."
-      },
-      {
-        "key": "C",
-        "text": "A definition of consumer choice."
-      },
-      {
-        "key": "D",
-        "text": "A premise showing that sugary drinks are harmless."
-      },
-      {
-        "key": "E",
-        "text": "An example of a tax with no economic effects."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The second statement opposes the first rather than restating it, so 'restates' is wrong; it is a counterclaim defending the taxes (B).",
-      "C": "It is not a definition of consumer choice; it is a justification of the policy the first statement attacks (B).",
-      "D": "It does not claim sugary drinks are harmless; it argues the tax offsets health costs, functioning as a counterclaim (B).",
-      "E": "Calling it an example of a tax with no effects misreads it; it asserts a real benefit and serves as a counterclaim (B)."
-    },
-    "explanation": "The correct answer is B. A counterclaim that supports the policy criticized by the first boldface statement.",
-    "estimatedTimeSeconds": 120,
-    "tags": [
-      "boldface"
-    ]
+  "distractorRationale": {
+   "A": "Adding routes to underserved areas does not explain why average travel time rose; the resolution is that new riders crowded already-congested routes (B).",
+   "C": "Bus-only lanes would tend to speed buses up, deepening the paradox rather than resolving it; the answer is the concentration of riders on busy routes (B).",
+   "D": "Unchanged fares have no bearing on travel time; the paradox is resolved by where the surge in riders went (B).",
+   "E": "A seating preference does not affect travel time; the resolution is that new ridership piled onto congested routes (B)."
   },
-  {
-    "id": "qc-cr-13",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "flaw",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "An article claims that because a neighborhood with more cafes has more art galleries, cafes must cause cultural development.\n\nWhich of the following identifies the flaw?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "It assumes correlation proves causation without considering that both may result from another factor such as neighborhood affluence."
-      },
-      {
-        "key": "B",
-        "text": "It ignores the possibility that galleries are more common in rural areas."
-      },
-      {
-        "key": "C",
-        "text": "It compares cafes and galleries that are not on the same street."
-      },
-      {
-        "key": "D",
-        "text": "It fails to define what counts as cultural development."
-      },
-      {
-        "key": "E",
-        "text": "It uses too much numerical evidence."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "The flaw is not about rural galleries; it is treating a correlation as proof of causation while ignoring a common cause like affluence (A).",
-      "C": "Street-level location is not the problem; the reasoning error is inferring causation from correlation (A).",
-      "D": "Failing to define cultural development is a quibble, not the central logical error of correlation-to-causation (A).",
-      "E": "The argument does not rely on excessive numbers; its flaw is the unjustified causal leap (A)."
-    },
-    "explanation": "The correct answer is A. It assumes correlation proves causation without considering that both may result from another factor such as neighborhood affluence.",
-    "estimatedTimeSeconds": 120,
-    "tags": [
-      "flaw"
-    ]
+  "explanation": "The correct answer is B. The new riders were concentrated on a few heavily congested routes.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "paradox"
+  ]
+ },
+ {
+  "id": "qc-cr-07",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "assumption",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A software firm claims that because its newest product has the highest customer rating in the market, it will capture the largest share of sales next year.\n\nWhich of the following is an assumption required by the argument?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The firm spent less on advertising than its rivals."
+   },
+   {
+    "key": "B",
+    "text": "The rating system was created by an independent firm."
+   },
+   {
+    "key": "C",
+    "text": "The product was released after several competitors' products."
+   },
+   {
+    "key": "D",
+    "text": "Customers care more about ratings than about price, compatibility, and brand loyalty."
+   },
+   {
+    "key": "E",
+    "text": "Customer ratings are updated every month."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
   },
-  {
-    "id": "qc-cr-14",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "assumption",
-    "difficulty": "hard",
-    "orderIndex": 0,
-    "stem": "A nonprofit argues that a mentorship program will reduce youth unemployment because participants will gain networks that lead to jobs.\n\nWhich of the following is an assumption required by the argument?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The mentorship program will enroll a large number of unemployed youth."
-      },
-      {
-        "key": "B",
-        "text": "Participants who gain networks are more likely to obtain jobs than similar participants who do not."
-      },
-      {
-        "key": "C",
-        "text": "Most participants will remain in contact with their mentors after the program ends."
-      },
-      {
-        "key": "D",
-        "text": "Networking is a more effective route to employment than additional job training."
-      },
-      {
-        "key": "E",
-        "text": "The jobs obtained through the program will pay more than minimum wage."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Enrollment size affects scale but not the logical chain; the argument must assume networks actually raise the odds of getting a job (B).",
-      "C": "Staying in contact with mentors is not required for the conclusion; the needed link is that networks improve employment outcomes (B).",
-      "D": "The argument never compares networking to job training, so it need not assume networking is superior; it only needs B.",
-      "E": "Wage levels are about job quality, not whether participants get jobs at all; the required assumption is B."
-    },
-    "explanation": "The correct answer is B. Participants who gain networks are more likely to obtain jobs than similar participants who do not.",
-    "estimatedTimeSeconds": 135,
-    "tags": [
-      "assumption"
-    ]
+  "distractorRationale": {
+   "A": "Lower ad spending does not help link top ratings to top sales, and could even hurt; the needed assumption is that ratings drive purchases over other factors (D).",
+   "B": "Who created the rating system does not bridge rating to market share; the argument assumes ratings outweigh price, compatibility, and loyalty (D).",
+   "C": "Release timing relative to rivals is irrelevant to the leap from rating to sales; the required assumption is A.",
+   "E": "How often ratings update does not connect a high rating to the largest sales share; the assumption is that ratings matter more than other buying factors (D)."
   },
-  {
-    "id": "qc-cr-15",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "weaken",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A transit authority claims that a new express train will reduce traffic because commuters will switch from cars to rail.\n\nWhich of the following, if true, most weakens the claim?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The train will stop at only three stations."
-      },
-      {
-        "key": "B",
-        "text": "Most commuters who are likely to use the train already use buses or ride-sharing services rather than driving."
-      },
-      {
-        "key": "C",
-        "text": "The train line will run every fifteen minutes."
-      },
-      {
-        "key": "D",
-        "text": "Parking downtown is expensive."
-      },
-      {
-        "key": "E",
-        "text": "The authority plans a marketing campaign."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Only three stations is a minor limitation and does not directly undercut the car-reduction claim the way showing riders are not drivers does (B).",
-      "C": "Frequent fifteen-minute service makes the train more appealing, strengthening the claim rather than weakening it; the weakener is B.",
-      "D": "Expensive downtown parking would push people toward the train, supporting the plan; the argument is undermined by riders being former bus or ride-share users (B).",
-      "E": "A marketing campaign would help adoption, not hurt the claim; the weakener is that new riders are not coming out of cars (B)."
-    },
-    "explanation": "The correct answer is B. Most commuters who are likely to use the train already use buses or ride-sharing services rather than driving.",
-    "estimatedTimeSeconds": 135,
-    "tags": [
-      "weaken"
-    ]
+  "explanation": "The correct answer is D. Customers care more about ratings than about price, compatibility, and brand loyalty.",
+  "estimatedTimeSeconds": 120,
+  "tags": [
+   "assumption"
+  ]
+ },
+ {
+  "id": "qc-cr-08",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "weaken",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A town argues that building a new parking garage will revive its downtown businesses because more drivers will be able to park nearby.\n\nWhich of the following, if true, most weakens the argument?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Most downtown customers already arrive on foot or by public transit."
+   },
+   {
+    "key": "B",
+    "text": "The garage will be built two blocks from the main shopping street."
+   },
+   {
+    "key": "C",
+    "text": "Parking rates in nearby lots are expected to rise."
+   },
+   {
+    "key": "D",
+    "text": "The town has a seasonal festival every summer."
+   },
+   {
+    "key": "E",
+    "text": "Several stores plan to renovate their facades."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
   },
-  {
-    "id": "qc-cr-16",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "strengthen",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A nutrition company says that customers who buy its high-protein snack are more likely to continue exercising regularly.\n\nWhich of the following, if true, most strengthens the claim?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Customers who already exercised regularly were the most likely to buy the snack."
-      },
-      {
-        "key": "B",
-        "text": "Customers who buy the snack are matched with similar customers who do not, and the snack buyers still exercise more regularly."
-      },
-      {
-        "key": "C",
-        "text": "The snack contains more protein per serving than most competing products."
-      },
-      {
-        "key": "D",
-        "text": "Most customers who buy the snack say they enjoy its flavor."
-      },
-      {
-        "key": "E",
-        "text": "Regular exercise has been shown to increase appetite for high-protein foods."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Shows reverse causation or self-selection, which weakens the claim rather than strengthening it; matching similar non-buyers is what supports it (B).",
-      "C": "Higher protein content does not establish that the snack sustains exercise habits; the strengthener is the matched comparison (B).",
-      "D": "Enjoying the flavor does not link the snack to continued exercise; controlling for similar customers does (B).",
-      "E": "This points to exercise causing snack purchases, reversing the intended direction; the strengthener removes that confound via matching (B)."
-    },
-    "explanation": "The correct answer is B. Customers who buy the snack are matched with similar customers who do not, and the snack buyers still exercise more regularly.",
-    "estimatedTimeSeconds": 135,
-    "tags": [
-      "strengthen"
-    ]
+  "distractorRationale": {
+   "B": "A two-block distance is a minor detail and does not undercut the core link between parking and revival as decisively as the fact that customers do not drive (A).",
+   "C": "Rising rates at other lots would make the new garage more attractive, strengthening the plan rather than weakening it; the weakener is that customers arrive on foot or transit (A).",
+   "D": "A summer festival is irrelevant to whether more parking revives business; the argument is undercut by customers not driving (A).",
+   "E": "Facade renovations would help downtown, not hurt the argument; the weakener shows parking is not the binding constraint (A)."
   },
-  {
-    "id": "qc-cr-17",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "inference",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A city expanded public Wi-Fi in parks and plazas. In the year after the expansion, reported use of the city app increased, but downloads of the app stayed nearly constant.\n\nWhich of the following can be properly inferred?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The app became more popular because more people downloaded it."
-      },
-      {
-        "key": "B",
-        "text": "More existing users likely used the app more often."
-      },
-      {
-        "key": "C",
-        "text": "The city app was redesigned that year."
-      },
-      {
-        "key": "D",
-        "text": "The Wi-Fi expansion had no effect on app behavior."
-      },
-      {
-        "key": "E",
-        "text": "App downloads are a better measure than app use."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Downloads stayed nearly constant, so increased popularity cannot be attributed to more downloads; the inference is that existing users used it more (B).",
-      "C": "A redesign is never mentioned, so it cannot be inferred; the supported claim is heavier use by existing users (B).",
-      "D": "Rising app use suggests the expansion did have some effect, so 'no effect' is unsupported; the valid inference is B.",
-      "E": "Nothing ranks downloads as a better measure; the data point to existing users using the app more often (B)."
-    },
-    "explanation": "The correct answer is B. More existing users likely used the app more often.",
-    "estimatedTimeSeconds": 135,
-    "tags": [
-      "inference"
-    ]
+  "explanation": "The correct answer is A. Most downtown customers already arrive on foot or by public transit.",
+  "estimatedTimeSeconds": 120,
+  "tags": [
+   "weaken"
+  ]
+ },
+ {
+  "id": "qc-cr-09",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "strengthen",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A researcher found that students who slept at least seven hours before an exam scored higher on average than students who slept less.\n\nWhich of the following, if true, most strengthens the conclusion that sleep contributed to the higher scores?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The exam was graded by a single instructor."
+   },
+   {
+    "key": "B",
+    "text": "Students chose their own bedtime on the night before the exam."
+   },
+   {
+    "key": "C",
+    "text": "Students who slept more also studied roughly the same number of hours as students who slept less."
+   },
+   {
+    "key": "D",
+    "text": "The campus library was open late that night."
+   },
+   {
+    "key": "E",
+    "text": "The exam covered material from two chapters."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
   },
-  {
-    "id": "qc-cr-18",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "evaluate",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A university plans to replace paper textbooks with digital versions and expects the switch to lower costs.\n\nWhich of the following would be most useful to evaluate the expectation?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Whether most students already own a device capable of reading the digital textbooks."
-      },
-      {
-        "key": "B",
-        "text": "Whether the digital versions require annual licensing fees that exceed the cost of printed books."
-      },
-      {
-        "key": "C",
-        "text": "Whether digital textbooks can be updated more easily than printed editions."
-      },
-      {
-        "key": "D",
-        "text": "Whether students retain information as well when reading on screens as on paper."
-      },
-      {
-        "key": "E",
-        "text": "Whether the printing cost of paper textbooks has been rising in recent years."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Device ownership matters for usability, but the cost expectation hinges on recurring fees versus print costs (B).",
-      "C": "Ease of updating is a benefit but does not test whether costs actually drop; comparing licensing fees to print costs does (B).",
-      "D": "Information retention is about learning outcomes, not cost; the cost claim is best evaluated by B.",
-      "E": "Rising print costs would favor the switch but do not address whether digital fees exceed them; the decisive question is B."
-    },
-    "explanation": "The correct answer is B. Whether the digital versions require annual licensing fees that exceed the cost of printed books.",
-    "estimatedTimeSeconds": 135,
-    "tags": [
-      "evaluate"
-    ]
+  "distractorRationale": {
+   "A": "A single grader controls for grading bias, but the threat here is that sleepers also studied differently; the strengthener holds study time roughly equal (C).",
+   "B": "Letting students pick their own bedtime introduces self-selection, which weakens causal inference rather than strengthening it; equal study time is what supports it (C).",
+   "D": "Library hours do not isolate sleep as the cause; the conclusion is strengthened by ruling out a study-time difference (C).",
+   "E": "The number of chapters covered is irrelevant to whether sleep caused higher scores; the strengthener equalizes study effort (C)."
   },
-  {
-    "id": "qc-rc-c1-q1",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "main idea",
-    "difficulty": "easy",
-    "groupId": "rc-c1",
-    "orderIndex": 0,
-    "stem": "What is the main purpose of the passage?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "To argue that urban beekeeping should be banned in all large cities."
-      },
-      {
-        "key": "B",
-        "text": "To explain that urban beekeeping can be useful but must be managed carefully."
-      },
-      {
-        "key": "C",
-        "text": "To show that rooftop honey production is more profitable than rural beekeeping."
-      },
-      {
-        "key": "D",
-        "text": "To prove that urban insects are healthier than rural insects."
-      },
-      {
-        "key": "E",
-        "text": "To describe the history of honey production in city centers."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Far too extreme; the passage discusses careful management, not a ban, so the balanced purpose is B.",
-      "C": "Profitability versus rural beekeeping is not the passage's focus; its purpose is to weigh benefits against the need for management (B).",
-      "D": "The passage does not argue urban insects are healthier; it explains that urban beekeeping is useful but must be managed (B).",
-      "E": "A history of city honey production is not the main purpose; the passage's aim is the balanced point in B."
-    },
-    "explanation": "The correct answer is B. To explain that urban beekeeping can be useful but must be managed carefully.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "main idea"
-    ]
+  "explanation": "The correct answer is C. Students who slept more also studied roughly the same number of hours as students who slept less.",
+  "estimatedTimeSeconds": 120,
+  "tags": [
+   "strengthen"
+  ]
+ },
+ {
+  "id": "qc-cr-10",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "inference",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A museum reported that attendance rose after it replaced paper labels with short audio guides in every gallery, but visitor surveys showed mixed opinions about the new format.\n\nWhich of the following can be inferred from the statements above?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The audio guides were universally popular."
+   },
+   {
+    "key": "B",
+    "text": "Attendance rose because the audio guides were cheaper to produce."
+   },
+   {
+    "key": "C",
+    "text": "Visitor surveys are unreliable in general."
+   },
+   {
+    "key": "D",
+    "text": "Paper labels always reduce attendance."
+   },
+   {
+    "key": "E",
+    "text": "The museum changed more than one aspect of the visitor experience."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
   },
-  {
-    "id": "qc-rc-c1-q2",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "detail",
-    "difficulty": "easy",
-    "groupId": "rc-c1",
-    "orderIndex": 1,
-    "stem": "According to the passage, why do researchers caution against treating all rooftop hives as equivalent?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Some rooftops are too windy for bees."
-      },
-      {
-        "key": "B",
-        "text": "Different neighborhoods offer different levels of forage and seasonal bloom patterns."
-      },
-      {
-        "key": "C",
-        "text": "City bees produce less honey than rural bees."
-      },
-      {
-        "key": "D",
-        "text": "Residents prefer native planting initiatives."
-      },
-      {
-        "key": "E",
-        "text": "Rooftop hives are illegal in most cities."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Wind is not the stated reason; researchers caution because neighborhoods differ in forage and bloom patterns (B).",
-      "C": "The honey-yield comparison is not the cited reason for treating hives differently; varying forage and bloom is (B).",
-      "D": "Resident planting preferences are not given as the caution; the reason is differences in available forage (B).",
-      "E": "Legality is not mentioned as the reason; hives differ because neighborhoods offer different forage and bloom (B)."
-    },
-    "explanation": "The correct answer is B. Different neighborhoods offer different levels of forage and seasonal bloom patterns.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "detail"
-    ]
+  "distractorRationale": {
+   "A": "Contradicted by the survey's mixed opinions, so it cannot be inferred; what follows is that more than one thing changed at once (E).",
+   "B": "The passage never states the guides were cheaper, so this added cause is unsupported; only the multiple-change inference holds (E).",
+   "C": "Mixed survey results do not make surveys unreliable in general; that is an overreach beyond the multi-factor inference (E).",
+   "D": "Nothing supports a sweeping claim that paper labels always cut attendance; the supportable inference is that multiple aspects changed (E)."
   },
-  {
-    "id": "qc-rc-c1-q3",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "inference",
-    "difficulty": "easy",
-    "groupId": "rc-c1",
-    "orderIndex": 2,
-    "stem": "The passage suggests that a successful urban beekeeping program is most likely to include which of the following?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Only exotic flowers that bloom year-round."
-      },
-      {
-        "key": "B",
-        "text": "Monitoring colony health and planting native species."
-      },
-      {
-        "key": "C",
-        "text": "Maximum possible hive density on every rooftop."
-      },
-      {
-        "key": "D",
-        "text": "Relocating all wild insects outside the city."
-      },
-      {
-        "key": "E",
-        "text": "Focusing exclusively on honey sales."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Year-round exotic flowers run counter to the passage's emphasis on native species; a successful program monitors colonies and plants natives (B).",
-      "C": "Maximum hive density contradicts the call for careful management; the suggested practice is monitoring health and native planting (B).",
-      "D": "Relocating wild insects is never proposed; the passage points to colony monitoring and native species (B).",
-      "E": "Focusing only on honey sales ignores the management focus; the implied program emphasizes colony health and native planting (B)."
-    },
-    "explanation": "The correct answer is B. Monitoring colony health and planting native species.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "inference"
-    ]
+  "explanation": "The correct answer is E. The museum changed more than one aspect of the visitor experience.",
+  "estimatedTimeSeconds": 135,
+  "tags": [
+   "inference"
+  ]
+ },
+ {
+  "id": "qc-cr-11",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "evaluate",
+  "difficulty": "easy",
+  "orderIndex": 0,
+  "stem": "A retailer believes that extending store hours will increase annual profit.\n\nWhich of the following would be most useful to evaluate the belief?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Whether employees prefer shorter shifts."
+   },
+   {
+    "key": "B",
+    "text": "Whether customers who shop late buy more per visit than daytime customers."
+   },
+   {
+    "key": "C",
+    "text": "Whether the retailer uses self-checkout machines."
+   },
+   {
+    "key": "D",
+    "text": "Whether the store sells seasonal products."
+   },
+   {
+    "key": "E",
+    "text": "Whether nearby stores have similar hours."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
   },
-  {
-    "id": "qc-rc-c1-q4",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "tone/function",
-    "difficulty": "easy",
-    "groupId": "rc-c1",
-    "orderIndex": 3,
-    "stem": "The author's tone toward urban beekeeping is best described as:",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "dismissive and hostile"
-      },
-      {
-        "key": "B",
-        "text": "balanced and cautious"
-      },
-      {
-        "key": "C",
-        "text": "celebratory and uncritical"
-      },
-      {
-        "key": "D",
-        "text": "sarcastic and playful"
-      },
-      {
-        "key": "E",
-        "text": "indifferent and vague"
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The author is not hostile; the tone weighs benefits and risks, making it balanced and cautious (B).",
-      "C": "It is not uncritical praise; the passage stresses careful management, so the tone is balanced and cautious (B).",
-      "D": "There is no sarcasm or playfulness; the measured discussion is balanced and cautious (B).",
-      "E": "The author is engaged rather than indifferent; the tone is balanced and cautious (B)."
-    },
-    "explanation": "The correct answer is B. balanced and cautious",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "tone/function"
-    ]
+  "distractorRationale": {
+   "A": "Employee shift preferences bear on morale, not on whether longer hours raise profit; the useful question is whether late shoppers spend more (B).",
+   "C": "Whether self-checkout is used does not test the profit claim; evaluating per-visit spending of late customers does (B).",
+   "D": "Selling seasonal products is too tangential to assess the profit of extended hours; the key issue is late-shopper spending (B).",
+   "E": "What neighboring stores do does not directly test this retailer's profit from staying open later; late-customer spending does (B)."
   },
-  {
-    "id": "qc-rc-c2-q1",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "main idea",
-    "difficulty": "medium",
-    "groupId": "rc-c2",
-    "orderIndex": 0,
-    "stem": "What is the main idea of the passage?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Cold-chain logistics is unnecessary because medicines remain effective at room temperature."
-      },
-      {
-        "key": "B",
-        "text": "Temperature monitoring has improved visibility, but firms must balance control with practical risk management."
-      },
-      {
-        "key": "C",
-        "text": "Pharmaceutical companies should ship all biologic drugs by air."
-      },
-      {
-        "key": "D",
-        "text": "Sensors have eliminated all delivery delays."
-      },
-      {
-        "key": "E",
-        "text": "Temperature excursions always destroy biologic drugs."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Contradicts the passage, which treats temperature control as important; the main idea balances visibility with practical risk management (B).",
-      "C": "Shipping all biologics by air is not advocated; the passage's point is balancing control and risk (B).",
-      "D": "The passage does not claim sensors eliminated delays; it argues for balancing control with risk management (B).",
-      "E": "Saying excursions always destroy drugs is too absolute and conflicts with the balanced view in B."
-    },
-    "explanation": "The correct answer is B. Temperature monitoring has improved visibility, but firms must balance control with practical risk management.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "main idea"
-    ]
+  "explanation": "The correct answer is B. Whether customers who shop late buy more per visit than daytime customers.",
+  "estimatedTimeSeconds": 120,
+  "tags": [
+   "evaluate"
+  ]
+ },
+ {
+  "id": "qc-cr-12",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "boldface",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "One economist argues that **taxes on sugary drinks unfairly restrict consumer choice**. Another economist replies that **the taxes are justified because they offset public health costs**.\n\nIn the argument, the second boldface statement most likely serves as which of the following?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "A conclusion that directly restates the first boldface statement."
+   },
+   {
+    "key": "B",
+    "text": "A definition of consumer choice."
+   },
+   {
+    "key": "C",
+    "text": "A premise showing that sugary drinks are harmless."
+   },
+   {
+    "key": "D",
+    "text": "A counterclaim that supports the policy criticized by the first boldface statement."
+   },
+   {
+    "key": "E",
+    "text": "An example of a tax with no economic effects."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
   },
-  {
-    "id": "qc-rc-c2-q2",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "detail",
-    "difficulty": "easy",
-    "groupId": "rc-c2",
-    "orderIndex": 1,
-    "stem": "According to the passage, what tradeoff can tighter control create?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "It can increase costs and delay delivery if shipments are held back."
-      },
-      {
-        "key": "B",
-        "text": "It reduces the need for sensors."
-      },
-      {
-        "key": "C",
-        "text": "It eliminates all risk in transit."
-      },
-      {
-        "key": "D",
-        "text": "It makes medicines cheaper to produce."
-      },
-      {
-        "key": "E",
-        "text": "It guarantees faster warehouse loading."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "Tighter control does not reduce the need for sensors; the stated tradeoff is higher costs and delays from holding shipments (A).",
-      "C": "Control does not eliminate all transit risk; the passage notes it can raise costs and slow delivery (A).",
-      "D": "Tighter control does not make medicines cheaper to produce; it can increase costs and cause delay (A).",
-      "E": "It does not guarantee faster loading; the described tradeoff is added cost and delay when shipments are held (A)."
-    },
-    "explanation": "The correct answer is A. It can increase costs and delay delivery if shipments are held back.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "detail"
-    ]
+  "distractorRationale": {
+   "A": "The second statement opposes the first rather than restating it, so 'restates' is wrong; it is a counterclaim defending the taxes (D).",
+   "B": "It is not a definition of consumer choice; it is a justification of the policy the first statement attacks (D).",
+   "C": "It does not claim sugary drinks are harmless; it argues the tax offsets health costs, functioning as a counterclaim (D).",
+   "E": "Calling it an example of a tax with no effects misreads it; it asserts a real benefit and serves as a counterclaim (D)."
   },
-  {
-    "id": "qc-rc-c2-q3",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "inference",
-    "difficulty": "medium",
-    "groupId": "rc-c2",
-    "orderIndex": 2,
-    "stem": "Which of the following is implied by the passage?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "A brief temperature fluctuation is always harmless."
-      },
-      {
-        "key": "B",
-        "text": "Some shipments may be acceptable even if they experience minor temperature changes."
-      },
-      {
-        "key": "C",
-        "text": "All biologic drugs have identical storage requirements."
-      },
-      {
-        "key": "D",
-        "text": "Clinic staff should ignore sensor data."
-      },
-      {
-        "key": "E",
-        "text": "Risk management is less important than speed."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Too absolute; the passage implies some, not all, fluctuations are tolerable, so 'always harmless' overstates it (B).",
-      "C": "Identical storage requirements for all biologics is not implied; what follows is that minor changes may be acceptable (B).",
-      "D": "The passage never suggests ignoring sensor data; the implication is that some shipments survive minor excursions (B).",
-      "E": "It does not rank speed above risk management; the implied point is that minor temperature changes can be acceptable (B)."
-    },
-    "explanation": "The correct answer is B. Some shipments may be acceptable even if they experience minor temperature changes.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "inference"
-    ]
+  "explanation": "The correct answer is D. A counterclaim that supports the policy criticized by the first boldface statement.",
+  "estimatedTimeSeconds": 120,
+  "tags": [
+   "boldface"
+  ]
+ },
+ {
+  "id": "qc-cr-13",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "flaw",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "An article claims that because a neighborhood with more cafes has more art galleries, cafes must cause cultural development.\n\nWhich of the following identifies the flaw?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "It assumes correlation proves causation without considering that both may result from another factor such as neighborhood affluence."
+   },
+   {
+    "key": "B",
+    "text": "It ignores the possibility that galleries are more common in rural areas."
+   },
+   {
+    "key": "C",
+    "text": "It compares cafes and galleries that are not on the same street."
+   },
+   {
+    "key": "D",
+    "text": "It fails to define what counts as cultural development."
+   },
+   {
+    "key": "E",
+    "text": "It uses too much numerical evidence."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
   },
-  {
-    "id": "qc-rc-c2-q4",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "function/tone",
-    "difficulty": "easy",
-    "groupId": "rc-c2",
-    "orderIndex": 3,
-    "stem": "The final sentence primarily serves to:",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "introduce a new problem unrelated to logistics."
-      },
-      {
-        "key": "B",
-        "text": "summarize the author's broader view of the topic."
-      },
-      {
-        "key": "C",
-        "text": "criticize specific companies by name."
-      },
-      {
-        "key": "D",
-        "text": "provide an example of a failed shipment."
-      },
-      {
-        "key": "E",
-        "text": "shift the topic to drug pricing."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The final sentence does not raise an unrelated problem; it sums up the author's broader view (B).",
-      "C": "No companies are named or criticized; the closing line summarizes the author's overall stance (B).",
-      "D": "It is not a failed-shipment example; it functions as a concluding summary of the author's view (B).",
-      "E": "It does not pivot to drug pricing; the sentence rounds off the author's broader perspective (B)."
-    },
-    "explanation": "The correct answer is B. summarize the author's broader view of the topic.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "function/tone"
-    ]
+  "distractorRationale": {
+   "B": "The flaw is not about rural galleries; it is treating a correlation as proof of causation while ignoring a common cause like affluence (A).",
+   "C": "Street-level location is not the problem; the reasoning error is inferring causation from correlation (A).",
+   "D": "Failing to define cultural development is a quibble, not the central logical error of correlation-to-causation (A).",
+   "E": "The argument does not rely on excessive numbers; its flaw is the unjustified causal leap (A)."
   },
-  {
-    "id": "qc-rc-c3-q1",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "main idea",
-    "difficulty": "medium",
-    "groupId": "rc-c3",
-    "orderIndex": 0,
-    "stem": "What is the main idea of the passage?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Digitization makes originals unnecessary."
-      },
-      {
-        "key": "B",
-        "text": "Digitization changes how archives are studied because choices made in the process shape interpretation."
-      },
-      {
-        "key": "C",
-        "text": "Scholars prefer digital documents because they are always more accurate."
-      },
-      {
-        "key": "D",
-        "text": "Only dramatic artifacts should be digitized."
-      },
-      {
-        "key": "E",
-        "text": "Metadata has no effect on research."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The passage does not claim originals become unnecessary; its main idea is that digitization choices shape interpretation (B).",
-      "C": "It does not say digital documents are always more accurate; the point is that process choices affect study (B).",
-      "D": "Digitizing only dramatic artifacts is not the main idea; the focus is on how choices shape interpretation (B).",
-      "E": "The passage stresses that metadata does affect research, so saying it has no effect contradicts the main idea (B)."
-    },
-    "explanation": "The correct answer is B. Digitization changes how archives are studied because choices made in the process shape interpretation.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "main idea"
-    ]
+  "explanation": "The correct answer is A. It assumes correlation proves causation without considering that both may result from another factor such as neighborhood affluence.",
+  "estimatedTimeSeconds": 120,
+  "tags": [
+   "flaw"
+  ]
+ },
+ {
+  "id": "qc-cr-14",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "assumption",
+  "difficulty": "hard",
+  "orderIndex": 0,
+  "stem": "A nonprofit argues that a mentorship program will reduce youth unemployment because participants will gain networks that lead to jobs.\n\nWhich of the following is an assumption required by the argument?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The mentorship program will enroll a large number of unemployed youth."
+   },
+   {
+    "key": "B",
+    "text": "Most participants will remain in contact with their mentors after the program ends."
+   },
+   {
+    "key": "C",
+    "text": "Participants who gain networks are more likely to obtain jobs than similar participants who do not."
+   },
+   {
+    "key": "D",
+    "text": "Networking is a more effective route to employment than additional job training."
+   },
+   {
+    "key": "E",
+    "text": "The jobs obtained through the program will pay more than minimum wage."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
   },
-  {
-    "id": "qc-rc-c3-q2",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "detail",
-    "difficulty": "easy",
-    "groupId": "rc-c3",
-    "orderIndex": 1,
-    "stem": "According to the passage, which aspect of digitization can shape what users notice first?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The color of the archive building."
-      },
-      {
-        "key": "B",
-        "text": "The resolution, metadata, and annotation used."
-      },
-      {
-        "key": "C",
-        "text": "The age of the archivist."
-      },
-      {
-        "key": "D",
-        "text": "The number of visitors in the reading room."
-      },
-      {
-        "key": "E",
-        "text": "The cost of paper storage."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The building's color is irrelevant; what shapes first impressions is resolution, metadata, and annotation (B).",
-      "C": "The archivist's age is not a factor; the passage cites resolution, metadata, and annotation (B).",
-      "D": "Visitor count in the reading room is not mentioned as shaping attention; technical choices like resolution and metadata are (B).",
-      "E": "Paper storage cost is not the stated factor; resolution, metadata, and annotation shape what users notice (B)."
-    },
-    "explanation": "The correct answer is B. The resolution, metadata, and annotation used.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "detail"
-    ]
+  "distractorRationale": {
+   "A": "Enrollment size affects scale but not the logical chain; the argument must assume networks actually raise the odds of getting a job (C).",
+   "B": "Staying in contact with mentors is not required for the conclusion; the needed link is that networks improve employment outcomes (C).",
+   "D": "The argument never compares networking to job training, so it need not assume networking is superior; it only needs B.",
+   "E": "Wage levels are about job quality, not whether participants get jobs at all; the required assumption is B."
   },
-  {
-    "id": "qc-rc-c3-q3",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "inference",
-    "difficulty": "easy",
-    "groupId": "rc-c3",
-    "orderIndex": 2,
-    "stem": "The passage suggests that ordinary correspondence may be valuable because it can:",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "become more dramatic when digitized."
-      },
-      {
-        "key": "B",
-        "text": "reveal more about daily life."
-      },
-      {
-        "key": "C",
-        "text": "replace all other archival records."
-      },
-      {
-        "key": "D",
-        "text": "eliminate the need for annotation."
-      },
-      {
-        "key": "E",
-        "text": "reduce the need for search tools."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Digitization does not make correspondence more dramatic; its value is in revealing daily life (B).",
-      "C": "It does not replace other records; ordinary letters are valuable for what they show about everyday life (B).",
-      "D": "It does not remove the need for annotation; the cited value is insight into daily life (B).",
-      "E": "It does not reduce the need for search tools; the passage values such correspondence for revealing daily life (B)."
-    },
-    "explanation": "The correct answer is B. reveal more about daily life.",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "inference"
-    ]
+  "explanation": "The correct answer is C. Participants who gain networks are more likely to obtain jobs than similar participants who do not.",
+  "estimatedTimeSeconds": 135,
+  "tags": [
+   "assumption"
+  ]
+ },
+ {
+  "id": "qc-cr-15",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "weaken",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A transit authority claims that a new express train will reduce traffic because commuters will switch from cars to rail.\n\nWhich of the following, if true, most weakens the claim?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The train will stop at only three stations."
+   },
+   {
+    "key": "B",
+    "text": "The train line will run every fifteen minutes."
+   },
+   {
+    "key": "C",
+    "text": "Parking downtown is expensive."
+   },
+   {
+    "key": "D",
+    "text": "The authority plans a marketing campaign."
+   },
+   {
+    "key": "E",
+    "text": "Most commuters who are likely to use the train already use buses or ride-sharing services rather than driving."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
   },
-  {
-    "id": "qc-rc-c3-q4",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "tone/function",
-    "difficulty": "medium",
-    "groupId": "rc-c3",
-    "orderIndex": 3,
-    "stem": "The author's tone toward digitization is best described as:",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "naive and promotional"
-      },
-      {
-        "key": "B",
-        "text": "critical but constructive"
-      },
-      {
-        "key": "C",
-        "text": "mocking and dismissive"
-      },
-      {
-        "key": "D",
-        "text": "uncertain and confused"
-      },
-      {
-        "key": "E",
-        "text": "enthusiastic and absolute"
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The author is not naive or promotional; the tone raises concerns while offering guidance, so it is critical but constructive (B).",
-      "C": "There is no mockery; the author critiques yet remains constructive (B).",
-      "D": "The author is not confused but reasoned; the tone is critical but constructive (B).",
-      "E": "The tone is not unqualified enthusiasm; it is critical but constructive (B)."
-    },
-    "explanation": "The correct answer is B. critical but constructive",
-    "estimatedTimeSeconds": 90,
-    "tags": [
-      "tone/function"
-    ]
-  }
+  "distractorRationale": {
+   "A": "Only three stations is a minor limitation and does not directly undercut the car-reduction claim the way showing riders are not drivers does (E).",
+   "B": "Frequent fifteen-minute service makes the train more appealing, strengthening the claim rather than weakening it; the weakener is B.",
+   "C": "Expensive downtown parking would push people toward the train, supporting the plan; the argument is undermined by riders being former bus or ride-share users (E).",
+   "D": "A marketing campaign would help adoption, not hurt the claim; the weakener is that new riders are not coming out of cars (E)."
+  },
+  "explanation": "The correct answer is E. Most commuters who are likely to use the train already use buses or ride-sharing services rather than driving.",
+  "estimatedTimeSeconds": 135,
+  "tags": [
+   "weaken"
+  ]
+ },
+ {
+  "id": "qc-cr-16",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "strengthen",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A nutrition company says that customers who buy its high-protein snack are more likely to continue exercising regularly.\n\nWhich of the following, if true, most strengthens the claim?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Customers who already exercised regularly were the most likely to buy the snack."
+   },
+   {
+    "key": "B",
+    "text": "Customers who buy the snack are matched with similar customers who do not, and the snack buyers still exercise more regularly."
+   },
+   {
+    "key": "C",
+    "text": "The snack contains more protein per serving than most competing products."
+   },
+   {
+    "key": "D",
+    "text": "Most customers who buy the snack say they enjoy its flavor."
+   },
+   {
+    "key": "E",
+    "text": "Regular exercise has been shown to increase appetite for high-protein foods."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "Shows reverse causation or self-selection, which weakens the claim rather than strengthening it; matching similar non-buyers is what supports it (B).",
+   "C": "Higher protein content does not establish that the snack sustains exercise habits; the strengthener is the matched comparison (B).",
+   "D": "Enjoying the flavor does not link the snack to continued exercise; controlling for similar customers does (B).",
+   "E": "This points to exercise causing snack purchases, reversing the intended direction; the strengthener removes that confound via matching (B)."
+  },
+  "explanation": "The correct answer is B. Customers who buy the snack are matched with similar customers who do not, and the snack buyers still exercise more regularly.",
+  "estimatedTimeSeconds": 135,
+  "tags": [
+   "strengthen"
+  ]
+ },
+ {
+  "id": "qc-cr-17",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "inference",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A city expanded public Wi-Fi in parks and plazas. In the year after the expansion, reported use of the city app increased, but downloads of the app stayed nearly constant.\n\nWhich of the following can be properly inferred?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The app became more popular because more people downloaded it."
+   },
+   {
+    "key": "B",
+    "text": "The city app was redesigned that year."
+   },
+   {
+    "key": "C",
+    "text": "The Wi-Fi expansion had no effect on app behavior."
+   },
+   {
+    "key": "D",
+    "text": "More existing users likely used the app more often."
+   },
+   {
+    "key": "E",
+    "text": "App downloads are a better measure than app use."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "Downloads stayed nearly constant, so increased popularity cannot be attributed to more downloads; the inference is that existing users used it more (D).",
+   "B": "A redesign is never mentioned, so it cannot be inferred; the supported claim is heavier use by existing users (D).",
+   "C": "Rising app use suggests the expansion did have some effect, so 'no effect' is unsupported; the valid inference is B.",
+   "E": "Nothing ranks downloads as a better measure; the data point to existing users using the app more often (D)."
+  },
+  "explanation": "The correct answer is D. More existing users likely used the app more often.",
+  "estimatedTimeSeconds": 135,
+  "tags": [
+   "inference"
+  ]
+ },
+ {
+  "id": "qc-cr-18",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "evaluate",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A university plans to replace paper textbooks with digital versions and expects the switch to lower costs.\n\nWhich of the following would be most useful to evaluate the expectation?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Whether the digital versions require annual licensing fees that exceed the cost of printed books."
+   },
+   {
+    "key": "B",
+    "text": "Whether most students already own a device capable of reading the digital textbooks."
+   },
+   {
+    "key": "C",
+    "text": "Whether digital textbooks can be updated more easily than printed editions."
+   },
+   {
+    "key": "D",
+    "text": "Whether students retain information as well when reading on screens as on paper."
+   },
+   {
+    "key": "E",
+    "text": "Whether the printing cost of paper textbooks has been rising in recent years."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "distractorRationale": {
+   "B": "Device ownership matters for usability, but the cost expectation hinges on recurring fees versus print costs (A).",
+   "C": "Ease of updating is a benefit but does not test whether costs actually drop; comparing licensing fees to print costs does (A).",
+   "D": "Information retention is about learning outcomes, not cost; the cost claim is best evaluated by B.",
+   "E": "Rising print costs would favor the switch but do not address whether digital fees exceed them; the decisive question is B."
+  },
+  "explanation": "The correct answer is A. Whether the digital versions require annual licensing fees that exceed the cost of printed books.",
+  "estimatedTimeSeconds": 135,
+  "tags": [
+   "evaluate"
+  ]
+ },
+ {
+  "id": "qc-rc-c1-q1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "easy",
+  "groupId": "rc-c1",
+  "orderIndex": 0,
+  "stem": "What is the main purpose of the passage?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "To argue that urban beekeeping should be banned in all large cities."
+   },
+   {
+    "key": "B",
+    "text": "To show that rooftop honey production is more profitable than rural beekeeping."
+   },
+   {
+    "key": "C",
+    "text": "To explain that urban beekeeping can be useful but must be managed carefully."
+   },
+   {
+    "key": "D",
+    "text": "To prove that urban insects are healthier than rural insects."
+   },
+   {
+    "key": "E",
+    "text": "To describe the history of honey production in city centers."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "Far too extreme; the passage discusses careful management, not a ban, so the balanced purpose is B.",
+   "B": "Profitability versus rural beekeeping is not the passage's focus; its purpose is to weigh benefits against the need for management (C).",
+   "D": "The passage does not argue urban insects are healthier; it explains that urban beekeeping is useful but must be managed (C).",
+   "E": "A history of city honey production is not the main purpose; the passage's aim is the balanced point in B."
+  },
+  "explanation": "The correct answer is C. To explain that urban beekeeping can be useful but must be managed carefully.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "main idea"
+  ]
+ },
+ {
+  "id": "qc-rc-c1-q2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "easy",
+  "groupId": "rc-c1",
+  "orderIndex": 1,
+  "stem": "According to the passage, why do researchers caution against treating all rooftop hives as equivalent?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Some rooftops are too windy for bees."
+   },
+   {
+    "key": "B",
+    "text": "City bees produce less honey than rural bees."
+   },
+   {
+    "key": "C",
+    "text": "Residents prefer native planting initiatives."
+   },
+   {
+    "key": "D",
+    "text": "Rooftop hives are illegal in most cities."
+   },
+   {
+    "key": "E",
+    "text": "Different neighborhoods offer different levels of forage and seasonal bloom patterns."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
+  },
+  "distractorRationale": {
+   "A": "Wind is not the stated reason; researchers caution because neighborhoods differ in forage and bloom patterns (E).",
+   "B": "The honey-yield comparison is not the cited reason for treating hives differently; varying forage and bloom is (E).",
+   "C": "Resident planting preferences are not given as the caution; the reason is differences in available forage (E).",
+   "D": "Legality is not mentioned as the reason; hives differ because neighborhoods offer different forage and bloom (E)."
+  },
+  "explanation": "The correct answer is E. Different neighborhoods offer different levels of forage and seasonal bloom patterns.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "detail"
+  ]
+ },
+ {
+  "id": "qc-rc-c1-q3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "easy",
+  "groupId": "rc-c1",
+  "orderIndex": 2,
+  "stem": "The passage suggests that a successful urban beekeeping program is most likely to include which of the following?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Only exotic flowers that bloom year-round."
+   },
+   {
+    "key": "B",
+    "text": "Monitoring colony health and planting native species."
+   },
+   {
+    "key": "C",
+    "text": "Maximum possible hive density on every rooftop."
+   },
+   {
+    "key": "D",
+    "text": "Relocating all wild insects outside the city."
+   },
+   {
+    "key": "E",
+    "text": "Focusing exclusively on honey sales."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "Year-round exotic flowers run counter to the passage's emphasis on native species; a successful program monitors colonies and plants natives (B).",
+   "C": "Maximum hive density contradicts the call for careful management; the suggested practice is monitoring health and native planting (B).",
+   "D": "Relocating wild insects is never proposed; the passage points to colony monitoring and native species (B).",
+   "E": "Focusing only on honey sales ignores the management focus; the implied program emphasizes colony health and native planting (B)."
+  },
+  "explanation": "The correct answer is B. Monitoring colony health and planting native species.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "inference"
+  ]
+ },
+ {
+  "id": "qc-rc-c1-q4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "tone/function",
+  "difficulty": "easy",
+  "groupId": "rc-c1",
+  "orderIndex": 3,
+  "stem": "The author's tone toward urban beekeeping is best described as:",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "dismissive and hostile"
+   },
+   {
+    "key": "B",
+    "text": "celebratory and uncritical"
+   },
+   {
+    "key": "C",
+    "text": "sarcastic and playful"
+   },
+   {
+    "key": "D",
+    "text": "balanced and cautious"
+   },
+   {
+    "key": "E",
+    "text": "indifferent and vague"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "The author is not hostile; the tone weighs benefits and risks, making it balanced and cautious (D).",
+   "B": "It is not uncritical praise; the passage stresses careful management, so the tone is balanced and cautious (D).",
+   "C": "There is no sarcasm or playfulness; the measured discussion is balanced and cautious (D).",
+   "E": "The author is engaged rather than indifferent; the tone is balanced and cautious (D)."
+  },
+  "explanation": "The correct answer is D. balanced and cautious",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "tone/function"
+  ]
+ },
+ {
+  "id": "qc-rc-c2-q1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "medium",
+  "groupId": "rc-c2",
+  "orderIndex": 0,
+  "stem": "What is the main idea of the passage?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Temperature monitoring has improved visibility, but firms must balance control with practical risk management."
+   },
+   {
+    "key": "B",
+    "text": "Cold-chain logistics is unnecessary because medicines remain effective at room temperature."
+   },
+   {
+    "key": "C",
+    "text": "Pharmaceutical companies should ship all biologic drugs by air."
+   },
+   {
+    "key": "D",
+    "text": "Sensors have eliminated all delivery delays."
+   },
+   {
+    "key": "E",
+    "text": "Temperature excursions always destroy biologic drugs."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "distractorRationale": {
+   "B": "Contradicts the passage, which treats temperature control as important; the main idea balances visibility with practical risk management (A).",
+   "C": "Shipping all biologics by air is not advocated; the passage's point is balancing control and risk (A).",
+   "D": "The passage does not claim sensors eliminated delays; it argues for balancing control with risk management (A).",
+   "E": "Saying excursions always destroy drugs is too absolute and conflicts with the balanced view in B."
+  },
+  "explanation": "The correct answer is A. Temperature monitoring has improved visibility, but firms must balance control with practical risk management.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "main idea"
+  ]
+ },
+ {
+  "id": "qc-rc-c2-q2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "easy",
+  "groupId": "rc-c2",
+  "orderIndex": 1,
+  "stem": "According to the passage, what tradeoff can tighter control create?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "It reduces the need for sensors."
+   },
+   {
+    "key": "B",
+    "text": "It eliminates all risk in transit."
+   },
+   {
+    "key": "C",
+    "text": "It can increase costs and delay delivery if shipments are held back."
+   },
+   {
+    "key": "D",
+    "text": "It makes medicines cheaper to produce."
+   },
+   {
+    "key": "E",
+    "text": "It guarantees faster warehouse loading."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "Tighter control does not reduce the need for sensors; the stated tradeoff is higher costs and delays from holding shipments (C).",
+   "B": "Control does not eliminate all transit risk; the passage notes it can raise costs and slow delivery (C).",
+   "D": "Tighter control does not make medicines cheaper to produce; it can increase costs and cause delay (C).",
+   "E": "It does not guarantee faster loading; the described tradeoff is added cost and delay when shipments are held (C)."
+  },
+  "explanation": "The correct answer is C. It can increase costs and delay delivery if shipments are held back.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "detail"
+  ]
+ },
+ {
+  "id": "qc-rc-c2-q3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "medium",
+  "groupId": "rc-c2",
+  "orderIndex": 2,
+  "stem": "Which of the following is implied by the passage?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "A brief temperature fluctuation is always harmless."
+   },
+   {
+    "key": "B",
+    "text": "All biologic drugs have identical storage requirements."
+   },
+   {
+    "key": "C",
+    "text": "Clinic staff should ignore sensor data."
+   },
+   {
+    "key": "D",
+    "text": "Risk management is less important than speed."
+   },
+   {
+    "key": "E",
+    "text": "Some shipments may be acceptable even if they experience minor temperature changes."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
+  },
+  "distractorRationale": {
+   "A": "Too absolute; the passage implies some, not all, fluctuations are tolerable, so 'always harmless' overstates it (E).",
+   "B": "Identical storage requirements for all biologics is not implied; what follows is that minor changes may be acceptable (E).",
+   "C": "The passage never suggests ignoring sensor data; the implication is that some shipments survive minor excursions (E).",
+   "D": "It does not rank speed above risk management; the implied point is that minor temperature changes can be acceptable (E)."
+  },
+  "explanation": "The correct answer is E. Some shipments may be acceptable even if they experience minor temperature changes.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "inference"
+  ]
+ },
+ {
+  "id": "qc-rc-c2-q4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "function/tone",
+  "difficulty": "easy",
+  "groupId": "rc-c2",
+  "orderIndex": 3,
+  "stem": "The final sentence primarily serves to:",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "introduce a new problem unrelated to logistics."
+   },
+   {
+    "key": "B",
+    "text": "summarize the author's broader view of the topic."
+   },
+   {
+    "key": "C",
+    "text": "criticize specific companies by name."
+   },
+   {
+    "key": "D",
+    "text": "provide an example of a failed shipment."
+   },
+   {
+    "key": "E",
+    "text": "shift the topic to drug pricing."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "The final sentence does not raise an unrelated problem; it sums up the author's broader view (B).",
+   "C": "No companies are named or criticized; the closing line summarizes the author's overall stance (B).",
+   "D": "It is not a failed-shipment example; it functions as a concluding summary of the author's view (B).",
+   "E": "It does not pivot to drug pricing; the sentence rounds off the author's broader perspective (B)."
+  },
+  "explanation": "The correct answer is B. summarize the author's broader view of the topic.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "function/tone"
+  ]
+ },
+ {
+  "id": "qc-rc-c3-q1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "medium",
+  "groupId": "rc-c3",
+  "orderIndex": 0,
+  "stem": "What is the main idea of the passage?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Digitization makes originals unnecessary."
+   },
+   {
+    "key": "B",
+    "text": "Scholars prefer digital documents because they are always more accurate."
+   },
+   {
+    "key": "C",
+    "text": "Only dramatic artifacts should be digitized."
+   },
+   {
+    "key": "D",
+    "text": "Digitization changes how archives are studied because choices made in the process shape interpretation."
+   },
+   {
+    "key": "E",
+    "text": "Metadata has no effect on research."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "The passage does not claim originals become unnecessary; its main idea is that digitization choices shape interpretation (D).",
+   "B": "It does not say digital documents are always more accurate; the point is that process choices affect study (D).",
+   "C": "Digitizing only dramatic artifacts is not the main idea; the focus is on how choices shape interpretation (D).",
+   "E": "The passage stresses that metadata does affect research, so saying it has no effect contradicts the main idea (D)."
+  },
+  "explanation": "The correct answer is D. Digitization changes how archives are studied because choices made in the process shape interpretation.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "main idea"
+  ]
+ },
+ {
+  "id": "qc-rc-c3-q2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "easy",
+  "groupId": "rc-c3",
+  "orderIndex": 1,
+  "stem": "According to the passage, which aspect of digitization can shape what users notice first?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The resolution, metadata, and annotation used."
+   },
+   {
+    "key": "B",
+    "text": "The color of the archive building."
+   },
+   {
+    "key": "C",
+    "text": "The age of the archivist."
+   },
+   {
+    "key": "D",
+    "text": "The number of visitors in the reading room."
+   },
+   {
+    "key": "E",
+    "text": "The cost of paper storage."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "distractorRationale": {
+   "B": "The building's color is irrelevant; what shapes first impressions is resolution, metadata, and annotation (A).",
+   "C": "The archivist's age is not a factor; the passage cites resolution, metadata, and annotation (A).",
+   "D": "Visitor count in the reading room is not mentioned as shaping attention; technical choices like resolution and metadata are (A).",
+   "E": "Paper storage cost is not the stated factor; resolution, metadata, and annotation shape what users notice (A)."
+  },
+  "explanation": "The correct answer is A. The resolution, metadata, and annotation used.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "detail"
+  ]
+ },
+ {
+  "id": "qc-rc-c3-q3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "easy",
+  "groupId": "rc-c3",
+  "orderIndex": 2,
+  "stem": "The passage suggests that ordinary correspondence may be valuable because it can:",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "become more dramatic when digitized."
+   },
+   {
+    "key": "B",
+    "text": "replace all other archival records."
+   },
+   {
+    "key": "C",
+    "text": "reveal more about daily life."
+   },
+   {
+    "key": "D",
+    "text": "eliminate the need for annotation."
+   },
+   {
+    "key": "E",
+    "text": "reduce the need for search tools."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "Digitization does not make correspondence more dramatic; its value is in revealing daily life (C).",
+   "B": "It does not replace other records; ordinary letters are valuable for what they show about everyday life (C).",
+   "D": "It does not remove the need for annotation; the cited value is insight into daily life (C).",
+   "E": "It does not reduce the need for search tools; the passage values such correspondence for revealing daily life (C)."
+  },
+  "explanation": "The correct answer is C. reveal more about daily life.",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "inference"
+  ]
+ },
+ {
+  "id": "qc-rc-c3-q4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "tone/function",
+  "difficulty": "medium",
+  "groupId": "rc-c3",
+  "orderIndex": 3,
+  "stem": "The author's tone toward digitization is best described as:",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "naive and promotional"
+   },
+   {
+    "key": "B",
+    "text": "mocking and dismissive"
+   },
+   {
+    "key": "C",
+    "text": "uncertain and confused"
+   },
+   {
+    "key": "D",
+    "text": "enthusiastic and absolute"
+   },
+   {
+    "key": "E",
+    "text": "critical but constructive"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
+  },
+  "distractorRationale": {
+   "A": "The author is not naive or promotional; the tone raises concerns while offering guidance, so it is critical but constructive (E).",
+   "B": "There is no mockery; the author critiques yet remains constructive (E).",
+   "C": "The author is not confused but reasoned; the tone is critical but constructive (E).",
+   "D": "The tone is not unqualified enthusiasm; it is critical but constructive (E)."
+  },
+  "explanation": "The correct answer is E. critical but constructive",
+  "estimatedTimeSeconds": 90,
+  "tags": [
+   "tone/function"
+  ]
+ }
 ]

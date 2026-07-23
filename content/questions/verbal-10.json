@@ -1,1158 +1,1158 @@
 [
-  {
-    "id": "qd-cr-01",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "assumption",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A bakery introduced a loyalty card and then saw repeat visits rise. The owner concludes that the card caused the increase in repeat visits.\n\nThe owner's conclusion depends on which of the following assumptions?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "No other change that could raise repeat visits occurred during the same period."
-      },
-      {
-        "key": "B",
-        "text": "Customers prefer loyalty cards to discount coupons."
-      },
-      {
-        "key": "C",
-        "text": "Repeat visits are more profitable than first-time visits."
-      },
-      {
-        "key": "D",
-        "text": "Every customer signed up for the loyalty card."
-      },
-      {
-        "key": "E",
-        "text": "The bakery's prices matched those of competitors."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "Whether customers like cards better than coupons is irrelevant; the owner only needs to rule out other causes of the rise, not compare promotion types.",
-      "C": "The profitability of repeat visits says nothing about what caused them to increase, which is the gap the assumption must fill.",
-      "D": "The conclusion does not require universal sign-up; even partial adoption could explain a rise, so this overstates what is assumed. The needed assumption is that no other factor caused the increase.",
-      "E": "Matching competitors' prices addresses competitiveness, not whether the card rather than some other change drove the rise in repeat visits."
-    },
-    "explanation": "The owner attributes the rise solely to the card; this holds only if no other factor (a new product, more foot traffic, etc.) explains the increase. (A) states exactly that assumption.",
-    "estimatedTimeSeconds": 105
+ {
+  "id": "qd-cr-01",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "assumption",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A bakery introduced a loyalty card and then saw repeat visits rise. The owner concludes that the card caused the increase in repeat visits.\n\nThe owner's conclusion depends on which of the following assumptions?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Customers prefer loyalty cards to discount coupons."
+   },
+   {
+    "key": "B",
+    "text": "No other change that could raise repeat visits occurred during the same period."
+   },
+   {
+    "key": "C",
+    "text": "Repeat visits are more profitable than first-time visits."
+   },
+   {
+    "key": "D",
+    "text": "Every customer signed up for the loyalty card."
+   },
+   {
+    "key": "E",
+    "text": "The bakery's prices matched those of competitors."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
   },
-  {
-    "id": "qd-cr-02",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "weaken",
-    "difficulty": "easy",
-    "orderIndex": 0,
-    "stem": "A town installed streetlights on several roads, and nighttime traffic accidents subsequently fell. Officials claim the lights reduced the accidents.\n\nWhich of the following, if true, most weakens the claim?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The lights are costly to maintain."
-      },
-      {
-        "key": "B",
-        "text": "A nearby factory closed during the same period, sharply reducing late-night driving on those roads."
-      },
-      {
-        "key": "C",
-        "text": "Daytime accident counts were unchanged."
-      },
-      {
-        "key": "D",
-        "text": "Drivers reported feeling safer after the lights were installed."
-      },
-      {
-        "key": "E",
-        "text": "Neighboring towns also installed streetlights."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Maintenance cost is irrelevant to whether the lights, rather than something else, reduced accidents; it attacks the policy's value, not the causal claim.",
-      "C": "Unchanged daytime counts are consistent with the lights working at night, so this fails to weaken the claim. The factory closure (B) supplies an alternative cause for the nighttime drop.",
-      "D": "Drivers feeling safer is subjective and, if anything, weakly supports the lights; it does not provide an alternative cause for fewer accidents.",
-      "E": "What neighboring towns did has no bearing on why accidents fell on these particular roads."
-    },
-    "explanation": "If far fewer cars were on the roads at night because the factory closed, the drop in accidents could be due to reduced exposure rather than the lights — undermining the causal claim.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "Whether customers like cards better than coupons is irrelevant; the owner only needs to rule out other causes of the rise, not compare promotion types.",
+   "C": "The profitability of repeat visits says nothing about what caused them to increase, which is the gap the assumption must fill.",
+   "D": "The conclusion does not require universal sign-up; even partial adoption could explain a rise, so this overstates what is assumed. The needed assumption is that no other factor caused the increase.",
+   "E": "Matching competitors' prices addresses competitiveness, not whether the card rather than some other change drove the rise in repeat visits."
   },
-  {
-    "id": "qd-cr-03",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "strengthen",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A nutritionist argues that a new cereal lowers cholesterol, citing that participants who ate it daily for eight weeks had lower cholesterol afterward.\n\nWhich of the following, if true, most strengthens the argument?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The cereal tastes better than competing brands."
-      },
-      {
-        "key": "B",
-        "text": "A comparable group who did not eat the cereal showed no change in cholesterol over the same eight weeks."
-      },
-      {
-        "key": "C",
-        "text": "The cereal is high in dietary fiber."
-      },
-      {
-        "key": "D",
-        "text": "Cholesterol can also be lowered through exercise."
-      },
-      {
-        "key": "E",
-        "text": "The study ran for a full eight weeks."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Better taste does not show the cereal lowers cholesterol; it is irrelevant to the causal claim. A control group with no change (B) isolates the cereal as the cause.",
-      "C": "High fiber merely offers a possible mechanism, but it does not establish that this cereal actually produced the observed drop in this study.",
-      "D": "That exercise can also lower cholesterol introduces an alternative cause, which weakens rather than strengthens the argument.",
-      "E": "Confirming the study ran the full eight weeks restates a premise and adds no support for the cause-and-effect conclusion."
-    },
-    "explanation": "A control group with no change rules out the possibility that cholesterol fell for everyone regardless of the cereal, isolating the cereal as the cause.",
-    "estimatedTimeSeconds": 105
+  "explanation": "The owner attributes the rise solely to the card; this holds only if no other factor (a new product, more foot traffic, etc.) explains the increase. (B) states exactly that assumption.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-02",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "weaken",
+  "difficulty": "easy",
+  "orderIndex": 0,
+  "stem": "A town installed streetlights on several roads, and nighttime traffic accidents subsequently fell. Officials claim the lights reduced the accidents.\n\nWhich of the following, if true, most weakens the claim?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The lights are costly to maintain."
+   },
+   {
+    "key": "B",
+    "text": "Daytime accident counts were unchanged."
+   },
+   {
+    "key": "C",
+    "text": "Drivers reported feeling safer after the lights were installed."
+   },
+   {
+    "key": "D",
+    "text": "A nearby factory closed during the same period, sharply reducing late-night driving on those roads."
+   },
+   {
+    "key": "E",
+    "text": "Neighboring towns also installed streetlights."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
   },
-  {
-    "id": "qd-cr-04",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "inference",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "Only those who completed the safety course received a badge. No contractor completed the safety course.\n\nWhich of the following must be true?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "No contractor received a badge."
-      },
-      {
-        "key": "B",
-        "text": "Every employee received a badge."
-      },
-      {
-        "key": "C",
-        "text": "Some contractors received badges."
-      },
-      {
-        "key": "D",
-        "text": "All badge holders are contractors."
-      },
-      {
-        "key": "E",
-        "text": "The safety course was mandatory."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "Nothing is stated about employees or who did complete the course, so a universal claim about employees cannot be deduced. Only that no contractor got a badge follows.",
-      "C": "This directly contradicts the premises: since no contractor completed the course, none could have received a badge.",
-      "D": "The premises say badge holders completed the course, not that they are contractors; this reverses and overreaches the given relationship.",
-      "E": "Whether the course was mandatory is never addressed and cannot be inferred from the statements."
-    },
-    "explanation": "Since a badge requires completing the course and no contractor completed it, no contractor could have received a badge.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "Maintenance cost is irrelevant to whether the lights, rather than something else, reduced accidents; it attacks the policy's value, not the causal claim.",
+   "B": "Unchanged daytime counts are consistent with the lights working at night, so this fails to weaken the claim. The factory closure (D) supplies an alternative cause for the nighttime drop.",
+   "C": "Drivers feeling safer is subjective and, if anything, weakly supports the lights; it does not provide an alternative cause for fewer accidents.",
+   "E": "What neighboring towns did has no bearing on why accidents fell on these particular roads."
   },
-  {
-    "id": "qd-cr-05",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "flaw",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "Critic: A poll shows that most readers favor the magazine's new layout, so the new layout is objectively better than the old one.\n\nThe critic's reasoning is most vulnerable to the objection that it",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "fails to specify how much more readers preferred the new layout to the old one."
-      },
-      {
-        "key": "B",
-        "text": "confuses what is popular with what is objectively better."
-      },
-      {
-        "key": "C",
-        "text": "overlooks the possibility that readers who disliked the new layout did not respond to the poll."
-      },
-      {
-        "key": "D",
-        "text": "assumes that a layout preferred today will still be preferred in the future."
-      },
-      {
-        "key": "E",
-        "text": "treats the preferences of the magazine's readers as representative of all readers."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The flaw is not a missing margin of preference; even a large majority would still only show popularity, not objective superiority.",
-      "C": "Possible non-response is a real survey concern but not the critic's central error, which is equating popularity with objective quality.",
-      "D": "The argument makes no claim about future preferences, so durability over time is not the vulnerability.",
-      "E": "Representativeness of all readers is a sampling issue, but the core flaw is treating what is popular as what is objectively better."
-    },
-    "explanation": "Preference among readers establishes popularity, not objective quality; treating the two as the same is the flaw.",
-    "estimatedTimeSeconds": 105
+  "explanation": "If far fewer cars were on the roads at night because the factory closed, the drop in accidents could be due to reduced exposure rather than the lights — undermining the causal claim.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-03",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "strengthen",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A nutritionist argues that a new cereal lowers cholesterol, citing that participants who ate it daily for eight weeks had lower cholesterol afterward.\n\nWhich of the following, if true, most strengthens the argument?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "A comparable group who did not eat the cereal showed no change in cholesterol over the same eight weeks."
+   },
+   {
+    "key": "B",
+    "text": "The cereal tastes better than competing brands."
+   },
+   {
+    "key": "C",
+    "text": "The cereal is high in dietary fiber."
+   },
+   {
+    "key": "D",
+    "text": "Cholesterol can also be lowered through exercise."
+   },
+   {
+    "key": "E",
+    "text": "The study ran for a full eight weeks."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
   },
-  {
-    "id": "qd-cr-06",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "paradox",
-    "difficulty": "easy",
-    "orderIndex": 0,
-    "stem": "Despite cutting its advertising budget in half this year, a company saw its sales rise.\n\nWhich of the following, if true, best explains this result?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Each of the company's main competitors raised prices sharply this year, driving many of their customers to the company."
-      },
-      {
-        "key": "B",
-        "text": "The company's past advertisements had won industry awards."
-      },
-      {
-        "key": "C",
-        "text": "Advertising generally tends to increase a company's sales."
-      },
-      {
-        "key": "D",
-        "text": "The company hired a new marketing director this year."
-      },
-      {
-        "key": "E",
-        "text": "Sales fell at the company's largest rival the previous year."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "Past award-winning ads do not explain why sales rose this year after the budget was cut; it concerns prior advertising quality, not the current paradox.",
-      "C": "Saying advertising usually raises sales deepens the puzzle rather than resolving it, since the company spent less yet sold more.",
-      "D": "A new marketing director is too vague to explain the rise; it names no mechanism, whereas competitors raising prices (A) directly redirects customers.",
-      "E": "A rival's sales falling the previous year is about a different period and does not explain this year's increase."
-    },
-    "explanation": "A large shift of customers from competitors who raised prices explains how sales could rise even though the company spent less on advertising.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "B": "Better taste does not show the cereal lowers cholesterol; it is irrelevant to the causal claim. A control group with no change (A) isolates the cereal as the cause.",
+   "C": "High fiber merely offers a possible mechanism, but it does not establish that this cereal actually produced the observed drop in this study.",
+   "D": "That exercise can also lower cholesterol introduces an alternative cause, which weakens rather than strengthens the argument.",
+   "E": "Confirming the study ran the full eight weeks restates a premise and adds no support for the cause-and-effect conclusion."
   },
-  {
-    "id": "qd-cr-07",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "evaluate",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A city plans to reduce downtown congestion by raising parking fees.\n\nTo evaluate whether the plan will achieve its goal, it would be most useful to know which of the following?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Whether most people who drive downtown have a practical alternative to driving there."
-      },
-      {
-        "key": "B",
-        "text": "How much additional revenue the higher fees will raise."
-      },
-      {
-        "key": "C",
-        "text": "When the new fees will take effect."
-      },
-      {
-        "key": "D",
-        "text": "Which downtown streets are currently the busiest."
-      },
-      {
-        "key": "E",
-        "text": "How neighboring cities set their parking fees."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "Revenue raised measures a side effect, not whether higher fees actually cut the number of cars downtown, which is the plan's stated goal.",
-      "C": "The timing of the fees does not help judge whether they will reduce congestion. Whether drivers have alternatives (A) is what determines success.",
-      "D": "Knowing which streets are busiest describes the current problem but does not test whether the fee increase will change driving behavior.",
-      "E": "Neighboring cities' fees are a comparison point, not evidence about how this city's drivers will respond."
-    },
-    "explanation": "If drivers have no alternative, higher fees will not reduce how many drive downtown; whether alternatives exist is decisive for the plan's success.",
-    "estimatedTimeSeconds": 105
+  "explanation": "A control group with no change rules out the possibility that cholesterol fell for everyone regardless of the cereal, isolating the cereal as the cause.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-04",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "inference",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "Only those who completed the safety course received a badge. No contractor completed the safety course.\n\nWhich of the following must be true?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Every employee received a badge."
+   },
+   {
+    "key": "B",
+    "text": "Some contractors received badges."
+   },
+   {
+    "key": "C",
+    "text": "No contractor received a badge."
+   },
+   {
+    "key": "D",
+    "text": "All badge holders are contractors."
+   },
+   {
+    "key": "E",
+    "text": "The safety course was mandatory."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
   },
-  {
-    "id": "qd-cr-08",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "weaken",
-    "difficulty": "easy",
-    "orderIndex": 0,
-    "stem": "Manager: Our new sales-training program works — representatives who completed it now outperform those who did not.\n\nWhich of the following, if true, most weakens the conclusion that the program causes better performance?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The program is shorter than the previous one."
-      },
-      {
-        "key": "B",
-        "text": "Only the company's most experienced representatives were selected to take the program."
-      },
-      {
-        "key": "C",
-        "text": "Companywide sales rose this year."
-      },
-      {
-        "key": "D",
-        "text": "The representatives said they enjoyed the program."
-      },
-      {
-        "key": "E",
-        "text": "Training programs are common in the industry."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "A shorter program does not undermine the causal claim; it concerns the program's length, not whether prior skill explains the performance gap.",
-      "C": "A companywide sales rise affects everyone equally and so cannot explain why the trained group specifically outperforms the others.",
-      "D": "Representatives enjoying the program speaks to satisfaction, not to whether the program, rather than preexisting ability, caused better performance.",
-      "E": "That training is common in the industry is background and provides no alternative explanation for the gap. Selecting the most experienced reps (B) does."
-    },
-    "explanation": "If the strongest representatives were the ones chosen for the program, their superior performance may reflect prior skill, not the program — a selection bias that undercuts the causal claim.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "Nothing is stated about employees or who did complete the course, so a universal claim about employees cannot be deduced. Only that no contractor got a badge follows.",
+   "B": "This directly contradicts the premises: since no contractor completed the course, none could have received a badge.",
+   "D": "The premises say badge holders completed the course, not that they are contractors; this reverses and overreaches the given relationship.",
+   "E": "Whether the course was mandatory is never addressed and cannot be inferred from the statements."
   },
-  {
-    "id": "qd-cr-09",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "inference",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "Every book in the store's sale section is a paperback. Some paperbacks in the store are not on sale.\n\nWhich of the following must be true?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Some books in the store are not in the sale section."
-      },
-      {
-        "key": "B",
-        "text": "All paperbacks in the store are on sale."
-      },
-      {
-        "key": "C",
-        "text": "No hardcover books are in the store."
-      },
-      {
-        "key": "D",
-        "text": "Some books in the sale section are hardcovers."
-      },
-      {
-        "key": "E",
-        "text": "Most of the store's books are paperbacks."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "This contradicts the premise that some paperbacks are not on sale, so it cannot follow.",
-      "C": "Nothing rules out hardcovers existing in the store; the premises only describe the sale section and paperbacks.",
-      "D": "Every sale-section book is a paperback, so claiming some are hardcovers directly contradicts the premise.",
-      "E": "No information is given about the proportion of paperbacks, so 'most' cannot be inferred. Only that some books lie outside the sale section follows."
-    },
-    "explanation": "A paperback that is not on sale cannot be in the sale section, so at least one book in the store lies outside the sale section.",
-    "estimatedTimeSeconds": 105
+  "explanation": "Since a badge requires completing the course and no contractor completed it, no contractor could have received a badge.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-05",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "flaw",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "Critic: A poll shows that most readers favor the magazine's new layout, so the new layout is objectively better than the old one.\n\nThe critic's reasoning is most vulnerable to the objection that it",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "fails to specify how much more readers preferred the new layout to the old one."
+   },
+   {
+    "key": "B",
+    "text": "overlooks the possibility that readers who disliked the new layout did not respond to the poll."
+   },
+   {
+    "key": "C",
+    "text": "assumes that a layout preferred today will still be preferred in the future."
+   },
+   {
+    "key": "D",
+    "text": "treats the preferences of the magazine's readers as representative of all readers."
+   },
+   {
+    "key": "E",
+    "text": "confuses what is popular with what is objectively better."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
   },
-  {
-    "id": "qd-cr-10",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "strengthen",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "Researcher: Cities with more bike lanes tend to have lower obesity rates, so building bike lanes reduces obesity.\n\nWhich of the following, if true, most strengthens the argument?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Bike lanes are popular with city residents."
-      },
-      {
-        "key": "B",
-        "text": "In several cities, obesity rates declined in the years after new bike lanes were added."
-      },
-      {
-        "key": "C",
-        "text": "People who are obese rarely ride bicycles."
-      },
-      {
-        "key": "D",
-        "text": "Bike lanes reduce automobile traffic."
-      },
-      {
-        "key": "E",
-        "text": "Cycling burns a substantial number of calories."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Popularity of bike lanes does not show they reduce obesity; it is irrelevant to the causal claim about the correlation.",
-      "C": "That obese people rarely cycle suggests reverse causation or self-selection, which weakens rather than strengthens the argument.",
-      "D": "Reduced car traffic is a different effect of bike lanes and does not connect them to lower obesity. Obesity falling after lanes are added (B) supports the causal direction.",
-      "E": "Cycling burning calories is general background; it does not establish that adding bike lanes actually lowered obesity in these cities."
-    },
-    "explanation": "Showing that obesity fell after bike lanes were added supports the direction of causation, rather than merely a correlation between the two.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "The flaw is not a missing margin of preference; even a large majority would still only show popularity, not objective superiority.",
+   "B": "Possible non-response is a real survey concern but not the critic's central error, which is equating popularity with objective quality.",
+   "C": "The argument makes no claim about future preferences, so durability over time is not the vulnerability.",
+   "D": "Representativeness of all readers is a sampling issue, but the core flaw is treating what is popular as what is objectively better."
   },
-  {
-    "id": "qd-cr-11",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "flaw",
-    "difficulty": "hard",
-    "orderIndex": 0,
-    "stem": "Politician: My opponent argues that we should cut public spending, but he once overspent his own campaign budget. His proposal should therefore be rejected.\n\nThe politician's argument is most vulnerable to criticism on the grounds that it",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "attacks the opponent's character instead of the merits of his proposal."
-      },
-      {
-        "key": "B",
-        "text": "assumes that a single instance of overspending reveals a consistent pattern."
-      },
-      {
-        "key": "C",
-        "text": "fails to specify how much public spending should be cut."
-      },
-      {
-        "key": "D",
-        "text": "overlooks the possibility that cutting public spending could harm the economy."
-      },
-      {
-        "key": "E",
-        "text": "takes for granted that managing a campaign budget resembles managing public funds."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "Whether one instance shows a pattern is a secondary concern; even a genuine pattern of overspending would still not address the proposal's merits, which is the primary flaw.",
-      "C": "Failing to specify the amount of cuts is not the error; the argument's problem is attacking the person, not the lack of detail in the proposal.",
-      "D": "Possible economic harm from cuts is a substantive counterpoint the politician never raises, but the criticized flaw is the ad hominem attack itself.",
-      "E": "The weak analogy between campaign and public funds is a real gap, yet the more fundamental flaw is rejecting the proposal by attacking the opponent's character (A)."
-    },
-    "explanation": "Citing the opponent's past behavior rather than addressing the proposal itself is an ad hominem attack, which does not bear on whether the proposal is sound.",
-    "estimatedTimeSeconds": 105
+  "explanation": "Preference among readers establishes popularity, not objective quality; treating the two as the same is the flaw.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-06",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "paradox",
+  "difficulty": "easy",
+  "orderIndex": 0,
+  "stem": "Despite cutting its advertising budget in half this year, a company saw its sales rise.\n\nWhich of the following, if true, best explains this result?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The company's past advertisements had won industry awards."
+   },
+   {
+    "key": "B",
+    "text": "Each of the company's main competitors raised prices sharply this year, driving many of their customers to the company."
+   },
+   {
+    "key": "C",
+    "text": "Advertising generally tends to increase a company's sales."
+   },
+   {
+    "key": "D",
+    "text": "The company hired a new marketing director this year."
+   },
+   {
+    "key": "E",
+    "text": "Sales fell at the company's largest rival the previous year."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
   },
-  {
-    "id": "qd-cr-12",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "paradox",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A store moved its bestselling items from the front to the back. Those items then sold slightly less, yet the store's overall sales increased.\n\nWhich of the following best explains the increase in overall sales?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "The bestselling items continued to draw customers into the store after the move."
-      },
-      {
-        "key": "B",
-        "text": "To reach the bestsellers at the back, customers walked past many other products and bought more of them."
-      },
-      {
-        "key": "C",
-        "text": "The bestselling items still accounted for most of the store's individual sales."
-      },
-      {
-        "key": "D",
-        "text": "Customers who came for the bestsellers spent slightly less on those items than before."
-      },
-      {
-        "key": "E",
-        "text": "Moving the bestsellers freed up space near the entrance for a new display."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "If the bestsellers still drew customers in, that explains foot traffic but not the increase in overall sales; the lift comes from those customers buying other items (B).",
-      "C": "That bestsellers still account for most individual sales does not explain how total sales rose while those very items sold less.",
-      "D": "Customers spending slightly less on the bestsellers describes the decline, deepening the puzzle rather than explaining the overall increase.",
-      "E": "Freeing up entrance space is vague and names no actual added sales, whereas routing customers past more goods (B) directly drives the increase."
-    },
-    "explanation": "Routing customers past more merchandise raises purchases of other items, which can lift overall sales even as the bestsellers sell a bit less.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "Past award-winning ads do not explain why sales rose this year after the budget was cut; it concerns prior advertising quality, not the current paradox.",
+   "C": "Saying advertising usually raises sales deepens the puzzle rather than resolving it, since the company spent less yet sold more.",
+   "D": "A new marketing director is too vague to explain the rise; it names no mechanism, whereas competitors raising prices (B) directly redirects customers.",
+   "E": "A rival's sales falling the previous year is about a different period and does not explain this year's increase."
   },
-  {
-    "id": "qd-cr-13",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "assumption",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "A school district will provide every student with a tablet in order to raise test scores, reasoning that students who already own tablets tend to score higher.\n\nThe plan depends on which of the following assumptions?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Tablets are affordable for the district to purchase in bulk."
-      },
-      {
-        "key": "B",
-        "text": "The higher scores of current tablet owners are due to the tablets themselves, not to other advantages those students have."
-      },
-      {
-        "key": "C",
-        "text": "Every student will actually use the tablet provided."
-      },
-      {
-        "key": "D",
-        "text": "Teachers in the district support the change."
-      },
-      {
-        "key": "E",
-        "text": "The tablets will remain usable for several years."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Affordability concerns feasibility, not whether tablets cause higher scores; the plan can be assumed affordable yet still fail if tablets are not the true cause.",
-      "C": "Whether students use the tablets is a separate practical condition; the core assumption is that the tablet itself, not other advantages, produces the higher scores.",
-      "D": "Teacher support relates to implementation, not to whether the correlation between tablet ownership and scores reflects causation.",
-      "E": "How long the tablets last addresses durability, not the causal assumption that tablets, rather than students' other advantages, raise scores."
-    },
-    "explanation": "The plan assumes the tablet causes the higher scores. If tablet owners score higher because of other advantages (e.g., wealth), giving tablets to all students would not reproduce the effect.",
-    "estimatedTimeSeconds": 105
+  "explanation": "A large shift of customers from competitors who raised prices explains how sales could rise even though the company spent less on advertising.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-07",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "evaluate",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A city plans to reduce downtown congestion by raising parking fees.\n\nTo evaluate whether the plan will achieve its goal, it would be most useful to know which of the following?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "How much additional revenue the higher fees will raise."
+   },
+   {
+    "key": "B",
+    "text": "When the new fees will take effect."
+   },
+   {
+    "key": "C",
+    "text": "Which downtown streets are currently the busiest."
+   },
+   {
+    "key": "D",
+    "text": "Whether most people who drive downtown have a practical alternative to driving there."
+   },
+   {
+    "key": "E",
+    "text": "How neighboring cities set their parking fees."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
   },
-  {
-    "id": "qd-cr-14",
-    "section": "verbal",
-    "type": "critical_reasoning",
-    "topic": "evaluate",
-    "difficulty": "medium",
-    "orderIndex": 0,
-    "stem": "An airline claims that its new boarding procedure speeds up boarding compared with the old one.\n\nTo evaluate this claim, it would be most helpful to determine which of the following?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Whether the new procedure was tested on flights of the same size and aircraft type as the old procedure."
-      },
-      {
-        "key": "B",
-        "text": "Whether the time saved during boarding allows the airline's flights to depart on schedule."
-      },
-      {
-        "key": "C",
-        "text": "Whether the airlines that board fastest all use a procedure like the new one."
-      },
-      {
-        "key": "D",
-        "text": "Whether the new procedure speeds up the unloading of passengers as well."
-      },
-      {
-        "key": "E",
-        "text": "Whether gate agents followed the new procedure correctly on every test flight."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "On-time departures measure a downstream benefit, not whether the new procedure itself is faster than the old; a fair head-to-head comparison (A) is what is needed.",
-      "C": "What the fastest-boarding airlines use is an outside correlation that does not test this airline's own before-and-after claim.",
-      "D": "Speeding up unloading concerns a different process entirely and is irrelevant to evaluating the boarding-speed claim.",
-      "E": "Whether agents followed the procedure correctly matters only secondarily; the decisive issue is whether the two procedures were tested under comparable conditions."
-    },
-    "explanation": "A fair comparison requires similar conditions; if the procedures were tested on very different flights, any difference in boarding time may be due to those differences rather than the procedure.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "Revenue raised measures a side effect, not whether higher fees actually cut the number of cars downtown, which is the plan's stated goal.",
+   "B": "The timing of the fees does not help judge whether they will reduce congestion. Whether drivers have alternatives (D) is what determines success.",
+   "C": "Knowing which streets are busiest describes the current problem but does not test whether the fee increase will change driving behavior.",
+   "E": "Neighboring cities' fees are a comparison point, not evidence about how this city's drivers will respond."
   },
-  {
-    "id": "qd-rc-d1-q1",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "main idea",
-    "difficulty": "medium",
-    "groupId": "rc-d1",
-    "orderIndex": 0,
-    "stem": "The primary purpose of the passage is to",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "argue that coral gardening should be abandoned in favor of breeding heat-tolerant strains."
-      },
-      {
-        "key": "B",
-        "text": "describe efforts to restore coral reefs while noting their limitations and the need to address ocean warming."
-      },
-      {
-        "key": "C",
-        "text": "prove that coral reefs can no longer be saved."
-      },
-      {
-        "key": "D",
-        "text": "compare the financial costs of two restoration techniques in detail."
-      },
-      {
-        "key": "E",
-        "text": "celebrate the success of underwater coral nurseries."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The passage does not advocate abandoning coral gardening; it presents both gardening and heat-tolerant strains as complementary efforts, so this misstates the purpose.",
-      "C": "The passage is not defeatist about reefs; it describes restoration efforts and their value alongside emissions cuts, the opposite of declaring reefs unsavable.",
-      "D": "A detailed cost comparison of two techniques is not the focus; the passage gives a balanced overview rather than a financial analysis.",
-      "E": "The passage notes limitations rather than simply celebrating nurseries, so an unqualified celebration overstates its tone."
-    },
-    "explanation": "The passage presents restoration techniques, their drawbacks, and the conclusion that they help only alongside emissions cuts — a balanced overview, which (B) captures.",
-    "estimatedTimeSeconds": 105
+  "explanation": "If drivers have no alternative, higher fees will not reduce how many drive downtown; whether alternatives exist is decisive for the plan's success.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-08",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "weaken",
+  "difficulty": "easy",
+  "orderIndex": 0,
+  "stem": "Manager: Our new sales-training program works — representatives who completed it now outperform those who did not.\n\nWhich of the following, if true, most weakens the conclusion that the program causes better performance?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Only the company's most experienced representatives were selected to take the program."
+   },
+   {
+    "key": "B",
+    "text": "The program is shorter than the previous one."
+   },
+   {
+    "key": "C",
+    "text": "Companywide sales rose this year."
+   },
+   {
+    "key": "D",
+    "text": "The representatives said they enjoyed the program."
+   },
+   {
+    "key": "E",
+    "text": "Training programs are common in the industry."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
   },
-  {
-    "id": "qd-rc-d1-q2",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "detail",
-    "difficulty": "easy",
-    "groupId": "rc-d1",
-    "orderIndex": 1,
-    "stem": "According to the passage, coral gardening involves",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "breeding heat-tolerant strains in laboratories."
-      },
-      {
-        "key": "B",
-        "text": "growing coral fragments in nurseries and transplanting them onto reefs."
-      },
-      {
-        "key": "C",
-        "text": "reducing greenhouse-gas emissions at their source."
-      },
-      {
-        "key": "D",
-        "text": "relocating fish to degraded reefs."
-      },
-      {
-        "key": "E",
-        "text": "covering the ocean floor with artificial structures."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "Breeding heat-tolerant strains in labs describes the 'super corals' approach, not coral gardening, which grows and transplants fragments.",
-      "C": "Cutting emissions at the source is the broader solution the passage urges, not the definition of coral gardening.",
-      "D": "Relocating fish is never described as part of coral gardening, which involves growing coral fragments and transplanting them onto reefs.",
-      "E": "Covering the ocean floor with artificial structures is not what the passage describes; gardening means transplanting nursery-grown coral fragments."
-    },
-    "explanation": "The passage defines coral gardening as growing fragments in underwater nurseries and transplanting them onto degraded reefs.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "B": "A shorter program does not undermine the causal claim; it concerns the program's length, not whether prior skill explains the performance gap.",
+   "C": "A companywide sales rise affects everyone equally and so cannot explain why the trained group specifically outperforms the others.",
+   "D": "Representatives enjoying the program speaks to satisfaction, not to whether the program, rather than preexisting ability, caused better performance.",
+   "E": "That training is common in the industry is background and provides no alternative explanation for the gap. Selecting the most experienced reps (A) does."
   },
-  {
-    "id": "qd-rc-d1-q3",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "inference",
-    "difficulty": "easy",
-    "groupId": "rc-d1",
-    "orderIndex": 2,
-    "stem": "The passage suggests that \"super corals\" would be especially valuable because they",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "grow faster than gardened corals."
-      },
-      {
-        "key": "B",
-        "text": "could survive the heat stress that threatens ordinary corals."
-      },
-      {
-        "key": "C",
-        "text": "are cheaper to produce than nursery corals."
-      },
-      {
-        "key": "D",
-        "text": "would increase the genetic diversity of reefs."
-      },
-      {
-        "key": "E",
-        "text": "eliminate the need to reduce emissions."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The passage values super corals for surviving heat, not for faster growth; growth speed is not the stated benefit.",
-      "C": "Lower cost is not the cited advantage; super corals are valued because they can withstand the heat stress that threatens ordinary corals.",
-      "D": "Genetic diversity is not the reason given; their value lies in tolerating future warming.",
-      "E": "The passage stresses that emissions still must be reduced, so super corals do not eliminate that need."
-    },
-    "explanation": "Super corals are described as naturally heat-tolerant strains that \"might withstand future warming,\" so their value lies in surviving heat stress.",
-    "estimatedTimeSeconds": 105
+  "explanation": "If the strongest representatives were the ones chosen for the program, their superior performance may reflect prior skill, not the program — a selection bias that undercuts the causal claim.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-09",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "inference",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "Every book in the store's sale section is a paperback. Some paperbacks in the store are not on sale.\n\nWhich of the following must be true?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "All paperbacks in the store are on sale."
+   },
+   {
+    "key": "B",
+    "text": "No hardcover books are in the store."
+   },
+   {
+    "key": "C",
+    "text": "Some books in the store are not in the sale section."
+   },
+   {
+    "key": "D",
+    "text": "Some books in the sale section are hardcovers."
+   },
+   {
+    "key": "E",
+    "text": "Most of the store's books are paperbacks."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
   },
-  {
-    "id": "qd-rc-d1-q4",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "tone",
-    "difficulty": "medium",
-    "groupId": "rc-d1",
-    "orderIndex": 3,
-    "stem": "The author's attitude toward coral restoration is best described as",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "unreserved enthusiasm."
-      },
-      {
-        "key": "B",
-        "text": "open hostility."
-      },
-      {
-        "key": "C",
-        "text": "cautious support."
-      },
-      {
-        "key": "D",
-        "text": "complete indifference."
-      },
-      {
-        "key": "E",
-        "text": "resigned hopelessness."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "C"
-    },
-    "distractorRationale": {
-      "A": "Unreserved enthusiasm overstates the author, who repeatedly notes limitations and conditions rather than praising without reservation.",
-      "B": "There is no hostility; the author acknowledges encouraging results, indicating support rather than opposition.",
-      "D": "The author is clearly engaged with the topic, so indifference contradicts the evident concern and qualified endorsement.",
-      "E": "The author is not hopeless; noting that restoration helps alongside emissions cuts reflects cautious support, not resignation."
-    },
-    "explanation": "The author acknowledges encouraging results yet repeatedly notes limitations and conditions, reflecting cautious support.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "This contradicts the premise that some paperbacks are not on sale, so it cannot follow.",
+   "B": "Nothing rules out hardcovers existing in the store; the premises only describe the sale section and paperbacks.",
+   "D": "Every sale-section book is a paperback, so claiming some are hardcovers directly contradicts the premise.",
+   "E": "No information is given about the proportion of paperbacks, so 'most' cannot be inferred. Only that some books lie outside the sale section follows."
   },
-  {
-    "id": "qd-rc-d2-q1",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "main idea",
-    "difficulty": "medium",
-    "groupId": "rc-d2",
-    "orderIndex": 0,
-    "stem": "The passage is primarily concerned with",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "predicting the imminent collapse of major cities."
-      },
-      {
-        "key": "B",
-        "text": "examining how remote work is reshaping, rather than emptying, urban areas."
-      },
-      {
-        "key": "C",
-        "text": "advising individual workers on where they should live."
-      },
-      {
-        "key": "D",
-        "text": "criticizing the tax policies of municipal governments."
-      },
-      {
-        "key": "E",
-        "text": "describing the software tools that make remote work possible."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The passage explicitly argues cities are being reshaped, not collapsing, so predicting imminent collapse contradicts its thesis.",
-      "C": "The passage analyzes a broad trend rather than advising individual workers on where to live.",
-      "D": "Municipal tax policies are mentioned only as strained budgets, not criticized; this is a detail, not the primary concern.",
-      "E": "The software enabling remote work is not the focus; the passage concerns how remote work redistributes urban activity."
-    },
-    "explanation": "The passage argues that work is being redistributed within and around cities rather than abandoned, making (B) the central concern.",
-    "estimatedTimeSeconds": 105
+  "explanation": "A paperback that is not on sale cannot be in the sale section, so at least one book in the store lies outside the sale section.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-10",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "strengthen",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "Researcher: Cities with more bike lanes tend to have lower obesity rates, so building bike lanes reduces obesity.\n\nWhich of the following, if true, most strengthens the argument?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Bike lanes are popular with city residents."
+   },
+   {
+    "key": "B",
+    "text": "People who are obese rarely ride bicycles."
+   },
+   {
+    "key": "C",
+    "text": "Bike lanes reduce automobile traffic."
+   },
+   {
+    "key": "D",
+    "text": "Cycling burns a substantial number of calories."
+   },
+   {
+    "key": "E",
+    "text": "In several cities, obesity rates declined in the years after new bike lanes were added."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
   },
-  {
-    "id": "qd-rc-d2-q2",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "detail",
-    "difficulty": "easy",
-    "groupId": "rc-d2",
-    "orderIndex": 1,
-    "stem": "According to the passage, which of the following has proved resilient despite the shift to remote work?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Downtown office occupancy."
-      },
-      {
-        "key": "B",
-        "text": "Commercial property tax revenue."
-      },
-      {
-        "key": "C",
-        "text": "Residential demand in many large cities."
-      },
-      {
-        "key": "D",
-        "text": "Daily commuting into city centers."
-      },
-      {
-        "key": "E",
-        "text": "Downtown foot traffic."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "C"
-    },
-    "distractorRationale": {
-      "A": "Downtown office occupancy is presented as having declined, not as resilient; the passage names residential demand as resilient.",
-      "B": "Commercial property tax revenue is described as strained, the opposite of resilient.",
-      "D": "Daily commuting into city centers has fallen with remote work, so it is not the resilient element.",
-      "E": "Downtown foot traffic is cited among the strained items, whereas residential demand in large cities is what proved resilient."
-    },
-    "explanation": "The passage states that \"residential demand in many large cities has proved resilient.\"",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "Popularity of bike lanes does not show they reduce obesity; it is irrelevant to the causal claim about the correlation.",
+   "B": "That obese people rarely cycle suggests reverse causation or self-selection, which weakens rather than strengthens the argument.",
+   "C": "Reduced car traffic is a different effect of bike lanes and does not connect them to lower obesity. Obesity falling after lanes are added (E) supports the causal direction.",
+   "D": "Cycling burning calories is general background; it does not establish that adding bike lanes actually lowered obesity in these cities."
   },
-  {
-    "id": "qd-rc-d2-q3",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "inference",
-    "difficulty": "easy",
-    "groupId": "rc-d2",
-    "orderIndex": 2,
-    "stem": "The passage implies that some municipal budgets are strained because they",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "depend heavily on downtown commercial activity and property taxes."
-      },
-      {
-        "key": "B",
-        "text": "are legally unable to tax remote workers."
-      },
-      {
-        "key": "C",
-        "text": "have stopped receiving any transit funding."
-      },
-      {
-        "key": "D",
-        "text": "rely chiefly on tourism for revenue."
-      },
-      {
-        "key": "E",
-        "text": "are controlled by suburban governments."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "The passage attributes strained budgets to dependence on downtown activity, not to any legal inability to tax remote workers.",
-      "C": "Nothing says transit funding stopped entirely; the strain stems from reliance on commercial property taxes and downtown foot traffic.",
-      "D": "Tourism is not named as the chief revenue source; the passage points to commercial property taxes and downtown activity.",
-      "E": "The passage does not say suburban governments control these budgets; the strain comes from dependence on downtown commerce."
-    },
-    "explanation": "The passage says the redistribution strains budgets \"that depend on commercial property taxes and downtown foot traffic,\" implying reliance on downtown activity.",
-    "estimatedTimeSeconds": 105
+  "explanation": "Showing that obesity fell after bike lanes were added supports the direction of causation, rather than merely a correlation between the two.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-11",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "flaw",
+  "difficulty": "hard",
+  "orderIndex": 0,
+  "stem": "Politician: My opponent argues that we should cut public spending, but he once overspent his own campaign budget. His proposal should therefore be rejected.\n\nThe politician's argument is most vulnerable to criticism on the grounds that it",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "assumes that a single instance of overspending reveals a consistent pattern."
+   },
+   {
+    "key": "B",
+    "text": "attacks the opponent's character instead of the merits of his proposal."
+   },
+   {
+    "key": "C",
+    "text": "fails to specify how much public spending should be cut."
+   },
+   {
+    "key": "D",
+    "text": "overlooks the possibility that cutting public spending could harm the economy."
+   },
+   {
+    "key": "E",
+    "text": "takes for granted that managing a campaign budget resembles managing public funds."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
   },
-  {
-    "id": "qd-rc-d2-q4",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "function",
-    "difficulty": "easy",
-    "groupId": "rc-d2",
-    "orderIndex": 3,
-    "stem": "The author mentions that former commuters now spend their \"lunch hours and salaries\" near neighborhood centers in order to",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "criticize remote workers for spending money carelessly."
-      },
-      {
-        "key": "B",
-        "text": "illustrate how economic activity is being redistributed geographically."
-      },
-      {
-        "key": "C",
-        "text": "argue that suburbs are superior places to live than downtowns."
-      },
-      {
-        "key": "D",
-        "text": "explain why firms have reduced their office space."
-      },
-      {
-        "key": "E",
-        "text": "show that daily commuting has increased."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The detail is not a criticism of careless spending; it illustrates where economic activity is now occurring.",
-      "C": "The author makes no claim that suburbs are superior places to live; the example shows redistribution of activity, not a ranking.",
-      "D": "Reduced office space is a separate point; the lunch-hours detail illustrates the geographic shift of spending, not why firms cut space.",
-      "E": "The example shows spending moving to neighborhood centers, not that commuting has increased; commuting has in fact declined."
-    },
-    "explanation": "The detail is offered as a concrete example of activity shifting away from downtown cores toward outlying areas.",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "Whether one instance shows a pattern is a secondary concern; even a genuine pattern of overspending would still not address the proposal's merits, which is the primary flaw.",
+   "C": "Failing to specify the amount of cuts is not the error; the argument's problem is attacking the person, not the lack of detail in the proposal.",
+   "D": "Possible economic harm from cuts is a substantive counterpoint the politician never raises, but the criticized flaw is the ad hominem attack itself.",
+   "E": "The weak analogy between campaign and public funds is a real gap, yet the more fundamental flaw is rejecting the proposal by attacking the opponent's character (B)."
   },
-  {
-    "id": "qd-rc-d3-q1",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "main idea",
-    "difficulty": "medium",
-    "groupId": "rc-d3",
-    "orderIndex": 0,
-    "stem": "The primary purpose of the passage is to",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "trace the rise of the free public library and the debates that surrounded it."
-      },
-      {
-        "key": "B",
-        "text": "argue that subscription libraries were superior to free ones."
-      },
-      {
-        "key": "C",
-        "text": "describe the architecture of nineteenth-century library buildings."
-      },
-      {
-        "key": "D",
-        "text": "prove that public libraries measurably reduced crime."
-      },
-      {
-        "key": "E",
-        "text": "criticize philanthropists for the conditions they attached to donations."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "A"
-    },
-    "distractorRationale": {
-      "B": "The passage does not argue subscription libraries were superior; it traces the rise of free libraries and the debate around them.",
-      "C": "Library architecture is not discussed; the focus is the emergence of the free public library and its surrounding debates.",
-      "D": "The passage mentions crime reduction only as an argument supporters made, not as a proven measurable result.",
-      "E": "Philanthropists' conditions are a detail, not the central purpose; the passage's aim is to trace the free library's rise and the debates over it."
-    },
-    "explanation": "The passage narrates the emergence of the free public library and the arguments for and against it, which (A) summarizes.",
-    "estimatedTimeSeconds": 105
+  "explanation": "Citing the opponent's past behavior rather than addressing the proposal itself is an ad hominem attack, which does not bear on whether the proposal is sound.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-12",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "paradox",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A store moved its bestselling items from the front to the back. Those items then sold slightly less, yet the store's overall sales increased.\n\nWhich of the following best explains the increase in overall sales?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The bestselling items continued to draw customers into the store after the move."
+   },
+   {
+    "key": "B",
+    "text": "The bestselling items still accounted for most of the store's individual sales."
+   },
+   {
+    "key": "C",
+    "text": "Customers who came for the bestsellers spent slightly less on those items than before."
+   },
+   {
+    "key": "D",
+    "text": "To reach the bestsellers at the back, customers walked past many other products and bought more of them."
+   },
+   {
+    "key": "E",
+    "text": "Moving the bestsellers freed up space near the entrance for a new display."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
   },
-  {
-    "id": "qd-rc-d3-q2",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "detail",
-    "difficulty": "easy",
-    "groupId": "rc-d3",
-    "orderIndex": 1,
-    "stem": "According to the passage, subscription libraries differed from free public libraries in that they",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "were funded entirely by philanthropists."
-      },
-      {
-        "key": "B",
-        "text": "required users to pay fees for access."
-      },
-      {
-        "key": "C",
-        "text": "contained only practical, non-fiction books."
-      },
-      {
-        "key": "D",
-        "text": "were open exclusively to workers."
-      },
-      {
-        "key": "E",
-        "text": "were maintained by municipal governments."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "B"
-    },
-    "distractorRationale": {
-      "A": "The passage attributes paid-fee access to subscription libraries; being funded entirely by philanthropists is not the stated distinction.",
-      "C": "Nothing restricts subscription libraries to non-fiction; the difference the passage names is that they charged annual fees.",
-      "D": "Subscription libraries were open to those who could pay, not exclusively to workers.",
-      "E": "Municipal maintenance describes free public libraries, not the subscription ones, which required paid fees."
-    },
-    "explanation": "The passage says earlier collections were \"subscription-based, open only to those who could pay annual fees.\"",
-    "estimatedTimeSeconds": 105
+  "distractorRationale": {
+   "A": "If the bestsellers still drew customers in, that explains foot traffic but not the increase in overall sales; the lift comes from those customers buying other items (D).",
+   "B": "That bestsellers still account for most individual sales does not explain how total sales rose while those very items sold less.",
+   "C": "Customers spending slightly less on the bestsellers describes the decline, deepening the puzzle rather than explaining the overall increase.",
+   "E": "Freeing up entrance space is vague and names no actual added sales, whereas routing customers past more goods (D) directly drives the increase."
   },
-  {
-    "id": "qd-rc-d3-q3",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "detail",
-    "difficulty": "medium",
-    "groupId": "rc-d3",
-    "orderIndex": 2,
-    "stem": "Which of the following is identified in the passage as an argument made by supporters of free libraries?",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "Unrestricted access to novels would corrupt public morals."
-      },
-      {
-        "key": "B",
-        "text": "Taxpayers should not be made to fund strangers' reading."
-      },
-      {
-        "key": "C",
-        "text": "Libraries would reduce crime by offering alternatives to idleness."
-      },
-      {
-        "key": "D",
-        "text": "Access to books should depend on a person's wealth."
-      },
-      {
-        "key": "E",
-        "text": "Philanthropists should retain control over the collections."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "C"
-    },
-    "distractorRationale": {
-      "A": "Fear that novels would corrupt morals is presented as an objection to free libraries, not an argument from supporters.",
-      "B": "The objection that taxpayers should not fund strangers' reading is an opponents' argument, the opposite of what supporters claimed.",
-      "D": "Tying book access to wealth reflects the subscription model supporters opposed, not an argument they made.",
-      "E": "Philanthropists retaining control is not cited as a supporters' argument; supporters argued libraries would reduce crime by countering idleness."
-    },
-    "explanation": "Supporters \"countered that libraries would reduce crime by offering productive alternatives to idleness,\" matching (C). The other options are objections or unrelated.",
-    "estimatedTimeSeconds": 105
+  "explanation": "Routing customers past more merchandise raises purchases of other items, which can lift overall sales even as the bestsellers sell a bit less.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-13",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "assumption",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "A school district will provide every student with a tablet in order to raise test scores, reasoning that students who already own tablets tend to score higher.\n\nThe plan depends on which of the following assumptions?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "The higher scores of current tablet owners are due to the tablets themselves, not to other advantages those students have."
+   },
+   {
+    "key": "B",
+    "text": "Tablets are affordable for the district to purchase in bulk."
+   },
+   {
+    "key": "C",
+    "text": "Every student will actually use the tablet provided."
+   },
+   {
+    "key": "D",
+    "text": "Teachers in the district support the change."
+   },
+   {
+    "key": "E",
+    "text": "The tablets will remain usable for several years."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
   },
-  {
-    "id": "qd-rc-d3-q4",
-    "section": "verbal",
-    "type": "reading_comprehension",
-    "topic": "inference",
-    "difficulty": "easy",
-    "groupId": "rc-d3",
-    "orderIndex": 3,
-    "stem": "The passage suggests that tying libraries to local tax revenue resulted in",
-    "assets": {},
-    "choices": [
-      {
-        "key": "A",
-        "text": "uniformly excellent collections across the country."
-      },
-      {
-        "key": "B",
-        "text": "the end of all philanthropic donations."
-      },
-      {
-        "key": "C",
-        "text": "unequal library quality between richer and poorer communities."
-      },
-      {
-        "key": "D",
-        "text": "a return to subscription fees."
-      },
-      {
-        "key": "E",
-        "text": "a reduction in overall public access to books."
-      }
-    ],
-    "correctAnswer": {
-      "format": "single",
-      "value": "C"
-    },
-    "distractorRationale": {
-      "A": "The passage says collections varied with local wealth, so uniformly excellent collections contradicts its point.",
-      "B": "It does not claim philanthropic donations ended; the noted result was uneven quality between richer and poorer communities.",
-      "D": "Tax funding moved away from subscription fees, so a return to fees is not what the passage describes.",
-      "E": "Overall access expanded with free libraries; the passage notes unequal quality, not a reduction in access."
-    },
-    "explanation": "The passage states the arrangement left \"poorer communities with thinner collections,\" implying quality varied with local wealth.",
-    "estimatedTimeSeconds": 105
-  }
+  "distractorRationale": {
+   "B": "Affordability concerns feasibility, not whether tablets cause higher scores; the plan can be assumed affordable yet still fail if tablets are not the true cause.",
+   "C": "Whether students use the tablets is a separate practical condition; the core assumption is that the tablet itself, not other advantages, produces the higher scores.",
+   "D": "Teacher support relates to implementation, not to whether the correlation between tablet ownership and scores reflects causation.",
+   "E": "How long the tablets last addresses durability, not the causal assumption that tablets, rather than students' other advantages, raise scores."
+  },
+  "explanation": "The plan assumes the tablet causes the higher scores. If tablet owners score higher because of other advantages (e.g., wealth), giving tablets to all students would not reproduce the effect.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-cr-14",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "evaluate",
+  "difficulty": "medium",
+  "orderIndex": 0,
+  "stem": "An airline claims that its new boarding procedure speeds up boarding compared with the old one.\n\nTo evaluate this claim, it would be most helpful to determine which of the following?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Whether the time saved during boarding allows the airline's flights to depart on schedule."
+   },
+   {
+    "key": "B",
+    "text": "Whether the airlines that board fastest all use a procedure like the new one."
+   },
+   {
+    "key": "C",
+    "text": "Whether the new procedure was tested on flights of the same size and aircraft type as the old procedure."
+   },
+   {
+    "key": "D",
+    "text": "Whether the new procedure speeds up the unloading of passengers as well."
+   },
+   {
+    "key": "E",
+    "text": "Whether gate agents followed the new procedure correctly on every test flight."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "On-time departures measure a downstream benefit, not whether the new procedure itself is faster than the old; a fair head-to-head comparison (C) is what is needed.",
+   "B": "What the fastest-boarding airlines use is an outside correlation that does not test this airline's own before-and-after claim.",
+   "D": "Speeding up unloading concerns a different process entirely and is irrelevant to evaluating the boarding-speed claim.",
+   "E": "Whether agents followed the procedure correctly matters only secondarily; the decisive issue is whether the two procedures were tested under comparable conditions."
+  },
+  "explanation": "A fair comparison requires similar conditions; if the procedures were tested on very different flights, any difference in boarding time may be due to those differences rather than the procedure.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d1-q1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "medium",
+  "groupId": "rc-d1",
+  "orderIndex": 0,
+  "stem": "The primary purpose of the passage is to",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "argue that coral gardening should be abandoned in favor of breeding heat-tolerant strains."
+   },
+   {
+    "key": "B",
+    "text": "prove that coral reefs can no longer be saved."
+   },
+   {
+    "key": "C",
+    "text": "compare the financial costs of two restoration techniques in detail."
+   },
+   {
+    "key": "D",
+    "text": "celebrate the success of underwater coral nurseries."
+   },
+   {
+    "key": "E",
+    "text": "describe efforts to restore coral reefs while noting their limitations and the need to address ocean warming."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
+  },
+  "distractorRationale": {
+   "A": "The passage does not advocate abandoning coral gardening; it presents both gardening and heat-tolerant strains as complementary efforts, so this misstates the purpose.",
+   "B": "The passage is not defeatist about reefs; it describes restoration efforts and their value alongside emissions cuts, the opposite of declaring reefs unsavable.",
+   "C": "A detailed cost comparison of two techniques is not the focus; the passage gives a balanced overview rather than a financial analysis.",
+   "D": "The passage notes limitations rather than simply celebrating nurseries, so an unqualified celebration overstates its tone."
+  },
+  "explanation": "The passage presents restoration techniques, their drawbacks, and the conclusion that they help only alongside emissions cuts — a balanced overview, which (E) captures.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d1-q2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "easy",
+  "groupId": "rc-d1",
+  "orderIndex": 1,
+  "stem": "According to the passage, coral gardening involves",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "breeding heat-tolerant strains in laboratories."
+   },
+   {
+    "key": "B",
+    "text": "growing coral fragments in nurseries and transplanting them onto reefs."
+   },
+   {
+    "key": "C",
+    "text": "reducing greenhouse-gas emissions at their source."
+   },
+   {
+    "key": "D",
+    "text": "relocating fish to degraded reefs."
+   },
+   {
+    "key": "E",
+    "text": "covering the ocean floor with artificial structures."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "Breeding heat-tolerant strains in labs describes the 'super corals' approach, not coral gardening, which grows and transplants fragments.",
+   "C": "Cutting emissions at the source is the broader solution the passage urges, not the definition of coral gardening.",
+   "D": "Relocating fish is never described as part of coral gardening, which involves growing coral fragments and transplanting them onto reefs.",
+   "E": "Covering the ocean floor with artificial structures is not what the passage describes; gardening means transplanting nursery-grown coral fragments."
+  },
+  "explanation": "The passage defines coral gardening as growing fragments in underwater nurseries and transplanting them onto degraded reefs.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d1-q3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "easy",
+  "groupId": "rc-d1",
+  "orderIndex": 2,
+  "stem": "The passage suggests that \"super corals\" would be especially valuable because they",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "grow faster than gardened corals."
+   },
+   {
+    "key": "B",
+    "text": "are cheaper to produce than nursery corals."
+   },
+   {
+    "key": "C",
+    "text": "would increase the genetic diversity of reefs."
+   },
+   {
+    "key": "D",
+    "text": "could survive the heat stress that threatens ordinary corals."
+   },
+   {
+    "key": "E",
+    "text": "eliminate the need to reduce emissions."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "The passage values super corals for surviving heat, not for faster growth; growth speed is not the stated benefit.",
+   "B": "Lower cost is not the cited advantage; super corals are valued because they can withstand the heat stress that threatens ordinary corals.",
+   "C": "Genetic diversity is not the reason given; their value lies in tolerating future warming.",
+   "E": "The passage stresses that emissions still must be reduced, so super corals do not eliminate that need."
+  },
+  "explanation": "Super corals are described as naturally heat-tolerant strains that \"might withstand future warming,\" so their value lies in surviving heat stress.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d1-q4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "tone",
+  "difficulty": "medium",
+  "groupId": "rc-d1",
+  "orderIndex": 3,
+  "stem": "The author's attitude toward coral restoration is best described as",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "cautious support."
+   },
+   {
+    "key": "B",
+    "text": "unreserved enthusiasm."
+   },
+   {
+    "key": "C",
+    "text": "open hostility."
+   },
+   {
+    "key": "D",
+    "text": "complete indifference."
+   },
+   {
+    "key": "E",
+    "text": "resigned hopelessness."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "distractorRationale": {
+   "B": "Unreserved enthusiasm overstates the author, who repeatedly notes limitations and conditions rather than praising without reservation.",
+   "C": "There is no hostility; the author acknowledges encouraging results, indicating support rather than opposition.",
+   "D": "The author is clearly engaged with the topic, so indifference contradicts the evident concern and qualified endorsement.",
+   "E": "The author is not hopeless; noting that restoration helps alongside emissions cuts reflects cautious support, not resignation."
+  },
+  "explanation": "The author acknowledges encouraging results yet repeatedly notes limitations and conditions, reflecting cautious support.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d2-q1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "medium",
+  "groupId": "rc-d2",
+  "orderIndex": 0,
+  "stem": "The passage is primarily concerned with",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "predicting the imminent collapse of major cities."
+   },
+   {
+    "key": "B",
+    "text": "advising individual workers on where they should live."
+   },
+   {
+    "key": "C",
+    "text": "examining how remote work is reshaping, rather than emptying, urban areas."
+   },
+   {
+    "key": "D",
+    "text": "criticizing the tax policies of municipal governments."
+   },
+   {
+    "key": "E",
+    "text": "describing the software tools that make remote work possible."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "The passage explicitly argues cities are being reshaped, not collapsing, so predicting imminent collapse contradicts its thesis.",
+   "B": "The passage analyzes a broad trend rather than advising individual workers on where to live.",
+   "D": "Municipal tax policies are mentioned only as strained budgets, not criticized; this is a detail, not the primary concern.",
+   "E": "The software enabling remote work is not the focus; the passage concerns how remote work redistributes urban activity."
+  },
+  "explanation": "The passage argues that work is being redistributed within and around cities rather than abandoned, making (C) the central concern.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d2-q2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "easy",
+  "groupId": "rc-d2",
+  "orderIndex": 1,
+  "stem": "According to the passage, which of the following has proved resilient despite the shift to remote work?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Downtown office occupancy."
+   },
+   {
+    "key": "B",
+    "text": "Commercial property tax revenue."
+   },
+   {
+    "key": "C",
+    "text": "Daily commuting into city centers."
+   },
+   {
+    "key": "D",
+    "text": "Downtown foot traffic."
+   },
+   {
+    "key": "E",
+    "text": "Residential demand in many large cities."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
+  },
+  "distractorRationale": {
+   "A": "Downtown office occupancy is presented as having declined, not as resilient; the passage names residential demand as resilient.",
+   "B": "Commercial property tax revenue is described as strained, the opposite of resilient.",
+   "C": "Daily commuting into city centers has fallen with remote work, so it is not the resilient element.",
+   "D": "Downtown foot traffic is cited among the strained items, whereas residential demand in large cities is what proved resilient."
+  },
+  "explanation": "The passage states that \"residential demand in many large cities has proved resilient.\"",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d2-q3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "easy",
+  "groupId": "rc-d2",
+  "orderIndex": 2,
+  "stem": "The passage implies that some municipal budgets are strained because they",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "are legally unable to tax remote workers."
+   },
+   {
+    "key": "B",
+    "text": "depend heavily on downtown commercial activity and property taxes."
+   },
+   {
+    "key": "C",
+    "text": "have stopped receiving any transit funding."
+   },
+   {
+    "key": "D",
+    "text": "rely chiefly on tourism for revenue."
+   },
+   {
+    "key": "E",
+    "text": "are controlled by suburban governments."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "The passage attributes strained budgets to dependence on downtown activity, not to any legal inability to tax remote workers.",
+   "C": "Nothing says transit funding stopped entirely; the strain stems from reliance on commercial property taxes and downtown foot traffic.",
+   "D": "Tourism is not named as the chief revenue source; the passage points to commercial property taxes and downtown activity.",
+   "E": "The passage does not say suburban governments control these budgets; the strain comes from dependence on downtown commerce."
+  },
+  "explanation": "The passage says the redistribution strains budgets \"that depend on commercial property taxes and downtown foot traffic,\" implying reliance on downtown activity.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d2-q4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "function",
+  "difficulty": "easy",
+  "groupId": "rc-d2",
+  "orderIndex": 3,
+  "stem": "The author mentions that former commuters now spend their \"lunch hours and salaries\" near neighborhood centers in order to",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "criticize remote workers for spending money carelessly."
+   },
+   {
+    "key": "B",
+    "text": "argue that suburbs are superior places to live than downtowns."
+   },
+   {
+    "key": "C",
+    "text": "explain why firms have reduced their office space."
+   },
+   {
+    "key": "D",
+    "text": "illustrate how economic activity is being redistributed geographically."
+   },
+   {
+    "key": "E",
+    "text": "show that daily commuting has increased."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "The detail is not a criticism of careless spending; it illustrates where economic activity is now occurring.",
+   "B": "The author makes no claim that suburbs are superior places to live; the example shows redistribution of activity, not a ranking.",
+   "C": "Reduced office space is a separate point; the lunch-hours detail illustrates the geographic shift of spending, not why firms cut space.",
+   "E": "The example shows spending moving to neighborhood centers, not that commuting has increased; commuting has in fact declined."
+  },
+  "explanation": "The detail is offered as a concrete example of activity shifting away from downtown cores toward outlying areas.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d3-q1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "medium",
+  "groupId": "rc-d3",
+  "orderIndex": 0,
+  "stem": "The primary purpose of the passage is to",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "trace the rise of the free public library and the debates that surrounded it."
+   },
+   {
+    "key": "B",
+    "text": "argue that subscription libraries were superior to free ones."
+   },
+   {
+    "key": "C",
+    "text": "describe the architecture of nineteenth-century library buildings."
+   },
+   {
+    "key": "D",
+    "text": "prove that public libraries measurably reduced crime."
+   },
+   {
+    "key": "E",
+    "text": "criticize philanthropists for the conditions they attached to donations."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "distractorRationale": {
+   "B": "The passage does not argue subscription libraries were superior; it traces the rise of free libraries and the debate around them.",
+   "C": "Library architecture is not discussed; the focus is the emergence of the free public library and its surrounding debates.",
+   "D": "The passage mentions crime reduction only as an argument supporters made, not as a proven measurable result.",
+   "E": "Philanthropists' conditions are a detail, not the central purpose; the passage's aim is to trace the free library's rise and the debates over it."
+  },
+  "explanation": "The passage narrates the emergence of the free public library and the arguments for and against it, which (A) summarizes.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d3-q2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "easy",
+  "groupId": "rc-d3",
+  "orderIndex": 1,
+  "stem": "According to the passage, subscription libraries differed from free public libraries in that they",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "were funded entirely by philanthropists."
+   },
+   {
+    "key": "B",
+    "text": "contained only practical, non-fiction books."
+   },
+   {
+    "key": "C",
+    "text": "required users to pay fees for access."
+   },
+   {
+    "key": "D",
+    "text": "were open exclusively to workers."
+   },
+   {
+    "key": "E",
+    "text": "were maintained by municipal governments."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "The passage attributes paid-fee access to subscription libraries; being funded entirely by philanthropists is not the stated distinction.",
+   "B": "Nothing restricts subscription libraries to non-fiction; the difference the passage names is that they charged annual fees.",
+   "D": "Subscription libraries were open to those who could pay, not exclusively to workers.",
+   "E": "Municipal maintenance describes free public libraries, not the subscription ones, which required paid fees."
+  },
+  "explanation": "The passage says earlier collections were \"subscription-based, open only to those who could pay annual fees.\"",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d3-q3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "medium",
+  "groupId": "rc-d3",
+  "orderIndex": 2,
+  "stem": "Which of the following is identified in the passage as an argument made by supporters of free libraries?",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "Unrestricted access to novels would corrupt public morals."
+   },
+   {
+    "key": "B",
+    "text": "Taxpayers should not be made to fund strangers' reading."
+   },
+   {
+    "key": "C",
+    "text": "Access to books should depend on a person's wealth."
+   },
+   {
+    "key": "D",
+    "text": "Philanthropists should retain control over the collections."
+   },
+   {
+    "key": "E",
+    "text": "Libraries would reduce crime by offering alternatives to idleness."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
+  },
+  "distractorRationale": {
+   "A": "Fear that novels would corrupt morals is presented as an objection to free libraries, not an argument from supporters.",
+   "B": "The objection that taxpayers should not fund strangers' reading is an opponents' argument, the opposite of what supporters claimed.",
+   "C": "Tying book access to wealth reflects the subscription model supporters opposed, not an argument they made.",
+   "D": "Philanthropists retaining control is not cited as a supporters' argument; supporters argued libraries would reduce crime by countering idleness."
+  },
+  "explanation": "Supporters \"countered that libraries would reduce crime by offering productive alternatives to idleness,\" matching (E). The other options are objections or unrelated.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "qd-rc-d3-q4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "easy",
+  "groupId": "rc-d3",
+  "orderIndex": 3,
+  "stem": "The passage suggests that tying libraries to local tax revenue resulted in",
+  "assets": {},
+  "choices": [
+   {
+    "key": "A",
+    "text": "uniformly excellent collections across the country."
+   },
+   {
+    "key": "B",
+    "text": "unequal library quality between richer and poorer communities."
+   },
+   {
+    "key": "C",
+    "text": "the end of all philanthropic donations."
+   },
+   {
+    "key": "D",
+    "text": "a return to subscription fees."
+   },
+   {
+    "key": "E",
+    "text": "a reduction in overall public access to books."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "The passage says collections varied with local wealth, so uniformly excellent collections contradicts its point.",
+   "C": "It does not claim philanthropic donations ended; the noted result was uneven quality between richer and poorer communities.",
+   "D": "Tax funding moved away from subscription fees, so a return to fees is not what the passage describes.",
+   "E": "Overall access expanded with free libraries; the passage notes unequal quality, not a reduction in access."
+  },
+  "explanation": "The passage states the arrangement left \"poorer communities with thinner collections,\" implying quality varied with local wealth.",
+  "estimatedTimeSeconds": 105
+ }
 ]
