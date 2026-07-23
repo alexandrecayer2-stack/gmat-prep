@@ -126,15 +126,15 @@
     ],
     "correctAnswer": {
       "format": "single",
-      "value": "C"
+      "value": "B"
     },
     "distractorRationale": {
-      "A": "A simultaneous renovation introduces an alternative cause, which weakens rather than strengthens the checklist claim. Ruling out other hospitals' changes is what supports causation (C).",
-      "B": "More patients than usual would make falling wait times harder, but it does not rule out other causes; eliminating the alternative explanation does (C).",
-      "D": "Staff preference for the old checklist is irrelevant to whether the new one caused shorter waits; the strengthener removes a rival cause (C).",
-      "E": "Parking capacity has nothing to do with in-ER wait times; the conclusion is strengthened by ruling out external triage changes (C)."
+      "A": "A simultaneous renovation introduces an alternative cause for the shorter waits, which weakens rather than strengthens the checklist claim.",
+      "C": "That other hospitals kept their procedures says nothing about whether their wait times also fell, so it establishes no comparison that would isolate the checklist's effect.",
+      "D": "Staff preference for the old checklist is irrelevant to whether the new one caused shorter waits.",
+      "E": "Parking capacity has nothing to do with in-ER wait times."
     },
-    "explanation": "The correct answer is C. Other nearby hospitals did not change their triage procedures during the month.",
+    "explanation": "To support the causal claim, B shows the wait-time drop occurred even though patient volume was higher than usual — ruling out 'fewer patients' as the cause and showing the improvement held up against a headwind. (C notes only that other hospitals kept their procedures; without their wait-time outcomes it establishes no comparison.)",
     "estimatedTimeSeconds": 90,
     "tags": [
       "strengthen"

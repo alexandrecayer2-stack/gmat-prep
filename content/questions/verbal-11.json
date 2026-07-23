@@ -192,7 +192,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "takes for granted that managing a campaign budget resembles managing public funds."
+        "text": "fails to establish precisely how much more dessert-ordering diners spent than other diners."
       },
       {
         "key": "B",
@@ -208,18 +208,18 @@
       },
       {
         "key": "E",
-        "text": "treats the higher spending of dessert buyers as the cause of their ordering dessert."
+        "text": "treats an association between ordering dessert and higher spending as evidence that free desserts would cause higher revenue."
       }
     ],
     "correctAnswer": {
       "format": "single",
-      "value": "A"
+      "value": "E"
     },
     "distractorRationale": {
-      "B": "Sample size is not the core problem; even a large sample of dessert buyers vs. non-buyers would still confuse association with causation. The flaw is treating spending as the cause of dessert ordering, reversing or misreading the relationship.",
+      "A": "The exact size of the spending gap is not the issue; even a precisely measured gap would not show that giving desserts away causes higher spending. The flaw is treating the association as causation.",
+      "B": "Sample size is not the core problem; even a large sample of dessert buyers vs. non-buyers would still confuse association with causation. The flaw is treating the dessert–spending link as causal.",
       "C": "Whether prices could be raised is an unconsidered option but not the reasoning error; the conclusion's defect is causal, not about pricing strategy. The flaw is mistaking association for causation.",
-      "D": "Why some diners skip dessert is beside the point; the argument's mistake is inferring that free desserts will boost revenue from a mere correlation. It treats the link between dessert orders and spending as causal.",
-      "E": "This reverses the actual causal confusion in a misleading way, but the precise flaw is treating the higher spending of dessert buyers as proof that desserts cause higher revenue, rather than recognizing those diners may simply be bigger spenders."
+      "D": "Why some diners skip dessert is beside the point; the argument's mistake is inferring that free desserts will boost revenue from a mere correlation."
     },
     "explanation": "Diners who order dessert may already be inclined to spend more. The owner treats an association as proof that desserts cause higher revenue.",
     "estimatedTimeSeconds": 90

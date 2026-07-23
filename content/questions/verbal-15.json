@@ -969,7 +969,7 @@
       },
       {
         "key": "D",
-        "text": "Theo has never defeated Rosa."
+        "text": "Theo has never defeated Wendy."
       },
       {
         "key": "E",
@@ -983,10 +983,10 @@
     "distractorRationale": {
       "B": "Not having lost to Theo does not mean Rosa beat him; their game could have been a draw. The forced conclusion is the weaker A, that she never lost to him.",
       "C": "Nothing in the rules forces Wendy to have lost to Theo; the constraint links losing to Theo with never beating Wendy, not Wendy's own result against Theo.",
-      "D": "Theo never defeating Rosa is not guaranteed; the rule only blocks a Theo-loser from beating Wendy. What follows is that Rosa did not lose to Theo, the weaker statement in A, not that Theo could never have beaten her.",
+      "D": "The rule constrains only players who lost to Theo (they cannot have beaten Wendy); it says nothing about Theo's own game against Wendy, so whether Theo ever defeated Wendy is undetermined.",
       "E": "Rosa being the strongest player is far beyond what one win over Wendy and one rule can establish. The only forced conclusion is A."
     },
-    "explanation": "Anyone who has lost to Theo has never beaten Wendy. Rosa has beaten Wendy, so Rosa cannot be someone who lost to Theo. (B and D confuse not losing with winning; a draw is possible.)",
+    "explanation": "Anyone who has lost to Theo has never beaten Wendy. Rosa has beaten Wendy, so Rosa cannot be someone who lost to Theo — she has never lost to Theo (A). (B confuses not losing with winning; a draw is possible.)",
     "estimatedTimeSeconds": 120
   },
   {

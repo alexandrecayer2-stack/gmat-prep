@@ -708,15 +708,15 @@
     ],
     "correctAnswer": {
       "format": "single",
-      "value": "A"
+      "value": "C"
     },
     "distractorRationale": {
-      "B": "Employers calling the law inconvenient is opinion and does not support the no-effect conclusion; the strengthener is concurrent population and business growth that explains the job rise.",
-      "C": "More local spending is a downstream effect, not evidence about employment causation; support comes from independent growth in population and business activity.",
-      "D": "Newspaper announcements are irrelevant to whether the wage hike cost jobs; the strengthener offers an alternative driver of job growth, namely a growing economy.",
-      "E": "Other cities debating laws says nothing about this city's employment; the argument is strengthened by the simultaneous population and business expansion."
+      "A": "Concurrent population and business growth is an alternative explanation for the job rise, so it undercuts using that rise as evidence of no harm — it weakens the argument rather than strengthening it.",
+      "B": "Employers calling the law inconvenient is opinion and bears on neither employment levels nor causation.",
+      "D": "Whether the increase was announced in the newspapers is irrelevant to its effect on employment.",
+      "E": "Other cities debating similar laws says nothing about this city's own employment."
     },
-    "explanation": "Population growth and increased economic activity provide a plausible alternative explanation for the rise in employment.",
+    "explanation": "The economist infers 'no job loss' from a rise in jobs after the increase. C strengthens this by supplying a channel through which the higher wages would support employment: workers who earn more spend more at local businesses, sustaining the jobs there. (A instead supplies an alternative cause for the job rise, which weakens the inference.)",
     "estimatedTimeSeconds": 120
   },
   {

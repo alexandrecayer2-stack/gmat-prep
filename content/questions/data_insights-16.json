@@ -1015,10 +1015,10 @@
       {"key": "r5", "text": "32"},
       {"key": "r6", "text": "35"}
     ],
-    "correctAnswer": {"format": "two_part", "value": {"red": "r5", "green": "r2"}},
-    "explanation": "The ratio $4 : 3$ has 7 parts, so each part is $56 / 7 = 8$. Red is $4 \\times 8 = 32$ and green is $3 \\times 8 = 21$.",
+    "correctAnswer": {"format": "two_part", "value": {"red": "r5", "green": "r3"}},
+    "explanation": "The ratio $4 : 3$ has 7 parts, so each part is $56 / 7 = 8$. Red is $4 \\times 8 = 32$ and green is $3 \\times 8 = 24$.",
     "estimatedTimeSeconds": 140,
-    "answerCheck": "answer.red==='r5' && answer.green==='r2'"
+    "answerCheck": "answer.red==='r5' && answer.green==='r3'"
   },
   {
     "id": "g8-tp-04",
