@@ -1443,17 +1443,17 @@
     "type": "two_part_analysis",
     "difficulty": "easy",
     "topic": "arithmetic",
-    "stem": "For each part, select the value that correctly completes the statement.\n\nPart A: the value of (4)+2$\nPart B: the value of ^2-9$",
+    "stem": "For each part, select the value that correctly completes the statement.\n\nPart A: the value of $3(4)+2$\nPart B: the value of $5^2-9$",
     "assets": {
       "twoPart": {
         "columns": [
           {
             "key": "partA",
-            "label": "Value of (4)+2$"
+            "label": "Value of $3(4)+2$"
           },
           {
             "key": "partB",
-            "label": "Value of ^2-9$"
+            "label": "Value of $5^2-9$"
           }
         ]
       }
