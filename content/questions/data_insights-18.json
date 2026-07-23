@@ -1,0 +1,1095 @@
+[
+ {
+  "id": "gi-new-01",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "easy",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Monthly new signups",
+    "xKey": "month",
+    "xLabel": "Month",
+    "yLabel": "Signups",
+    "series": [
+     {
+      "key": "signups",
+      "label": "Signups"
+     }
+    ],
+    "data": [
+     {
+      "month": "Jan",
+      "signups": 320
+     },
+     {
+      "month": "Feb",
+      "signups": 410
+     },
+     {
+      "month": "Mar",
+      "signups": 260
+     },
+     {
+      "month": "Apr",
+      "signups": 500
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "The month with the most signups was",
+     "after": ".",
+     "options": [
+      {
+       "value": "Jan"
+      },
+      {
+       "value": "Feb"
+      },
+      {
+       "value": "Mar"
+      },
+      {
+       "value": "Apr"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "Total signups over the four months were",
+     "after": ".",
+     "options": [
+      {
+       "value": "1200"
+      },
+      {
+       "value": "1390"
+      },
+      {
+       "value": "1490"
+      },
+      {
+       "value": "1560"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "Apr",
+    "b2": "1490"
+   }
+  },
+  "explanation": "Apr is the tallest bar at $500$. The total is $320+410+260+500=1490$.",
+  "estimatedTimeSeconds": 120,
+  "answerCheck": "answer.b1===data.reduce((a,b)=>b.signups>a.signups?b:a).month && num(answer.b2)===sum(data.map(d=>d.signups))"
+ },
+ {
+  "id": "gi-new-02",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "medium",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Quarterly profit (thousands)",
+    "xKey": "q",
+    "xLabel": "Quarter",
+    "yLabel": "Profit ($000s)",
+    "series": [
+     {
+      "key": "profit",
+      "label": "Profit"
+     }
+    ],
+    "data": [
+     {
+      "q": "Q1",
+      "profit": 40
+     },
+     {
+      "q": "Q2",
+      "profit": 55
+     },
+     {
+      "q": "Q3",
+      "profit": 50
+     },
+     {
+      "q": "Q4",
+      "profit": 80
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "The largest quarter-over-quarter increase in profit occurred from Q3 to",
+     "after": ".",
+     "options": [
+      {
+       "value": "Q1"
+      },
+      {
+       "value": "Q2"
+      },
+      {
+       "value": "Q4"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "The difference between the highest and lowest quarterly profit was",
+     "after": "thousand dollars.",
+     "options": [
+      {
+       "value": "25"
+      },
+      {
+       "value": "30"
+      },
+      {
+       "value": "40"
+      },
+      {
+       "value": "55"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "Q4",
+    "b2": "40"
+   }
+  },
+  "explanation": "Q3 to Q4 rises $50\\to 80$, a jump of $30$, larger than any other consecutive change. Highest minus lowest is $80-40=40$.",
+  "estimatedTimeSeconds": 120,
+  "answerCheck": "answer.b1==='Q4' && num(answer.b2)===(max(data.map(d=>d.profit))-min(data.map(d=>d.profit)))"
+ },
+ {
+  "id": "gi-new-03",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "medium",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Daily sales (units)",
+    "xKey": "day",
+    "xLabel": "Day",
+    "yLabel": "Units sold",
+    "series": [
+     {
+      "key": "sales",
+      "label": "Units"
+     }
+    ],
+    "data": [
+     {
+      "day": "Mon",
+      "sales": 30
+     },
+     {
+      "day": "Tue",
+      "sales": 45
+     },
+     {
+      "day": "Wed",
+      "sales": 60
+     },
+     {
+      "day": "Thu",
+      "sales": 25
+     },
+     {
+      "day": "Fri",
+      "sales": 90
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "Average daily sales for the week were",
+     "after": "units.",
+     "options": [
+      {
+       "value": "45"
+      },
+      {
+       "value": "48"
+      },
+      {
+       "value": "50"
+      },
+      {
+       "value": "54"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "The number of days with above-average sales was",
+     "after": ".",
+     "options": [
+      {
+       "value": "1"
+      },
+      {
+       "value": "2"
+      },
+      {
+       "value": "3"
+      },
+      {
+       "value": "4"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "50",
+    "b2": "2"
+   }
+  },
+  "explanation": "Mean $=(30+45+60+25+90)/5=250/5=50$. Days above $50$: Wed ($60$) and Fri ($90$), so $2$.",
+  "estimatedTimeSeconds": 120,
+  "answerCheck": "num(answer.b1)===sum(data.map(d=>d.sales))/data.length && num(answer.b2)===count(data,d=>d.sales>sum(data.map(x=>x.sales))/data.length)"
+ },
+ {
+  "id": "gi-new-04",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "easy",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Temperature through the day (C)",
+    "xKey": "h",
+    "xLabel": "Time",
+    "yLabel": "Temperature (C)",
+    "series": [
+     {
+      "key": "t",
+      "label": "Temp"
+     }
+    ],
+    "data": [
+     {
+      "h": "6am",
+      "t": 12
+     },
+     {
+      "h": "9am",
+      "t": 17
+     },
+     {
+      "h": "noon",
+      "t": 23
+     },
+     {
+      "h": "3pm",
+      "t": 21
+     },
+     {
+      "h": "6pm",
+      "t": 15
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "The temperature peaked at",
+     "after": ".",
+     "options": [
+      {
+       "value": "9am"
+      },
+      {
+       "value": "noon"
+      },
+      {
+       "value": "3pm"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "The difference between the day's high and low was",
+     "after": "degrees.",
+     "options": [
+      {
+       "value": "9"
+      },
+      {
+       "value": "11"
+      },
+      {
+       "value": "13"
+      },
+      {
+       "value": "23"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "noon",
+    "b2": "11"
+   }
+  },
+  "explanation": "The peak is $23$ at noon; the low is $12$ at 6am. Range $=23-12=11$.",
+  "estimatedTimeSeconds": 120,
+  "answerCheck": "answer.b1==='noon' && num(answer.b2)===(max(data.map(d=>d.t))-min(data.map(d=>d.t)))"
+ },
+ {
+  "id": "gi-new-05",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "medium",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Units sold by region",
+    "xKey": "region",
+    "xLabel": "Region",
+    "yLabel": "Units",
+    "series": [
+     {
+      "key": "units",
+      "label": "Units"
+     }
+    ],
+    "data": [
+     {
+      "region": "North",
+      "units": 150
+     },
+     {
+      "region": "South",
+      "units": 90
+     },
+     {
+      "region": "East",
+      "units": 210
+     },
+     {
+      "region": "West",
+      "units": 150
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "The region accounting for the largest share of units was",
+     "after": ".",
+     "options": [
+      {
+       "value": "North"
+      },
+      {
+       "value": "South"
+      },
+      {
+       "value": "East"
+      },
+      {
+       "value": "West"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "East's share of total units was closest to",
+     "after": "percent.",
+     "options": [
+      {
+       "value": "25"
+      },
+      {
+       "value": "30"
+      },
+      {
+       "value": "35"
+      },
+      {
+       "value": "40"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "East",
+    "b2": "35"
+   }
+  },
+  "explanation": "East sold $210$ of $600$ total, i.e. $35\\%$, the largest single share.",
+  "estimatedTimeSeconds": 120,
+  "answerCheck": "answer.b1===data.reduce((a,b)=>b.units>a.units?b:a).region && answer.b2==='35'"
+ },
+ {
+  "id": "gi-new-06",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "medium",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Registered users (thousands)",
+    "xKey": "yr",
+    "xLabel": "Year",
+    "yLabel": "Users (000s)",
+    "series": [
+     {
+      "key": "users",
+      "label": "Users"
+     }
+    ],
+    "data": [
+     {
+      "yr": "Y1",
+      "users": 20
+     },
+     {
+      "yr": "Y2",
+      "users": 35
+     },
+     {
+      "yr": "Y3",
+      "users": 50
+     },
+     {
+      "yr": "Y4",
+      "users": 80
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "Users first exceeded double their Year 1 level in",
+     "after": ".",
+     "options": [
+      {
+       "value": "Y2"
+      },
+      {
+       "value": "Y3"
+      },
+      {
+       "value": "Y4"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "The total increase from Year 1 to Year 4 was",
+     "after": "thousand.",
+     "options": [
+      {
+       "value": "40"
+      },
+      {
+       "value": "50"
+      },
+      {
+       "value": "60"
+      },
+      {
+       "value": "80"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "Y4",
+    "b2": "60"
+   }
+  },
+  "explanation": "Double Year 1 ($20$) is $40$; users first exceed $40$ at Y4 ($80$). Increase $=80-20=60$.",
+  "estimatedTimeSeconds": 120,
+  "answerCheck": "answer.b1==='Y4' && num(answer.b2)===(data[data.length-1].users-data[0].users)"
+ },
+ {
+  "id": "ta-new-01",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "medium",
+  "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Transit lines",
+    "columns": [
+     {
+      "key": "line",
+      "label": "Line"
+     },
+     {
+      "key": "riders",
+      "label": "Daily riders (000s)",
+      "numeric": true
+     },
+     {
+      "key": "ontime",
+      "label": "On-time %",
+      "numeric": true
+     },
+     {
+      "key": "km",
+      "label": "Length (km)",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "line": "Red",
+      "riders": 120,
+      "ontime": 88,
+      "km": 22
+     },
+     {
+      "line": "Blue",
+      "riders": 95,
+      "ontime": 91,
+      "km": 18
+     },
+     {
+      "line": "Green",
+      "riders": 140,
+      "ontime": 79,
+      "km": 30
+     },
+     {
+      "line": "Gold",
+      "riders": 60,
+      "ontime": 95,
+      "km": 12
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The line with the most daily riders also has the lowest on-time percentage."
+   },
+   {
+    "key": "s2",
+    "text": "Every line longer than 20 km carries more than 100,000 daily riders."
+   },
+   {
+    "key": "s3",
+    "text": "The shortest line has the highest on-time percentage."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "True",
+    "s3": "True"
+   }
+  },
+  "explanation": "**s1 — True.** Green has the most riders ($140$) and the lowest on-time rate ($79\\%$). **s2 — True.** Lines over $20$ km are Red ($22$ km, $120$) and Green ($30$ km, $140$); both exceed $100$. **s3 — True.** Gold is shortest ($12$ km) and has the highest on-time rate ($95\\%$).",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var busiest=rows.reduce((a,b)=>b.riders>a.riders?b:a);var s1=busiest.ontime===min(rows.map(r=>r.ontime));var s2=rows.filter(r=>r.km>20).every(r=>r.riders>100);var shortest=rows.reduce((a,b)=>b.km<a.km?b:a);var s3=shortest.ontime===max(rows.map(r=>r.ontime));return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()"
+ },
+ {
+  "id": "ta-new-02",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Product sales",
+    "columns": [
+     {
+      "key": "sku",
+      "label": "Product"
+     },
+     {
+      "key": "price",
+      "label": "Price ($)",
+      "numeric": true
+     },
+     {
+      "key": "units",
+      "label": "Units sold",
+      "numeric": true
+     },
+     {
+      "key": "rating",
+      "label": "Rating",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "sku": "Alpha",
+      "price": 40,
+      "units": 300,
+      "rating": 4.2
+     },
+     {
+      "sku": "Beta",
+      "price": 25,
+      "units": 520,
+      "rating": 4.5
+     },
+     {
+      "sku": "Gamma",
+      "price": 60,
+      "units": 180,
+      "rating": 3.9
+     },
+     {
+      "sku": "Delta",
+      "price": 30,
+      "units": 300,
+      "rating": 4.7
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The best-selling product (by units) is also the least expensive."
+   },
+   {
+    "key": "s2",
+    "text": "Alpha generated more revenue than Gamma."
+   },
+   {
+    "key": "s3",
+    "text": "The highest-rated product sold more units than the lowest-rated product."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "True",
+    "s3": "True"
+   }
+  },
+  "explanation": "**s1 — True.** Beta sold the most units ($520$) at the lowest price ($\\$25$). **s2 — True.** Alpha's revenue is $40\\times300=12000$; Gamma's is $60\\times180=10800$; $12000>10800$. **s3 — True.** Delta (rating $4.7$) sold $300$ units; Gamma (rating $3.9$) sold $180$.",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var best=rows.reduce((a,b)=>b.units>a.units?b:a);var s1=best.price===min(rows.map(r=>r.price));var rev=n=>rows.find(r=>r.sku===n).price*rows.find(r=>r.sku===n).units;var s2=rev('Alpha')>rev('Gamma');var hi=rows.reduce((a,b)=>b.rating>a.rating?b:a);var lo=rows.reduce((a,b)=>b.rating<a.rating?b:a);var s3=hi.units>lo.units;return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()"
+ },
+ {
+  "id": "ta-new-03",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "medium",
+  "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "National indicators",
+    "columns": [
+     {
+      "key": "c",
+      "label": "Country"
+     },
+     {
+      "key": "gdp",
+      "label": "GDP/capita ($000)",
+      "numeric": true
+     },
+     {
+      "key": "pop",
+      "label": "Population (M)",
+      "numeric": true
+     },
+     {
+      "key": "exp",
+      "label": "Exports ($B)",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "c": "Aland",
+      "gdp": 52,
+      "pop": 8,
+      "exp": 210
+     },
+     {
+      "c": "Bora",
+      "gdp": 18,
+      "pop": 40,
+      "exp": 180
+     },
+     {
+      "c": "Cato",
+      "gdp": 33,
+      "pop": 15,
+      "exp": 120
+     },
+     {
+      "c": "Doria",
+      "gdp": 41,
+      "pop": 6,
+      "exp": 95
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The country with the highest GDP per capita also has the highest exports."
+   },
+   {
+    "key": "s2",
+    "text": "The most populous country has the highest exports."
+   },
+   {
+    "key": "s3",
+    "text": "More than half of the countries have a GDP per capita above 30 thousand dollars."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "False",
+    "s3": "True"
+   }
+  },
+  "explanation": "**s1 — True.** Aland has the highest GDP/capita ($52$) and the highest exports ($\\$210$B). **s2 — False.** Bora is most populous ($40$M) but exports $\\$180$B, less than Aland's $\\$210$B. **s3 — True.** Three of four (Aland $52$, Cato $33$, Doria $41$) exceed $30$.",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var hg=rows.reduce((a,b)=>b.gdp>a.gdp?b:a);var s1=hg.exp===max(rows.map(r=>r.exp));var hp=rows.reduce((a,b)=>b.pop>a.pop?b:a);var s2=hp.exp===max(rows.map(r=>r.exp));var s3=count(rows,r=>r.gdp>30)>rows.length/2;return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()"
+ },
+ {
+  "id": "ta-new-04",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Marathon results",
+    "columns": [
+     {
+      "key": "name",
+      "label": "Runner"
+     },
+     {
+      "key": "age",
+      "label": "Age",
+      "numeric": true
+     },
+     {
+      "key": "min",
+      "label": "Finish (min)",
+      "numeric": true
+     },
+     {
+      "key": "country",
+      "label": "Country"
+     }
+    ],
+    "rows": [
+     {
+      "name": "P",
+      "age": 29,
+      "min": 142,
+      "country": "Kenya"
+     },
+     {
+      "name": "Q",
+      "age": 34,
+      "min": 150,
+      "country": "Japan"
+     },
+     {
+      "name": "R",
+      "age": 25,
+      "min": 138,
+      "country": "Kenya"
+     },
+     {
+      "name": "S",
+      "age": 41,
+      "min": 161,
+      "country": "Italy"
+     },
+     {
+      "name": "T",
+      "age": 31,
+      "min": 149,
+      "country": "Japan"
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The runner with the fastest time is also the youngest."
+   },
+   {
+    "key": "s2",
+    "text": "No runner older than 35 finished in under 155 minutes."
+   },
+   {
+    "key": "s3",
+    "text": "Both Kenyan runners finished faster than both Japanese runners."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "True",
+    "s3": "True"
+   }
+  },
+  "explanation": "**s1 — True.** R is fastest ($138$ min) and youngest ($25$). **s2 — True.** The only runner over $35$ is S ($41$), who finished in $161$ min. **s3 — True.** Kenya's times ($142, 138$) are both below Japan's ($150, 149$).",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var fast=rows.reduce((a,b)=>b.min<a.min?b:a);var s1=fast.age===min(rows.map(r=>r.age));var s2=rows.filter(r=>r.age>35).every(r=>r.min>=155);var ken=rows.filter(r=>r.country==='Kenya').map(r=>r.min);var jap=rows.filter(r=>r.country==='Japan').map(r=>r.min);var s3=ken.every(k=>jap.every(j=>k<j));return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()"
+ },
+ {
+  "id": "ta-new-05",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "medium",
+  "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Monthly rainfall",
+    "columns": [
+     {
+      "key": "m",
+      "label": "Month"
+     },
+     {
+      "key": "rain",
+      "label": "Rainfall (mm)",
+      "numeric": true
+     },
+     {
+      "key": "days",
+      "label": "Rainy days",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "m": "Jun",
+      "rain": 40,
+      "days": 6
+     },
+     {
+      "m": "Jul",
+      "rain": 30,
+      "days": 10
+     },
+     {
+      "m": "Aug",
+      "rain": 90,
+      "days": 9
+     },
+     {
+      "m": "Sep",
+      "rain": 60,
+      "days": 12
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The month with the most total rainfall also had the most rainy days."
+   },
+   {
+    "key": "s2",
+    "text": "Average rainfall per rainy day was highest in June."
+   },
+   {
+    "key": "s3",
+    "text": "September had more rainy days than June and July combined."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "False",
+    "s2": "False",
+    "s3": "False"
+   }
+  },
+  "explanation": "**s1 — False.** August had the most rain ($90$ mm) but $9$ rainy days; September had more ($12$). **s2 — False.** Per rainy day: Jun $40/6\\approx6.7$, Aug $90/9=10$ — August is higher. **s3 — False.** September's $12$ is fewer than June and July combined ($6+10=16$).",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var wet=rows.reduce((a,b)=>b.rain>a.rain?b:a);var s1=wet.days===max(rows.map(r=>r.days));var jun=40/6;var s2=rows.every(r=>(r.rain/r.days)<=jun+1e-9);var sep=rows.find(r=>r.m==='Sep').days;var s3=sep>(rows.find(r=>r.m==='Jun').days+rows.find(r=>r.m==='Jul').days);return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()"
+ },
+ {
+  "id": "ta-new-06",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Startup funding",
+    "columns": [
+     {
+      "key": "co",
+      "label": "Startup"
+     },
+     {
+      "key": "raised",
+      "label": "Raised ($M)",
+      "numeric": true
+     },
+     {
+      "key": "val",
+      "label": "Valuation ($M)",
+      "numeric": true
+     },
+     {
+      "key": "emp",
+      "label": "Employees",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "co": "Nimbus",
+      "raised": 12,
+      "val": 80,
+      "emp": 45
+     },
+     {
+      "co": "Orbit",
+      "raised": 25,
+      "val": 150,
+      "emp": 60
+     },
+     {
+      "co": "Pulse",
+      "raised": 8,
+      "val": 120,
+      "emp": 30
+     },
+     {
+      "co": "Quill",
+      "raised": 30,
+      "val": 200,
+      "emp": 90
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The startup that raised the most money also has the highest valuation."
+   },
+   {
+    "key": "s2",
+    "text": "Nimbus raised the largest amount relative to its valuation."
+   },
+   {
+    "key": "s3",
+    "text": "Every startup valued above 100 million dollars has more than 50 employees."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "False",
+    "s3": "False"
+   }
+  },
+  "explanation": "**s1 — True.** Quill raised the most ($\\$30$M) and has the highest valuation ($\\$200$M). **s2 — False.** Raised-to-valuation ratios are Nimbus $12/80=0.15$, Orbit $25/150\\approx0.17$, Pulse $8/120\\approx0.07$, Quill $30/200=0.15$; Orbit's is the largest, not Nimbus's. **s3 — False.** Pulse is valued at $\\$120$M but has only $30$ employees, so not every startup above $\\$100$M has more than $50$.",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var top=rows.reduce((a,b)=>b.raised>a.raised?b:a);var s1=top.val===max(rows.map(r=>r.val));var ratio=r=>r.raised/r.val;var nim=rows.find(r=>r.co==='Nimbus');var s2=rows.every(r=>ratio(r)<=ratio(nim)+1e-9);var s3=rows.filter(r=>r.val>100).every(r=>r.emp>50);return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()"
+ }
+]
