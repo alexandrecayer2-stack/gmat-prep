@@ -1,0 +1,548 @@
+[
+ {
+  "id": "gi-new-07",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "easy",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "App downloads (thousands)",
+    "xKey": "m",
+    "xLabel": "Month",
+    "yLabel": "Downloads (000s)",
+    "series": [
+     {
+      "key": "dl",
+      "label": "Downloads"
+     }
+    ],
+    "data": [
+     {
+      "m": "Jan",
+      "dl": 18
+     },
+     {
+      "m": "Feb",
+      "dl": 24
+     },
+     {
+      "m": "Mar",
+      "dl": 15
+     },
+     {
+      "m": "Apr",
+      "dl": 33
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "Downloads were highest in",
+     "after": ".",
+     "options": [
+      {
+       "value": "Jan"
+      },
+      {
+       "value": "Feb"
+      },
+      {
+       "value": "Mar"
+      },
+      {
+       "value": "Apr"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "Total downloads across the four months were",
+     "after": "thousand.",
+     "options": [
+      {
+       "value": "82"
+      },
+      {
+       "value": "88"
+      },
+      {
+       "value": "90"
+      },
+      {
+       "value": "96"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "Apr",
+    "b2": "90"
+   }
+  },
+  "explanation": "Apr is the tallest bar ($33$). The total is $18+24+15+33=90$.",
+  "estimatedTimeSeconds": 120,
+  "answerCheck": "answer.b1===data.reduce((a,b)=>b.dl>a.dl?b:a).m && num(answer.b2)===sum(data.map(d=>d.dl))"
+ },
+ {
+  "id": "gi-new-08",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "medium",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Annual revenue (millions)",
+    "xKey": "y",
+    "xLabel": "Year",
+    "yLabel": "Revenue ($M)",
+    "series": [
+     {
+      "key": "rev",
+      "label": "Revenue"
+     }
+    ],
+    "data": [
+     {
+      "y": "2021",
+      "rev": 50
+     },
+     {
+      "y": "2022",
+      "rev": 65
+     },
+     {
+      "y": "2023",
+      "rev": 78
+     },
+     {
+      "y": "2024",
+      "rev": 100
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "The year with the largest increase over the prior year was",
+     "after": ".",
+     "options": [
+      {
+       "value": "2022"
+      },
+      {
+       "value": "2023"
+      },
+      {
+       "value": "2024"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "From 2021 to 2024, revenue grew by",
+     "after": "percent.",
+     "options": [
+      {
+       "value": "50"
+      },
+      {
+       "value": "78"
+      },
+      {
+       "value": "100"
+      },
+      {
+       "value": "150"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "2024",
+    "b2": "100"
+   }
+  },
+  "explanation": "The biggest year-over-year jump is 2023 to 2024 ($78\\to100$, up $22$). From 2021 ($50$) to 2024 ($100$) is a $100\\%$ increase.",
+  "estimatedTimeSeconds": 120,
+  "answerCheck": "answer.b1==='2024' && num(answer.b2)===Math.round((data[data.length-1].rev-data[0].rev)/data[0].rev*100)"
+ },
+ {
+  "id": "gi-new-09",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "medium",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Defects per line",
+    "xKey": "line",
+    "xLabel": "Line",
+    "yLabel": "Defects",
+    "series": [
+     {
+      "key": "def",
+      "label": "Defects"
+     }
+    ],
+    "data": [
+     {
+      "line": "L1",
+      "def": 12
+     },
+     {
+      "line": "L2",
+      "def": 7
+     },
+     {
+      "line": "L3",
+      "def": 20
+     },
+     {
+      "line": "L4",
+      "def": 9
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "The line with the fewest defects was",
+     "after": ".",
+     "options": [
+      {
+       "value": "L1"
+      },
+      {
+       "value": "L2"
+      },
+      {
+       "value": "L3"
+      },
+      {
+       "value": "L4"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "The number of lines with below-average defects was",
+     "after": ".",
+     "options": [
+      {
+       "value": "1"
+      },
+      {
+       "value": "2"
+      },
+      {
+       "value": "3"
+      },
+      {
+       "value": "4"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "L2",
+    "b2": "2"
+   }
+  },
+  "explanation": "L2 has the fewest ($7$). Mean $=(12+7+20+9)/4=12$; below $12$ are L2 ($7$) and L4 ($9$), so $2$.",
+  "estimatedTimeSeconds": 120,
+  "answerCheck": "answer.b1===data.reduce((a,b)=>b.def<a.def?b:a).line && num(answer.b2)===count(data,d=>d.def<sum(data.map(x=>x.def))/data.length)"
+ },
+ {
+  "id": "ta-new-07",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "medium",
+  "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Airline performance",
+    "columns": [
+     {
+      "key": "a",
+      "label": "Airline"
+     },
+     {
+      "key": "routes",
+      "label": "Routes",
+      "numeric": true
+     },
+     {
+      "key": "ontime",
+      "label": "On-time %",
+      "numeric": true
+     },
+     {
+      "key": "sat",
+      "label": "Satisfaction",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "a": "Air1",
+      "routes": 40,
+      "ontime": 82,
+      "sat": 3.8
+     },
+     {
+      "a": "Air2",
+      "routes": 25,
+      "ontime": 90,
+      "sat": 4.3
+     },
+     {
+      "a": "Air3",
+      "routes": 60,
+      "ontime": 75,
+      "sat": 3.5
+     },
+     {
+      "a": "Air4",
+      "routes": 30,
+      "ontime": 88,
+      "sat": 4.1
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The airline with the most routes has the lowest on-time percentage."
+   },
+   {
+    "key": "s2",
+    "text": "Every airline with an on-time percentage above 85 has a satisfaction score above 4.0."
+   },
+   {
+    "key": "s3",
+    "text": "The airline with the highest satisfaction score operates the fewest routes."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "True",
+    "s3": "True"
+   }
+  },
+  "explanation": "**s1 — True.** Air3 has the most routes ($60$) and the lowest on-time rate ($75\\%$). **s2 — True.** On-time above $85$: Air2 ($90$, sat $4.3$) and Air4 ($88$, sat $4.1$), both above $4.0$. **s3 — True.** Air2 has the top satisfaction ($4.3$) and fewest routes ($25$).",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var mr=rows.reduce((a,b)=>b.routes>a.routes?b:a);var s1=mr.ontime===min(rows.map(r=>r.ontime));var s2=rows.filter(r=>r.ontime>85).every(r=>r.sat>4.0);var hs=rows.reduce((a,b)=>b.sat>a.sat?b:a);var s3=hs.routes===min(rows.map(r=>r.routes));return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()"
+ },
+ {
+  "id": "ta-new-08",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "School resources",
+    "columns": [
+     {
+      "key": "s",
+      "label": "School"
+     },
+     {
+      "key": "stu",
+      "label": "Students",
+      "numeric": true
+     },
+     {
+      "key": "tea",
+      "label": "Teachers",
+      "numeric": true
+     },
+     {
+      "key": "bud",
+      "label": "Budget ($000)",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "s": "North",
+      "stu": 600,
+      "tea": 40,
+      "bud": 3000
+     },
+     {
+      "s": "South",
+      "stu": 450,
+      "tea": 30,
+      "bud": 2400
+     },
+     {
+      "s": "East",
+      "stu": 800,
+      "tea": 50,
+      "bud": 3600
+     },
+     {
+      "s": "West",
+      "stu": 300,
+      "tea": 25,
+      "bud": 1800
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The school with the most students also has the largest budget."
+   },
+   {
+    "key": "s2",
+    "text": "Every school has fewer than 20 students per teacher."
+   },
+   {
+    "key": "s3",
+    "text": "The school with the smallest budget spends the most per student."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "True",
+    "s3": "True"
+   }
+  },
+  "explanation": "**s1 — True.** East has the most students ($800$) and the largest budget ($\\$3{,}600$k). **s2 — True.** Students per teacher: North $15$, South $15$, East $16$, West $12$ — all under $20$. **s3 — True.** West has the smallest budget but spends $1{,}800{,}000/300=6{,}000$ per student, more than North ($5{,}000$), South ($\\approx5{,}333$), or East ($4{,}500$).",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var ms=rows.reduce((a,b)=>b.stu>a.stu?b:a);var s1=ms.bud===max(rows.map(r=>r.bud));var s2=rows.every(r=>r.stu/r.tea<20);var sb=rows.reduce((a,b)=>b.bud<a.bud?b:a);var per=r=>r.bud*1000/r.stu;var s3=rows.every(r=>per(r)<=per(sb)+1e-9);return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()"
+ },
+ {
+  "id": "ta-new-09",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "You may sort the table. For each statement, select True if it can be shown to be true based on the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Crop economics",
+    "columns": [
+     {
+      "key": "c",
+      "label": "Crop"
+     },
+     {
+      "key": "area",
+      "label": "Area (ha)",
+      "numeric": true
+     },
+     {
+      "key": "yield",
+      "label": "Yield (t/ha)",
+      "numeric": true
+     },
+     {
+      "key": "price",
+      "label": "Price ($/t)",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "c": "Wheat",
+      "area": 100,
+      "yield": 4,
+      "price": 200
+     },
+     {
+      "c": "Corn",
+      "area": 150,
+      "yield": 6,
+      "price": 180
+     },
+     {
+      "c": "Rice",
+      "area": 80,
+      "yield": 5,
+      "price": 300
+     },
+     {
+      "c": "Soy",
+      "area": 120,
+      "yield": 3,
+      "price": 400
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The crop grown on the largest area earns the most total revenue."
+   },
+   {
+    "key": "s2",
+    "text": "The crop with the highest price per ton earns the most total revenue."
+   },
+   {
+    "key": "s3",
+    "text": "Every crop with a yield above 4 t/ha is grown on more than 100 ha."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "False",
+    "s3": "False"
+   }
+  },
+  "explanation": "Revenue $=$ area $\\times$ yield $\\times$ price. Wheat $80{,}000$; Corn $162{,}000$; Rice $120{,}000$; Soy $144{,}000$. **s1 — True.** Corn has the largest area ($150$) and the most revenue. **s2 — False.** Soy has the highest price ($\\$400$) but $\\$144{,}000$, less than Corn's $\\$162{,}000$. **s3 — False.** Rice yields $5$ (above $4$) on only $80$ ha.",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var rev=r=>r.area*r['yield']*r.price;var la=rows.reduce((a,b)=>b.area>a.area?b:a);var mrev=Math.max.apply(null,rows.map(rev));var s1=rev(la)===mrev;var hp=rows.reduce((a,b)=>b.price>a.price?b:a);var s2=rev(hp)===mrev;var s3=rows.filter(r=>r['yield']>4).every(r=>r.area>100);return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()"
+ }
+]
