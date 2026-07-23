@@ -1,0 +1,530 @@
+[
+ {
+  "id": "rc-nr-1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "medium",
+  "groupId": "rc-new-resale",
+  "orderIndex": 1,
+  "stem": "The primary purpose of the passage is to",
+  "choices": [
+   {
+    "key": "A",
+    "text": "argue that every established brand should now operate its own resale platform"
+   },
+   {
+    "key": "B",
+    "text": "describe how reliable resale platforms have turned secondhand markets into a force that shapes the primary market's prices and strategies"
+   },
+   {
+    "key": "C",
+    "text": "explain the methods online platforms use to authenticate used luxury goods"
+   },
+   {
+    "key": "D",
+    "text": "contrast the resale of electronics with the resale of luxury goods"
+   },
+   {
+    "key": "E",
+    "text": "trace the history of the social stigma once attached to buying used goods"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "The passage reports that some manufacturers enter resale and others resist, and it takes no side; it does not prescribe that all brands should.",
+   "C": "Authentication is mentioned only as one reason uncertainty fell, not as the passage's subject.",
+   "D": "The electronics-versus-luxury contrast is a single supporting example, not the overall purpose.",
+   "E": "The stigma is the starting point of the first sentence, not what the passage is mainly about."
+  },
+  "explanation": "The passage moves from the fading stigma to the claim that reliable resale now shapes how new goods are priced and how brands strategize — its central point, while the other choices seize on a single detail or overstate.",
+  "estimatedTimeSeconds": 100
+ },
+ {
+  "id": "rc-nr-2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "medium",
+  "groupId": "rc-new-resale",
+  "orderIndex": 2,
+  "stem": "According to the passage, online platforms reduced the uncertainty of buying used goods mainly by",
+  "choices": [
+   {
+    "key": "A",
+    "text": "pricing used items far below comparable new ones"
+   },
+   {
+    "key": "B",
+    "text": "limiting each sale to buyers and sellers in the same city"
+   },
+   {
+    "key": "C",
+    "text": "guaranteeing that items would not lose value over time"
+   },
+   {
+    "key": "D",
+    "text": "providing graded condition reports and return policies"
+   },
+   {
+    "key": "E",
+    "text": "persuading manufacturers to withdraw from the primary market"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "The passage links lower uncertainty to authentication and standardization, not to low prices.",
+   "B": "It says the opposite: a seller can now reach thousands of buyers rather than a single local shop.",
+   "C": "No such guarantee is described; the passage discusses expected resale value, not a promise against loss.",
+   "E": "Manufacturers are never said to withdraw from the primary market."
+  },
+  "explanation": "The passage states that platforms which authenticate and standardize used items let a buyer rely on a graded condition report and a return policy — the direct source of reduced uncertainty.",
+  "estimatedTimeSeconds": 90
+ },
+ {
+  "id": "rc-nr-3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "hard",
+  "groupId": "rc-new-resale",
+  "orderIndex": 3,
+  "stem": "The passage suggests that a manufacturer that chooses to enter the resale market itself most likely believes that",
+  "choices": [
+   {
+    "key": "A",
+    "text": "a strong secondhand market for its products can support higher prices for its new ones"
+   },
+   {
+    "key": "B",
+    "text": "used sales will inevitably cannibalize its new sales"
+   },
+   {
+    "key": "C",
+    "text": "resale remains a marginal afterthought to the primary market"
+   },
+   {
+    "key": "D",
+    "text": "scarcity is the only defensible basis for premium pricing"
+   },
+   {
+    "key": "E",
+    "text": "electronics and luxury goods respond to resale in the same way"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "distractorRationale": {
+   "B": "This is the fear attributed to the manufacturers that resist resale, not the belief of those that embrace it.",
+   "C": "The passage's conclusion is that resale is no longer marginal; a brand acting on that belief would not enter.",
+   "D": "Treating scarcity as the sole basis for premium pricing is the resisters' premise, which entrants reject.",
+   "E": "The passage stresses that effects are category-dependent, so an entrant need not assume the categories behave alike."
+  },
+  "explanation": "The passage says manufacturers who enter resale reason that a robust secondhand market supports higher new prices and deepens loyalty — exactly A. The other options describe the resisters' view or contradict the passage.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "rc-nr-4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "function",
+  "difficulty": "medium",
+  "groupId": "rc-new-resale",
+  "orderIndex": 4,
+  "stem": "The phrase \"still learning to manage rather than merely tolerate\" (final sentence) primarily serves to",
+  "choices": [
+   {
+    "key": "A",
+    "text": "criticize brands for having resisted resale for too long"
+   },
+   {
+    "key": "B",
+    "text": "predict that resale markets will soon replace primary markets entirely"
+   },
+   {
+    "key": "C",
+    "text": "convey that resale has grown influential enough that brands must actively engage with it, not passively accept it"
+   },
+   {
+    "key": "D",
+    "text": "concede that resale's effects on brands are, on balance, harmful"
+   },
+   {
+    "key": "E",
+    "text": "recommend a specific strategy that brands should adopt toward resale"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "The tone is observational, not censorious; the sentence describes a shift in posture rather than blaming brands.",
+   "B": "The passage says resale shapes the primary market, not that it will replace it.",
+   "D": "The evidence is called mixed and sometimes brand-reinforcing, so the phrase does not concede net harm.",
+   "E": "No particular strategy is recommended; the point is that brands must engage, not which way."
+  },
+  "explanation": "Contrasting 'manage' with 'merely tolerate' marks a change from passive acceptance to active engagement, underscoring how consequential resale has become. That is the phrase's rhetorical function.",
+  "estimatedTimeSeconds": 100
+ },
+ {
+  "id": "rc-nl-1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "medium",
+  "groupId": "rc-new-lichen",
+  "orderIndex": 1,
+  "stem": "The main idea of the passage is that",
+  "choices": [
+   {
+    "key": "A",
+    "text": "lichens are not mutualisms at all but are better described as cases of one species exploiting another"
+   },
+   {
+    "key": "B",
+    "text": "lichens are valuable chiefly because they can colonize surfaces that other organisms cannot"
+   },
+   {
+    "key": "C",
+    "text": "genetic surveying has become the most important tool in the study of fungi"
+   },
+   {
+    "key": "D",
+    "text": "lichens have become too poorly understood to serve as environmental indicators"
+   },
+   {
+    "key": "E",
+    "text": "recent findings complicate the traditional two-partner, equal-cooperation view of lichens without discarding the mutualism framework"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
+  },
+  "distractorRationale": {
+   "A": "The passage explicitly says the mutualism framework is not wrong, only incomplete, so B overstates.",
+   "B": "Colonizing harsh surfaces is background context, not the main point.",
+   "C": "Genetic surveys are one source of evidence, not the passage's subject.",
+   "D": "The passage argues indicators need better models, not that lichens can no longer serve as indicators."
+  },
+  "explanation": "The passage adds two complications — more partners than two, and unequal ones — while stating the mutualism framework is incomplete rather than wrong — exactly what the correct choice states, while the others overstate or seize on a detail.",
+  "estimatedTimeSeconds": 100
+ },
+ {
+  "id": "rc-nl-2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "medium",
+  "groupId": "rc-new-lichen",
+  "orderIndex": 2,
+  "stem": "According to the passage, genetic surveys of lichens revealed that many of them",
+  "choices": [
+   {
+    "key": "A",
+    "text": "contain no photosynthesizing partner at all"
+   },
+   {
+    "key": "B",
+    "text": "contain additional partners beyond the single fungus and single alga long assumed"
+   },
+   {
+    "key": "C",
+    "text": "cannot in fact survive on bare stone or tundra"
+   },
+   {
+    "key": "D",
+    "text": "are genetically identical from one species to the next"
+   },
+   {
+    "key": "E",
+    "text": "are controlled by the alga rather than the fungus"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "The alga remains the photosynthesizing partner; the surveys added partners, they did not remove the alga.",
+   "C": "Colonizing bare stone and tundra is presented as what lichens can do, not something disproved.",
+   "D": "The passage implies variation across species (which partners are present differs), not identity.",
+   "E": "Where control is discussed, it is the fungus that may control the alga, not the reverse."
+  },
+  "explanation": "The passage states that genetic surveys revealed many lichens contain not two partners but several, including a previously overlooked class of fungi — a partnership taught as a duet is often an ensemble.",
+  "estimatedTimeSeconds": 90
+ },
+ {
+  "id": "rc-nl-3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "hard",
+  "groupId": "rc-new-lichen",
+  "orderIndex": 3,
+  "stem": "The passage implies that predictions of how lichens will respond to environmental stress are likely to be most reliable when researchers",
+  "choices": [
+   {
+    "key": "A",
+    "text": "assume the partnership is a balanced, two-way cooperation"
+   },
+   {
+    "key": "B",
+    "text": "treat all lichen species as interchangeable"
+   },
+   {
+    "key": "C",
+    "text": "study the alga while setting the fungi aside"
+   },
+   {
+    "key": "D",
+    "text": "know which partners are actually present and which one dominates"
+   },
+   {
+    "key": "E",
+    "text": "disregard local air quality"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "The passage says a model built on two equal cooperators may forecast poorly, so this assumption reduces reliability.",
+   "B": "Which partners are present differs across lichens, so treating species as interchangeable would mislead.",
+   "C": "The reappraisal centers on the overlooked fungi and the fungus's dominance; setting fungi aside ignores that.",
+   "E": "Air quality is exactly the kind of stress the indicators track; disregarding it defeats the purpose."
+  },
+  "explanation": "The passage states that predicting lichens' response to stress requires knowing which partners are present and who holds the upper hand, and that a two-equal-cooperators model may forecast poorly, so the correct choice follows directly.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "rc-nl-4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "function",
+  "difficulty": "medium",
+  "groupId": "rc-new-lichen",
+  "orderIndex": 4,
+  "stem": "The final sentence, which says the lichen is \"teaching biologists to be wary of their own tidiest categories,\" primarily serves to",
+  "choices": [
+   {
+    "key": "A",
+    "text": "draw a broader lesson from the lichen case about the risks of oversimplified scientific categories"
+   },
+   {
+    "key": "B",
+    "text": "dismiss the concept of mutualism as no longer useful to biologists"
+   },
+   {
+    "key": "C",
+    "text": "propose a new system for classifying the fungi found in lichens"
+   },
+   {
+    "key": "D",
+    "text": "suggest that lichens are ultimately too complex to study"
+   },
+   {
+    "key": "E",
+    "text": "praise the elegance of the original textbook account of lichens"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "distractorRationale": {
+   "B": "The passage keeps mutualism as a valid if incomplete framework, so the sentence does not dismiss it.",
+   "C": "No classification system is proposed; the sentence generalizes rather than prescribes.",
+   "D": "The point is to study lichens more accurately, not that they are too complex to study.",
+   "E": "The sentence warns against tidy categories like the original account, rather than praising it."
+  },
+  "explanation": "The closing line lifts the specific finding into a general caution about trusting neat categories — a summary moral, not a dismissal or a proposal.",
+  "estimatedTimeSeconds": 95
+ },
+ {
+  "id": "rc-np-1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "hard",
+  "groupId": "rc-new-parks",
+  "orderIndex": 1,
+  "stem": "Which of the following best states the main idea of the passage?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "Nineteenth-century reformers were concerned with controlling the working class and were indifferent to public health."
+   },
+   {
+    "key": "B",
+    "text": "The landscaping techniques of Victorian parks were more sophisticated than is usually recognized."
+   },
+   {
+    "key": "C",
+    "text": "Nineteenth-century urban parks were designed not only to bring nature into cities but to shape public behavior, and their meaning later evolved beyond their designers' intentions."
+   },
+   {
+    "key": "D",
+    "text": "Urban parks succeeded in reducing crime and disorder among the growing urban poor."
+   },
+   {
+    "key": "E",
+    "text": "Urban parks ultimately failed to achieve the purposes for which they were built."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "The passage says reformers invoked the health of the poor; it presents control and ideals together, not indifference to health.",
+   "B": "Design technique is a supporting detail, not the main claim.",
+   "D": "The passage never claims parks reduced crime; it describes intended behavior-shaping, not measured outcomes.",
+   "E": "The parks are said to have drifted beyond their designers' aims, not simply to have failed."
+  },
+  "explanation": "The passage argues parks were engineered to civilize behavior as well as supply nature, then were redefined by their users over time — both halves the correct choice captures, while the others distort one part or add unsupported claims.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "rc-np-2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "medium",
+  "groupId": "rc-new-parks",
+  "orderIndex": 2,
+  "stem": "According to the passage, early rules in some urban parks did which of the following?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "charged the working class an admission fee"
+   },
+   {
+    "key": "B",
+    "text": "required visitors to take part in organized exercise"
+   },
+   {
+    "key": "C",
+    "text": "prohibited middle-class visitors from entering"
+   },
+   {
+    "key": "D",
+    "text": "mandated that meadows be used only for team sports"
+   },
+   {
+    "key": "E",
+    "text": "banned commerce and restricted certain games and recreations"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
+  },
+  "distractorRationale": {
+   "A": "No admission fee is mentioned; access was managed through conduct rules, not charges.",
+   "B": "Parks were meant to invite strolling and orderly gathering, not to compel exercise.",
+   "C": "The reformers were themselves middle-class; the rules discouraged certain working-class recreations, not middle-class entry.",
+   "D": "Broad meadows are said to invite orderly gathering rather than being reserved for team sports."
+  },
+  "explanation": "The passage states that early rules banned commerce, restricted games, and discouraged working-class recreations such as drinking, gambling, and boisterous sport, which the correct choice matches directly.",
+  "estimatedTimeSeconds": 90
+ },
+ {
+  "id": "rc-np-3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "hard",
+  "groupId": "rc-new-parks",
+  "orderIndex": 3,
+  "stem": "The \"drift\" the author describes in the passage's later sentences most strongly suggests that",
+  "choices": [
+   {
+    "key": "A",
+    "text": "park designers generally anticipate how their spaces will be used"
+   },
+   {
+    "key": "B",
+    "text": "a public space can acquire meanings and uses beyond those its designers intended"
+   },
+   {
+    "key": "C",
+    "text": "rules are indispensable if a public park is to remain orderly"
+   },
+   {
+    "key": "D",
+    "text": "working-class recreations are fundamentally incompatible with public parks"
+   },
+   {
+    "key": "E",
+    "text": "a park inevitably deteriorates once its original rules are relaxed"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "The drift is precisely that communities used the parks in ways planners had not imagined, so designers did not anticipate the uses.",
+   "C": "The relaxing of rules is described neutrally, even favorably, not as a threat to order.",
+   "D": "The banned recreations returned and the parks endured, which cuts against incompatibility.",
+   "E": "The passage frames the change as a space acquiring a life of its own, not as deterioration."
+  },
+  "explanation": "The author reads the parks' evolution as evidence that a public space, once created, takes on a life beyond its design — the inference the correct choice states, while the others contradict the passage's neutral-to-positive framing of the drift.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "rc-np-4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "tone",
+  "difficulty": "medium",
+  "groupId": "rc-new-parks",
+  "orderIndex": 4,
+  "stem": "The author's attitude toward the urban park is best described as",
+  "choices": [
+   {
+    "key": "A",
+    "text": "nostalgic, mourning the disappearance of a purer form of public space"
+   },
+   {
+    "key": "B",
+    "text": "dismissive, regarding the parks as a failed reform"
+   },
+   {
+    "key": "C",
+    "text": "alarmed, warning that parks are being misused"
+   },
+   {
+    "key": "D",
+    "text": "analytical, treating it as a revealing expression of its era's ideals and anxieties"
+   },
+   {
+    "key": "E",
+    "text": "celebratory, praising the parks without reservation"
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "The author observes change without lamenting it, and even sees the drift as instructive.",
+   "B": "The parks are treated as revealing and enduring, not as a failure.",
+   "C": "The later, unplanned uses are described neutrally, not as alarming misuse.",
+   "E": "The author notes the parks' controlling intentions as well as their ideals, which is not unreserved praise."
+  },
+  "explanation": "Throughout, the author examines the park as a document of its era's mixed motives and traces how its meaning shifted — an analytical stance, neither nostalgic nor celebratory.",
+  "estimatedTimeSeconds": 95
+ }
+]
