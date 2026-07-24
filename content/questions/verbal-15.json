@@ -241,7 +241,7 @@
       },
       {
         "key": "B",
-        "text": "The private rooms were slightly smaller than the desks in the open-plan office."
+        "text": "Private rooms are generally more expensive to build out than open-plan desks."
       },
       {
         "key": "C",
@@ -262,7 +262,7 @@
     },
     "distractorRationale": {
       "A": "Developers appreciating the privacy speaks to satisfaction, not to whether private rooms actually reduced bugs; it does not weaken the conclusion.",
-      "B": "Slightly smaller rooms is an irrelevant physical detail that does not explain the lower bug count or undercut the causal claim.",
+      "B": "Higher build-out cost bears on the expense of the move, not on whether private rooms actually caused the reported bug count to fall; it doesn't undercut the causal claim.",
       "D": "A rival firm with a similar bug count under an open plan, if anything, suggests the layout change did not matter, but it is weaker and less direct than C, which shows the per-developer metric is confounded by reduced workload.",
       "E": "Who maintains the bug tracker does not affect whether private rooms, as opposed to the cut workload in C, caused the lower count."
     },
@@ -834,7 +834,7 @@
       },
       {
         "key": "D",
-        "text": "Maria plans to earn an advanced degree."
+        "text": "Most employees at the company do not hold an advanced degree."
       },
       {
         "key": "E",
@@ -848,7 +848,7 @@
     "distractorRationale": {
       "B": "The statements do not say Maria's department requires no degree, only that she lacks one; she could be in a department where degrees are common but not mandatory. We can conclude only that she is not in research (A).",
       "C": "This reverses the conditional: all research employees have advanced degrees, but that does not mean all degree-holders are in research. It is not supported.",
-      "D": "Maria's future plans are not addressed by the statements at all; nothing supports a claim about earning a degree.",
+      "D": "The statements say nothing about the overall proportion of employees with advanced degrees — only about the research department and Maria — so this company-wide claim is not entailed.",
       "E": "The relative size of the research department is never mentioned. The only forced conclusion is A: Maria is not in the research department."
     },
     "explanation": "Since all research-department employees hold advanced degrees and Maria does not, she cannot be in that department. The other options go beyond what the statements establish.",
