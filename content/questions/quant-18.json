@@ -355,45 +355,45 @@
     "id": "qh18-22",
     "section": "quant",
     "type": "problem_solving",
-    "topic": "Number Properties — combined congruences (CRT), digit sum",
+    "topic": "Number Properties — divisibility casework",
     "difficulty": "hard",
     "orderIndex": 8,
-    "stem": "$N$ is the smallest positive integer that leaves remainder $5$ when divided by $9$, remainder $7$ when divided by $11$, and remainder $3$ when divided by $7$. What is the sum of the digits of $N$?",
+    "stem": "For how many positive integers $n$ from $1$ to $100$, inclusive, is $n^2+n$ divisible by $6$?",
     "choices": [
       {
         "key": "A",
-        "text": "11"
+        "text": "33"
       },
       {
         "key": "B",
-        "text": "14"
+        "text": "50"
       },
       {
         "key": "C",
-        "text": "17"
+        "text": "66"
       },
       {
         "key": "D",
-        "text": "20"
+        "text": "67"
       },
       {
         "key": "E",
-        "text": "23"
+        "text": "100"
       }
     ],
     "correctAnswer": {
       "format": "single",
-      "value": "E"
+      "value": "C"
     },
     "distractorRationale": {
-      "A": "$11$ is a plausible digit-sum guess but does not match $N=689$, whose digits sum to $6+8+9=23$.",
-      "B": "$14$ does not match the solution $N=689$; the CRT system yields a digit sum of $23$.",
-      "C": "$17$ is a near-miss digit sum; solving the three congruences gives $N=689$ and $6+8+9=23$.",
-      "D": "$20$ does not correspond to $N=689$; the correct digit sum is $23$."
+      "A": "$33$ counts only one of the two residue classes mod $3$ that work (only $n\\equiv 2$, say), missing the other ($n\\equiv 0$) that also makes $n(n+1)$ a multiple of $3$.",
+      "B": "$50$ is a plausible-looking round guess but doesn't correspond to any clean residue-class count from $1$ to $100$.",
+      "D": "$67$ over-counts by one, e.g. from mis-tallying the residue class $n\\equiv 0\\pmod 3$ (which has $33$ terms from $3$ to $99$, not $34$).",
+      "E": "$100$ assumes $n^2+n=n(n+1)$ is always divisible by $6$ just because it's always even; it also needs a factor of $3$, which fails whenever $n\\equiv 1\\pmod 3$."
     },
-    "explanation": "Solve the system step by step. From $N\\equiv 7\\pmod{11}$ write $N=11k+7$. Impose $N\\equiv 5\\pmod 9$: $11k+7\\equiv 2k+7\\equiv 5\\pmod 9$, so $2k\\equiv -2\\equiv 7\\pmod 9$; multiplying by the inverse of $2$ mod $9$ (which is $5$) gives $k\\equiv 35\\equiv 8\\pmod 9$. So $k=9m+8$ and $N=11(9m+8)+7=99m+95$. Impose $N\\equiv 3\\pmod 7$: $99m+95\\equiv (99\\bmod7)m+(95\\bmod7)=1\\cdot m+4\\equiv 3\\pmod 7$, so $m\\equiv -1\\equiv 6\\pmod 7$. The smallest is $m=6$, giving $N=99\\cdot 6+95=689$. Check: $689=9\\cdot76+5$, $689=11\\cdot62+7$, $689=7\\cdot98+3$. The digit sum is $6+8+9=23$. Testing the five answer choices does not shortcut this, since the question asks for a digit sum, not $N$ itself.",
+    "explanation": "$n^2+n=n(n+1)$ is a product of consecutive integers, so it's always divisible by $2$. It's divisible by $6$ exactly when it's also divisible by $3$, i.e. when $n\\equiv 0$ or $n\\equiv 2\\pmod 3$ (so that $n$ or $n+1$ is a multiple of $3$); it fails only when $n\\equiv 1\\pmod 3$. From $1$ to $100$, the residues mod $3$ split as $34$ values with $n\\equiv 1$ (namely $1,4,\\dots,100$), $33$ with $n\\equiv 2$, and $33$ with $n\\equiv 0$. The qualifying count is $33+33=66$.",
     "estimatedTimeSeconds": 150,
-    "answerCheck": "num(text(answer)) === 23"
+    "answerCheck": "num(text(answer)) === 66"
   },
   {
     "id": "qh18-23",
@@ -971,44 +971,44 @@
     "id": "qh18-42",
     "section": "quant",
     "type": "problem_solving",
-    "topic": "Sequences / telescoping sums",
+    "topic": "Combinatorics / probability",
     "difficulty": "hard",
     "orderIndex": 22,
-    "stem": "What is the value of $\\displaystyle\\sum_{k=1}^{15}\\dfrac{2k+1}{k^{2}(k+1)^{2}}$ ?",
+    "stem": "A committee of $5$ people is chosen at random from a group of $6$ men and $5$ women. What is the probability that the committee includes more men than women?",
     "choices": [
       {
         "key": "A",
-        "text": "$\\dfrac{15}{16}$"
+        "text": "$\\dfrac{1}{77}$"
       },
       {
         "key": "B",
-        "text": "$\\dfrac{224}{225}$"
+        "text": "$\\dfrac{25}{154}$"
       },
       {
         "key": "C",
-        "text": "$\\dfrac{255}{256}$"
+        "text": "$\\dfrac{100}{231}$"
       },
       {
         "key": "D",
-        "text": "$\\dfrac{288}{289}$"
+        "text": "$\\dfrac{1}{2}$"
       },
       {
         "key": "E",
-        "text": "$\\dfrac{511}{512}$"
+        "text": "$\\dfrac{281}{462}$"
       }
     ],
     "correctAnswer": {
       "format": "single",
-      "value": "C"
+      "value": "E"
     },
     "distractorRationale": {
-      "A": "$\\dfrac{15}{16}$ uses $1-\\tfrac{1}{16}$, forgetting to square the last denominator; the telescoping sum is $1-\\tfrac{1}{16^{2}}=\\tfrac{255}{256}$.",
-      "B": "$\\dfrac{224}{225}$ uses $1-\\tfrac{1}{15^{2}}$, squaring $n$ instead of $n+1$; the correct last term is $\\tfrac{1}{16^{2}}$, giving $\\tfrac{255}{256}$.",
-      "D": "$\\dfrac{288}{289}$ uses $1-\\tfrac{1}{17^{2}}$, an off-by-one the other way; the sum ends at $\\tfrac{1}{16^{2}}$, so it is $\\tfrac{255}{256}$.",
-      "E": "$\\dfrac{511}{512}$ is $1-\\tfrac{1}{512}$, not a value the telescope produces; the answer is $1-\\tfrac{1}{256}=\\tfrac{255}{256}$."
+      "A": "$\\dfrac{1}{77}=\\dfrac{6}{462}$ is only the all-men (5 men, 0 women) case; the question asks for every split with more men than women, which also includes 4-and-1 and 3-and-2.",
+      "B": "$\\dfrac{25}{154}=\\dfrac{75}{462}$ is only the 4-men-1-woman case, missing the 5-0 and 3-2 splits that also have more men than women.",
+      "C": "$\\dfrac{100}{231}=\\dfrac{200}{462}$ is only the 3-men-2-women case, the largest single split but not the full total across all three qualifying splits.",
+      "D": "$\\dfrac{1}{2}$ assumes the committee is equally likely to favor either sex, but the group isn't symmetric (6 men vs. 5 women), so this isn't the actual probability."
     },
-    "explanation": "The numerator is the key: $2k+1=(k+1)^{2}-k^{2}$, so $\\dfrac{2k+1}{k^{2}(k+1)^{2}}=\\dfrac{(k+1)^{2}-k^{2}}{k^{2}(k+1)^{2}}=\\dfrac{1}{k^{2}}-\\dfrac{1}{(k+1)^{2}}$. The sum telescopes to $1-\\dfrac{1}{16^{2}}=1-\\dfrac{1}{256}=\\dfrac{255}{256}$. Trap B uses $1-\\tfrac{1}{15^{2}}$ (squaring $n$ instead of $n+1$); A uses $1-\\tfrac{1}{16}$ (forgetting to square the last denominator); D uses $1-\\tfrac{1}{17^{2}}$ (off-by-one the other way); E is $1-\\tfrac{1}{512}$.",
-    "estimatedTimeSeconds": 150
+    "explanation": "There are $\\binom{11}{5}=462$ equally likely committees. \"More men than women\" on a 5-person committee means the split is $5\\text{-}0$, $4\\text{-}1$, or $3\\text{-}2$ (men-women). Counting each: $\\binom{6}{5}\\binom{5}{0}=6$, $\\binom{6}{4}\\binom{5}{1}=75$, $\\binom{6}{3}\\binom{5}{2}=200$. The total is $6+75+200=281$, so the probability is $\\dfrac{281}{462}$.",
+    "estimatedTimeSeconds": 165
   },
   {
     "id": "qh18-43",
