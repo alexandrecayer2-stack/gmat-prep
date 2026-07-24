@@ -846,9 +846,9 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "Donors falling by a larger percentage than revenue rose contradicts the premise that revenue actually increased. The explanation is that many joined at a lower introductory fee.",
-   "B": "Whether new members bought books is about purchases, not membership fees, and does not explain falling fee revenue alongside more members. Lower introductory fees explain the gap.",
-   "D": "How far new members lived from the store has no bearing on fee revenue. The discrepancy is explained by many members paying a reduced introductory fee.",
+   "A": "Whether the new members bought books is about purchases, not membership fees, so it leaves the drop in fee revenue unexplained. The explanation is that many joined at a lower introductory fee.",
+   "B": "Some lapses are consistent with the stated net growth in members, but losing members cannot by itself explain falling revenue unless the newcomers pay less — which is exactly what the reduced introductory fee supplies.",
+   "D": "Advertising is money the store spends, not fee revenue it collects, so higher ad spending does not explain why fees collected fell. The discrepancy is explained by many members paying a reduced introductory fee.",
    "E": "How rivals price their memberships does not explain why this store's fee revenue fell while its membership grew. The explanation is that many of the new members paid a reduced introductory fee."
   },
   "explanation": "A drop in the average price or in promotional fees could increase membership while reducing total revenue.",

@@ -515,7 +515,7 @@
    },
    {
     "key": "C",
-    "text": "Most of the theater's competitors also stage their biggest events on Saturday nights."
+    "text": "Most of the theater's competitors have recently added Thursday-night programming of their own."
    },
    {
     "key": "D",
@@ -533,7 +533,7 @@
   "distractorRationale": {
    "A": "Larger Saturday audiences elsewhere would actually cut against moving away from Saturday, weakening rather than strengthening the plan. The strengthener is that Thursday options are genuinely limited.",
    "B": "Enthusiasm describes how audiences react, not how many people show up, so it lends no support to the prediction that attendance will rise. The strengthener is confirmation that competing Thursday options really are scarce.",
-   "C": "If competitors stage their biggest events on Saturday, that argues for keeping the Saturday slot less crowded by comparison, not moving to Thursday; it does not strengthen the Thursday rationale. Limited Thursday options is the real strengthener.",
+   "C": "Competitors adding Thursday programming points to more competition on Thursday, not less, so it undercuts the theater's premise instead of supporting it. The strengthener confirms that Thursday options really are limited.",
    "E": "Reduced weekend overtime is a cost saving, not evidence that Thursday attendance will rise. The argument is strengthened by confirming Thursday has few competing events."
   },
   "explanation": "If other entertainment options are genuinely limited on Thursdays, the claimed advantage is real and the move is more likely to raise attendance.",
@@ -2131,7 +2131,7 @@
    },
    {
     "key": "B",
-    "text": "A premise; a conclusion"
+    "text": "A premise; an assumption on which the conclusion depends"
    },
    {
     "key": "C",
@@ -2151,7 +2151,7 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "The first boldface qualifies the evidence by noting preexisting high ridership rather than serving as a neutral premise, and the second is the conclusion. The roles are a qualification of the evidence and a conclusion.",
+   "B": "The second boldface is the argument's conclusion, stated outright, not an unstated assumption the conclusion rests on. The roles are a qualification of the evidence and a conclusion.",
    "C": "The first statement limits the evidence rather than stating a conclusion, and the second is the conclusion, not a premise. The pair is qualification of the evidence and conclusion.",
    "D": "The first boldface qualifies the argument's own evidence rather than offering a counterexample, and the second is the conclusion, not a premise. The roles are qualification of the evidence and conclusion.",
    "E": "The analyst endorses the point about preexisting high ridership and reasons from it rather than rejecting it, so it is not a concession that gets overturned. The correct roles are a qualification of the evidence and a conclusion."
