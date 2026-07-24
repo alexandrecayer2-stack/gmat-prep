@@ -20,11 +20,11 @@
       },
       {
         "key": "C",
-        "text": "The wifi was offered on every route the airline operates."
+        "text": "Scores rose most on the airline's longest routes, where passengers had the most time to use the wifi."
       },
       {
         "key": "D",
-        "text": "Some competing airlines also offer free wifi."
+        "text": "The airline's satisfaction scores had held steady for the three years before the wifi was added."
       },
       {
         "key": "E",
@@ -37,8 +37,8 @@
     },
     "distractorRationale": {
       "A": "That passengers found the wifi reliable shows the feature worked but says nothing about whether it, rather than something else, raised satisfaction; it does not weaken the causal claim.",
-      "C": "Offering wifi on every route only confirms the change was widespread; it does not rule out an alternative cause for the higher scores. The fleet upgrade in B is the real confound.",
-      "D": "What competitors offer is irrelevant to whether this airline's own wifi caused its own satisfaction rise; it leaves the alternative cause untouched.",
+      "C": "A bigger gain where there was more exposure to the wifi fits the airline's causal story and, if anything, supports it. A weakener must supply a rival cause, as the quieter replacement aircraft do.",
+      "D": "A flat baseline rules out the possibility that scores were already trending upward, which strengthens the airline's reasoning rather than undercutting it. The unaddressed problem is the simultaneous fleet replacement.",
       "E": "How the survey is delivered does not bear on whether wifi or something else drove the higher scores. The weakener must supply an alternative cause, as B does."
     },
     "explanation": "Replacing the fleet with quieter, more comfortable aircraft during the same period is an alternative cause for the rise in satisfaction, undercutting the claim that wifi was responsible.",
@@ -65,7 +65,7 @@
       },
       {
         "key": "C",
-        "text": "Some non-drinkers preferred warm milk instead."
+        "text": "The survey did not record how much tea each participant drank before bed."
       },
       {
         "key": "D",
@@ -82,7 +82,7 @@
     },
     "distractorRationale": {
       "B": "The absence of caffeine is consistent with tea aiding sleep and arguably supports the columnist; it does not point to a rival cause, so it fails to weaken.",
-      "C": "What some non-drinkers preferred instead does nothing to explain why tea drinkers fell asleep faster; it leaves the causal claim intact.",
+      "C": "A missing dose measurement is a gap in detail, not a reason to doubt the reported difference or the causal reading of it. The argument is undercut by the tea drinkers' other sleep-promoting habits, which supply an alternative cause.",
       "D": "A large sample makes the correlation more reliable, if anything strengthening the argument; it does not expose a confound the way A does.",
       "E": "How long the drinkers had used tea does not introduce an alternative cause for faster sleep. The weakener is the shared sleep-promoting habits in A."
     },
@@ -102,11 +102,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "The recommendation feature can be turned off in the settings menu."
+        "text": "Users who acted on the recommendations finished more books than users who ignored them."
       },
       {
         "key": "B",
-        "text": "The publisher also sells printed books in stores."
+        "text": "The average price of the publisher's e-books did not change when the feature launched."
       },
       {
         "key": "C",
@@ -126,8 +126,8 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "Being able to turn the feature off does not explain why books finished per user rose; it bears on adoption, not on whether the feature caused the increase.",
-      "B": "Sales of printed books in stores are unrelated to e-reader usage and supply no alternative cause for the on-device increase.",
+      "A": "A gap between users who followed the suggestions and those who did not fits the publisher's explanation and supports it. The weakener is the winter launch, since this user base historically reads far more in that season.",
+      "B": "Holding price constant eliminates one competing explanation for the increase, which helps the publisher's claim rather than hurting it. The rival cause left standing is the season.",
       "C": "Readers calling the recommendations accurate, like A in other items, suggests the feature worked but does not rule out a coinciding cause such as the season in D.",
       "E": "That the feature suggests both new and old titles describes how it works, not whether it, rather than the winter reading surge in D, drove the increase."
     },
@@ -147,7 +147,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The checklist takes only a few minutes to complete."
+        "text": "The hospital performed roughly the same number of operations in the year after the checklist as in the year before."
       },
       {
         "key": "B",
@@ -159,7 +159,7 @@
       },
       {
         "key": "D",
-        "text": "The checklist is now used by surgical teams at several other hospitals."
+        "text": "Several steps on the checklist are aimed specifically at preventing infection."
       },
       {
         "key": "E",
@@ -171,9 +171,9 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "How long the checklist takes is about convenience, not causation; a quick checklist could still be irrelevant to the infection drop, so this does not weaken.",
+      "A": "A stable caseload removes one alternative explanation for the lower infection rate, so it supports the administrators instead of weakening them. The rival cause is the new hand-sterilization protocol adopted the same year.",
       "B": "Teams finding the checklist easy to follow speaks to compliance, not to whether the checklist, as opposed to the new sterilization protocol in C, caused fewer infections.",
-      "D": "Other hospitals adopting the checklist says nothing about why infections fell at this hospital; it offers no alternative cause.",
+      "D": "A plausible mechanism makes the administrators' explanation more credible, not less. What undercuts the conclusion is the simultaneous sterilization protocol, which could account for the entire decline.",
       "E": "Who keeps the infection records does not introduce a rival explanation for the decline. The weakener is the simultaneous sterilization protocol in C."
     },
     "explanation": "A simultaneously adopted hand-sterilization protocol, independently known to prevent infections, offers an alternative explanation for the drop, weakening the claim that the checklist was responsible.",
@@ -196,7 +196,7 @@
       },
       {
         "key": "B",
-        "text": "A few brightly lit commercial districts still experience occasional burglaries."
+        "text": "Residents of well-lit neighborhoods report feeling safer walking at night than residents of dimly lit ones."
       },
       {
         "key": "C",
@@ -217,7 +217,7 @@
     },
     "distractorRationale": {
       "A": "Ongoing electricity and maintenance costs concern expense, not whether lights deter burglars; the argument is about effectiveness, so this does not weaken it.",
-      "B": "A few burglaries in bright districts is a minor exception that does not overturn the overall pattern or expose a confound; E does, by tying low burglary to wealth.",
+      "B": "Perceived safety is not the same as burglaries prevented, and this observation sits comfortably with the council's position rather than challenging it. The argument is undermined by the private alarm systems in the wealthier, better-lit neighborhoods, which offer a competing explanation for their lower burglary rates.",
       "C": "Residents requesting lighting is irrelevant to whether lighting actually reduces burglaries; it does not address the causal claim.",
       "D": "Daytime burglaries are outside the scope of a nighttime-lighting argument and do not show that lights fail to deter the nighttime burglaries at issue. E supplies the real confound."
     },
@@ -298,7 +298,7 @@
       },
       {
         "key": "E",
-        "text": "The garden's vegetable beds receive ample sunlight throughout the growing season."
+        "text": "The garden installed a new irrigation system last winter, so its beds now receive steadier watering during dry spells."
       }
     ],
     "correctAnswer": {
@@ -309,7 +309,7 @@
       "A": "Having more than enough scraps addresses supply, not whether the compost improves yield; it does not strengthen the prediction about harvests.",
       "C": "Lower fertilizer spending is a cost benefit, not evidence that yield will rise; the prediction is specifically about improved yield, which B supports directly.",
       "D": "Getting scraps for free concerns cost and access, not the compost's effect on yield, so it does not strengthen the yield prediction.",
-      "E": "Ample sunlight is a general growing condition unrelated to the compost; it does not show the compost itself will boost yield, as the prior trial in B does."
+      "E": "Steadier watering is a separate change that could raise yields on its own, so it supplies a rival explanation rather than support; it gives no evidence that the compost improves yield, which is what the trial in B provides."
     },
     "explanation": "A prior trial in which the same compost increased harvests directly supports the prediction that it will improve yield.",
     "estimatedTimeSeconds": 90
@@ -327,7 +327,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The streak feature displays a colorful flame icon."
+        "text": "Users who already retained the most vocabulary are the ones most likely to keep long daily streaks."
       },
       {
         "key": "B",
@@ -343,7 +343,7 @@
       },
       {
         "key": "E",
-        "text": "The feature was requested by some users in a forum."
+        "text": "The streak feature awards bonus points for each consecutive day a user practices."
       }
     ],
     "correctAnswer": {
@@ -351,10 +351,10 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "A colorful flame icon is a cosmetic detail with no shown link to vocabulary retention; it does not strengthen the claim.",
+      "A": "This runs the causation backwards: strong retention predicts streak-keeping rather than streaks producing retention, so it gives no reason to expect the feature to raise retention. D supplies the daily-practice-to-retention link the claim needs.",
       "B": "Paying to restore a streak concerns monetization and engagement mechanics, not whether daily practice improves retention.",
       "C": "A large existing user base says nothing about whether the streak feature increases retention; it does not connect daily practice to learning, as D does.",
-      "E": "That users requested the feature shows interest, not that it improves retention. The strengthener is the research in D linking daily practice to better retention."
+      "E": "This merely restates the feature already described in the stimulus, that it rewards practicing every day; restating a premise adds no support for the retention claim, while D adds the missing evidence that daily practice aids retention."
     },
     "explanation": "Evidence that frequent daily practice improves retention links the feature, which promotes daily practice, to the predicted gain in retention.",
     "estimatedTimeSeconds": 90
@@ -376,7 +376,7 @@
       },
       {
         "key": "B",
-        "text": "The owner has run the current bakery for over a decade."
+        "text": "The current bakery has been profitable in each of the past ten years."
       },
       {
         "key": "C",
@@ -384,7 +384,7 @@
       },
       {
         "key": "D",
-        "text": "The bakery's pastries have won a local award."
+        "text": "The current store often sells out of bread before closing, disappointing customers in its own neighborhood."
       },
       {
         "key": "E",
@@ -396,9 +396,9 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "The owner's long tenure speaks to experience, not to whether the new neighborhood will generate enough demand for the second shop to be profitable.",
+      "B": "Profitability at the existing store reflects demand in that neighborhood; it gives no evidence that the across-town neighborhood will generate enough demand for a second shop, which is what the unmet demand in A supplies.",
       "C": "A bus line connecting the neighborhoods is irrelevant to local demand at the new location; A directly shows unmet demand there.",
-      "D": "An award for the pastries reflects quality at the current store but does not establish that the new neighborhood will support a profitable shop.",
+      "D": "Unmet demand at the current store argues for more capacity where that demand already is; it says nothing about whether shoppers across town will support a profitable second shop, unlike the unmet demand A identifies in the new neighborhood.",
       "E": "Comparable rent addresses costs, not whether the new location will draw enough customers; the strengthener is the unmet local demand in A."
     },
     "explanation": "The absence of competing bakeries plus evidence that residents already seek out fresh bread elsewhere supports the conclusion that a new shop would attract enough demand to be profitable.",
@@ -421,7 +421,7 @@
       },
       {
         "key": "B",
-        "text": "Beaver dams create ponds that attract other wildlife to the valley."
+        "text": "Flooding downstream of the valley has caused millions of dollars in property damage in recent years."
       },
       {
         "key": "C",
@@ -429,7 +429,7 @@
       },
       {
         "key": "D",
-        "text": "Local residents support the reintroduction program."
+        "text": "The reintroduced beavers have already built several dams along the valley's streams."
       },
       {
         "key": "E",
@@ -442,9 +442,9 @@
     },
     "distractorRationale": {
       "A": "That beavers are native and once common addresses suitability, not whether their dams will reduce downstream flooding; it does not support the flood-control prediction.",
-      "B": "Dams attracting other wildlife is an unrelated ecological benefit that says nothing about reducing flooding.",
+      "B": "This shows the flooding problem is serious, not that beaver dams will reduce it; the size of a problem is no evidence that a proposed remedy works, whereas E shows dams elsewhere lowered peak flows.",
       "C": "A growing beaver population does not by itself show that the dams lower downstream peak water levels; E provides that direct evidence.",
-      "D": "Local support is about public opinion, not the hydrological effect of the dams. The strengthener is the evidence in E that beaver dams elsewhere lower peak flows."
+      "D": "That dams now exist satisfies a precondition of the prediction but leaves the key gap untouched, namely whether such dams actually lower downstream flood peaks, which is exactly what E establishes."
     },
     "explanation": "Evidence that beaver dams elsewhere slow storm runoff and lower peak downstream levels supports the prediction that the same will happen in this valley.",
     "estimatedTimeSeconds": 105
@@ -462,7 +462,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The rent cap applies only to buildings constructed before a certain year."
+        "text": "Converting an apartment building into condominiums requires approval from the city's housing board."
       },
       {
         "key": "B",
@@ -486,7 +486,7 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "That the cap applies only to older buildings merely restates the policy's scope; it does not support the claim that affordable units will decline.",
+      "A": "An approval requirement is a procedural detail about conversions, and if anything an obstacle to them; it gives no evidence that landlords will convert units or that affordable rentals will shrink, as the precedent in C does.",
       "B": "Some renters wanting to own does not show that landlords will convert units or that affordable rentals will shrink; it does not support the mechanism the way C does.",
       "D": "A growing population speaks to demand, not to whether landlords will convert rentals to condos in response to the cap.",
       "E": "High condo prices could motivate conversion in theory but offer no evidence it will happen; the precedent in C, where similar caps were followed by sharp conversion increases, directly supports the argument."
@@ -515,7 +515,7 @@
       },
       {
         "key": "C",
-        "text": "Pay-what-you-wish pricing is used by some museums."
+        "text": "At other theaters that have tried pay-what-you-wish pricing, attendance on those nights rose substantially."
       },
       {
         "key": "D",
@@ -523,7 +523,7 @@
       },
       {
         "key": "E",
-        "text": "Wednesday is a popular night for dining out near the theater."
+        "text": "Wednesday patrons typically spend more at the theater's concession bar than patrons on other nights."
       }
     ],
     "correctAnswer": {
@@ -532,9 +532,9 @@
     },
     "distractorRationale": {
       "B": "The theater's seating capacity alone says nothing about whether pay-what-you-wish pricing will raise revenue; A shows the Wednesday seats were nearly empty and earning little.",
-      "C": "That museums use such pricing is an unrelated precedent that does not show it will increase this theater's Wednesday revenue.",
+      "C": "The belief is specifically about revenue, not just attendance, which the stimulus explicitly sets aside; fuller houses are consistent with lower ticket revenue if patrons pay very little. A establishes the near-empty, low-revenue Wednesday baseline.",
       "D": "Favorable reviews concern general appeal, not whether the new Wednesday pricing adds revenue; A directly establishes the low baseline that makes added revenue likely.",
-      "E": "Wednesday being popular for dining nearby does not connect to ticket revenue and could even compete for patrons' time; it does not strengthen the belief."
+      "E": "Concession spending is not ticket revenue, which is what the belief concerns; bar sales could rise while ticket revenue falls. A speaks to the ticket revenue baseline directly."
     },
     "explanation": "If Wednesday seats were mostly empty and earning little, then filling them at any positive price can only add revenue, supporting the belief that revenue will rise.",
     "estimatedTimeSeconds": 105
@@ -560,7 +560,7 @@
       },
       {
         "key": "C",
-        "text": "Tablets can display color images."
+        "text": "The district will be able to recover part of its costs by selling the printed textbooks it no longer needs."
       },
       {
         "key": "D",
@@ -568,7 +568,7 @@
       },
       {
         "key": "E",
-        "text": "Other districts have already adopted tablets."
+        "text": "Each tablet will last longer than a printed textbook does before it must be replaced."
       }
     ],
     "correctAnswer": {
@@ -577,9 +577,9 @@
     },
     "distractorRationale": {
       "A": "Whether students prefer tablets concerns satisfaction, not the cost savings the argument claims; the conclusion is financial, so this is not the needed assumption.",
-      "C": "Tablets displaying color images is a feature point irrelevant to whether the switch saves money.",
+      "C": "Resale proceeds would be a bonus, not a requirement: the savings claim holds even if no books are sold, so the argument does not depend on this. It depends on B, that tablet costs stay below reprinting costs.",
       "D": "Teacher training touches implementation, not the cost comparison; the argument's savings claim does not depend on it the way it depends on B.",
-      "E": "What other districts have done does not bear on whether this district's tablet costs will stay below its reprinting costs, which is the assumption B states."
+      "E": "The argument does not require tablets to outlast books; inexpensive tablets replaced often could still cost less overall. B already accounts for replacement costs, so this durability comparison is not the needed assumption."
     },
     "explanation": "For the switch to save money, the total cost of the tablets must not outweigh the avoided reprinting costs; the argument assumes this.",
     "estimatedTimeSeconds": 90
@@ -613,7 +613,7 @@
       },
       {
         "key": "E",
-        "text": "The magazine will publish more articles than before."
+        "text": "Younger readers spend more time with digital content than older readers do."
       }
     ],
     "correctAnswer": {
@@ -624,7 +624,7 @@
       "A": "Whether the print edition was unprofitable concerns past finances, not whether going digital will reach younger readers; it is not required by the argument.",
       "B": "Lower production cost is a financial point, not a link between digital format and attracting younger readers, so the argument does not depend on it.",
       "C": "Whether older readers keep subscribing is about retention, not about gaining the younger audience the editor predicts; it is not the needed assumption.",
-      "E": "Publishing more articles is unrelated to whether younger readers will be drawn in. The argument depends on D: that younger readers actually want the magazine's content."
+      "E": "This extends the stimulus's point about younger readers' preference without being required: even if both groups spent equal time, going digital could still reach younger readers, provided they want the magazine's content, which is the assumption D states."
     },
     "explanation": "Going digital can attract younger readers only if those readers actually want the magazine's content; without that, a preferred format alone would not bring them in.",
     "estimatedTimeSeconds": 105
@@ -642,7 +642,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Clover is less expensive to plant than other cover crops."
+        "text": "Clover adds more nitrogen to the soil than other cover crops do."
       },
       {
         "key": "B",
@@ -666,7 +666,7 @@
       "value": "E"
     },
     "distractorRationale": {
-      "A": "The relative cost of clover versus other cover crops is irrelevant to whether clover's nitrogen will reduce fertilizer needs for the corn.",
+      "A": "How clover compares with other cover crops is beside the point; the farmer needs only the nitrogen clover adds to be usable by his corn. Even if another crop added more, his reasoning would stand, so this is not assumed; E is.",
       "B": "Whether fertilizer prices rise concerns the savings' value, not whether the substitution is possible; the reasoning does not depend on it.",
       "C": "That corn needs more nitrogen than clover does not establish that the clover's nitrogen will be available to the corn, which is the assumption E states.",
       "D": "Clover surviving the winter is one way nitrogen could be added, but the reasoning specifically depends on E: that the added nitrogen remains in the soil when the corn needs it."
@@ -687,7 +687,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Electric buses are quieter than diesel buses."
+        "text": "Manufacturing an electric bus produces no more emissions than manufacturing a diesel bus."
       },
       {
         "key": "B",
@@ -711,7 +711,7 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "That electric buses are quieter is a side benefit unrelated to the greenhouse-gas comparison the claim makes.",
+      "A": "The claim does not require manufacturing emissions to be equal or lower: an electric bus can emit more to build and still cut total emissions if its operating savings are large enough over its lifetime, which is the assumption C states.",
       "B": "Whether riders stay with the system concerns ridership, not the per-bus emissions accounting that the claim depends on.",
       "D": "Requiring electricity to be entirely renewable is too strong; a net reduction is possible even with some non-renewable power. The needed assumption is the lifetime offset in C.",
       "E": "Lower maintenance cost is a financial point, not an emissions one; the claim depends on operating savings outweighing manufacturing emissions, as C states."
@@ -732,7 +732,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Films in local languages are cheaper to produce than English-language films."
+        "text": "Viewers in those countries will prefer the new local-language films to films made by studios in their own countries."
       },
       {
         "key": "B",
@@ -756,7 +756,7 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "Cheaper local-language production concerns cost, not whether such films will expand the subscriber base in those countries.",
+      "A": "The argument does not require outcompeting domestic studios; people could subscribe while still preferring domestic productions. What it does require is B, that some potential subscribers stayed away for lack of content in their language.",
       "C": "The argument does not require English films to be unpopular; even where English films are liked, local-language content could still attract new subscribers. The needed assumption is B.",
       "D": "Reducing English-language output is not required; the executive's argument is about adding subscribers, which depends on B, that lack of local content was holding them back.",
       "E": "Whether subtitling is less effective is a comparison the argument does not rest on; it depends on there being potential subscribers kept away by the prior lack of local content, as B states."
@@ -777,11 +777,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "The compound is inexpensive to manufacture."
+        "text": "The tumors that shrank in the mice were of the same type the company hopes to treat in humans."
       },
       {
         "key": "B",
-        "text": "No other company is developing a similar compound."
+        "text": "Laboratory mice are the best available animal model for studying human tumors."
       },
       {
         "key": "C",
@@ -801,8 +801,8 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "Manufacturing cost is irrelevant to whether the compound that worked in mice will work in humans; the conclusion is about therapeutic promise, not price.",
-      "B": "Whether competitors are developing a similar compound does not bear on whether this compound's effect transfers from mice to humans.",
+      "A": "The stimulus already states that the conclusion concerns the same type of tumor, so this is a stated premise rather than an unstated assumption. The gap the conclusion must bridge is the species leap, which C states.",
+      "B": "The conclusion does not depend on mice being the best model; even if another animal predicted human results better, this compound's mechanism could still carry over to humans, which is what C requires.",
       "D": "Genetically identical mice concern the study's internal consistency, not the mouse-to-human leap that the conclusion requires; C states that needed assumption.",
       "E": "The tumor's relative frequency in humans versus mice does not establish that the compound's mechanism works in humans, which is the assumption in C."
     },
@@ -871,7 +871,7 @@
       },
       {
         "key": "B",
-        "text": "Living closer to work has no effect on job satisfaction."
+        "text": "Job satisfaction depends more on how far people live from work than on how they commute."
       },
       {
         "key": "C",
@@ -892,7 +892,7 @@
     },
     "distractorRationale": {
       "A": "Claiming bicycling causes higher satisfaction overstates the data, which also show bicyclists live closer to work, a possible alternative cause. D correctly notes the cause is not isolated.",
-      "B": "The survey gives no basis to say proximity has no effect; if anything it is a candidate cause, so this contradicts the data.",
+      "B": "The survey cannot rank the two factors; it shows only that the two groups differ in both respects. Crowning proximity the bigger cause overreaches just as A overreaches toward bicycling. D states what the data actually support: the cause is not isolated.",
       "C": "Predicting most commuters would be happier if they biked extrapolates well beyond the correlational survey, which compares existing groups, not the effect of switching.",
       "E": "The data say drivers report lower satisfaction than bicyclists, not that drivers are dissatisfied in absolute terms. D is the supported statement."
     },
@@ -924,7 +924,7 @@
       },
       {
         "key": "D",
-        "text": "The museum should offer free admission every day."
+        "text": "Without the free Sundays, the museum's gift shop and cafe would earn less over the course of a year."
       },
       {
         "key": "E",
@@ -939,7 +939,7 @@
       "A": "Total revenue ignores the admission income forgone on free days; higher shop and cafe sales do not establish higher total revenue, so this is not supported.",
       "B": "Higher gift-shop and cafe totals could come simply from more visitors, not from each visitor spending more; per-person spending is not established. E avoids this leap.",
       "C": "Whether most visitors come only when admission is free is not stated; high free-day attendance does not establish the habits of most visitors overall.",
-      "D": "Recommending free admission every day is a policy judgment the facts do not support, since it ignores forgone admission revenue. E stays within what the statements establish."
+      "D": "The statements compare days, not annual totals: the extra free-Sunday visitors may include people who would otherwise have visited and spent on another day. E stays within the day-to-day comparison the statements establish."
     },
     "explanation": "The stated facts support that the larger crowd on free Sundays produces the highest gift-shop and cafe sales. (B is unsupported: higher totals could come from more people, not higher per-person spending; A ignores lost admission revenue.)",
     "estimatedTimeSeconds": 105
@@ -973,7 +973,7 @@
       },
       {
         "key": "E",
-        "text": "Rosa is the strongest player in the league."
+        "text": "Rosa has never lost a match to any player in the league."
       }
     ],
     "correctAnswer": {
@@ -984,7 +984,7 @@
       "B": "Not having lost to Theo does not mean Rosa beat him; their game could have been a draw. The forced conclusion is the weaker A, that she never lost to him.",
       "C": "Nothing in the rules forces Wendy to have lost to Theo; the constraint links losing to Theo with never beating Wendy, not Wendy's own result against Theo.",
       "D": "The rule constrains only players who lost to Theo (they cannot have beaten Wendy); it says nothing about Theo's own game against Wendy, so whether Theo ever defeated Wendy is undetermined.",
-      "E": "Rosa being the strongest player is far beyond what one win over Wendy and one rule can establish. The only forced conclusion is A."
+      "E": "Her win over Wendy constrains only her result against Theo; she could have lost to any number of other players. The forced conclusion is the narrower A."
     },
     "explanation": "Anyone who has lost to Theo has never beaten Wendy. Rosa has beaten Wendy, so Rosa cannot be someone who lost to Theo — she has never lost to Theo (A). (B confuses not losing with winning; a draw is possible.)",
     "estimatedTimeSeconds": 120
@@ -1010,7 +1010,7 @@
       },
       {
         "key": "C",
-        "text": "It became the store's best-selling novel."
+        "text": "The store's total sales of novels that week were at least double the previous week's."
       },
       {
         "key": "D",
@@ -1018,7 +1018,7 @@
       },
       {
         "key": "E",
-        "text": "It sold fewer than twenty copies."
+        "text": "It sold at least twenty more copies than it had the week before."
       }
     ],
     "correctAnswer": {
@@ -1027,9 +1027,9 @@
     },
     "distractorRationale": {
       "A": "Exactly twenty assumes the minimum doubling is the actual figure, but the rule says at least twice, so sales could exceed twenty; B captures the guaranteed floor.",
-      "C": "Becoming the store's best-selling novel is not established; doubling from ten copies says nothing about how other novels sold.",
+      "C": "The record concerns each carded book's own sales, not the store's novel sales as a whole; other novels could have sold far fewer copies, so no store-wide doubling follows. B states the guaranteed floor for this novel.",
       "D": "Outselling every other carded book is not supported; the rule guarantees this novel's own sales at least doubled, not that it beat all others.",
-      "E": "Selling fewer than twenty contradicts the rule, which guarantees at least double of ten, i.e., at least twenty. B is correct."
+      "E": "At least twice ten guarantees a total of at least twenty, an increase of at least ten, not twenty. Sales of exactly twenty satisfy the rule yet fall short of this option, so only B must be true."
     },
     "explanation": "The records establish that sales at least double, so from ten copies the novel sold at least twenty. \"At least twice\" allows more than twenty, so exactly twenty (A) need not hold.",
     "estimatedTimeSeconds": 105
@@ -1047,15 +1047,15 @@
     "choices": [
       {
         "key": "A",
-        "text": "Do customers prefer the taste of coffee in reusable cups?"
+        "text": "How much more does each reusable cup cost the chain than a paper cup?"
       },
       {
         "key": "B",
-        "text": "What color are the reusable cups?"
+        "text": "Will the chain have to hire additional staff to collect, wash, and redistribute the returned cups?"
       },
       {
         "key": "C",
-        "text": "How many locations does the coffee chain operate?"
+        "text": "Does most of the waste the chain produces consist of food scraps rather than cups?"
       },
       {
         "key": "D",
@@ -1063,7 +1063,7 @@
       },
       {
         "key": "E",
-        "text": "Does the chain sell food in addition to coffee?"
+        "text": "Do other coffee chains that have introduced reusable-cup programs report higher customer satisfaction?"
       }
     ],
     "correctAnswer": {
@@ -1071,10 +1071,10 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "Customers' taste preference does not bear on whether the reusable-cup program reduces overall waste, which is the manager's claim.",
-      "B": "The cups' color is irrelevant to the waste question; it tells us nothing about whether the program cuts waste.",
-      "C": "The number of locations affects scale, not whether reusables reduce waste per the program's logic; D targets the return rate, the crux of the waste claim.",
-      "E": "Whether the chain sells food is unrelated to cup waste. The most useful question is D: how many borrowed cups are actually returned."
+      "A": "The purchase price of the cups bears on what the program costs, not on how much material the chain throws away. The manager's claim is about waste, and only the return rate in D settles whether waste falls.",
+      "B": "Extra staffing speaks to the operating burden of the program, not to how much waste it generates or eliminates. Whether waste actually drops depends on how many borrowed cups come back, as D asks.",
+      "C": "The share of total waste made up of cups affects how large a reduction would be, not whether the switch reduces waste at all. The direction of the change turns on the fraction of cups returned rather than discarded (D).",
+      "E": "Customer satisfaction at other chains says nothing about how much waste this chain would generate. The useful question is D, what fraction of borrowed cups are actually returned."
     },
     "explanation": "If few borrowed cups are returned, the program could create as much waste as it eliminates, so the return rate is central to whether overall waste falls.",
     "estimatedTimeSeconds": 90
@@ -1096,19 +1096,19 @@
       },
       {
         "key": "B",
-        "text": "Whether the street has historical buildings."
+        "text": "Whether the conversion would raise property values along the street."
       },
       {
         "key": "C",
-        "text": "Whether nearby streets are also being considered for conversion."
+        "text": "Whether the increase in foot traffic would come mostly on weekends rather than on weekdays."
       },
       {
         "key": "D",
-        "text": "Whether the city has converted streets before."
+        "text": "Whether the city's tax revenues would rise if sales at the shops along the street increased."
       },
       {
         "key": "E",
-        "text": "Whether the shops are open in the evenings."
+        "text": "Whether the shop owners along the street favor the conversion."
       }
     ],
     "correctAnswer": {
@@ -1116,10 +1116,10 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "Historical buildings on the street do not bear on whether the conversion will raise total shop sales; this is irrelevant to the argument.",
-      "C": "Whether nearby streets are also being converted does not address whether this street's shops will see higher total sales; A targets the offsetting loss of driving customers.",
-      "D": "The city's past conversions are general background, not evidence about whether these shops' sales will rise once parking is removed.",
-      "E": "Evening hours do not bear on the net sales effect of removing cars; the key question is A, whether lost parking would drive away current customers."
+      "B": "Property values measure a different effect of the conversion. The supporters claim that total shop sales will rise, and that turns on whether the shops would lose the customers who now arrive by car (A).",
+      "C": "When the additional foot traffic arrives does not determine whether total sales rise or fall; the increase happens either way. A targets the offsetting loss of driving customers, which does determine the net effect.",
+      "D": "This asks about a consequence that would follow if sales rose, taking for granted the very point at issue. Evaluating the argument requires testing whether sales will rise at all, which is what A does.",
+      "E": "The owners' opinion is a prediction, not evidence about the net sales effect. The argument stands or falls on whether removing parking would cost the shops the customers they now have (A)."
     },
     "explanation": "If many shoppers currently drive and would lose parking, the loss of those customers could offset gains from foot traffic, so this question bears directly on whether total sales would rise.",
     "estimatedTimeSeconds": 105
@@ -1137,7 +1137,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "How long have the machines been on the market?"
+        "text": "How often do the machines break down during the first year of ownership?"
       },
       {
         "key": "B",
@@ -1145,11 +1145,11 @@
       },
       {
         "key": "C",
-        "text": "What colors are the machines available in?"
+        "text": "How many washing machines did the manufacturer sell during the past year?"
       },
       {
         "key": "D",
-        "text": "Do competitors sell dryers as well as washing machines?"
+        "text": "How does the failure rate of the manufacturer's washing machines compare with that of its dryers?"
       },
       {
         "key": "E",
@@ -1161,9 +1161,9 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "How long the machines have been on the market does not reveal the failure rate in years two through five, which determines the warranty's added cost.",
-      "C": "The available colors are irrelevant to whether the longer warranty's cost will be outweighed by added sales.",
-      "D": "Whether competitors also sell dryers is beside the point; the plan turns on the washing machines' failure rate during the extended warranty, as B addresses.",
+      "A": "First-year breakdowns are already covered by the existing one-year warranty, so they add no cost under the extension. The added cost depends on failures in years two through five, which only B addresses.",
+      "C": "Last year's sales volume is a baseline figure; it does not indicate whether the longer warranty will lift sales or how much the extra coverage will cost. That comparison depends on the failure rate in years two through five (B).",
+      "D": "A comparison with dryers, which the warranty does not cover, gives only a ratio rather than the washing machines' actual failure rate during the extended coverage period. B asks for that rate directly.",
       "E": "The number of retail stores affects distribution, not the warranty cost that depends on how often machines fail in years two through five (B)."
     },
     "explanation": "Warranty cost over years two through five depends on how often machines fail in that window; knowing this is essential to judging whether added sales would outweigh added costs.",
@@ -1182,15 +1182,15 @@
     "choices": [
       {
         "key": "A",
-        "text": "Whether the town's water supply comes from a river or a reservoir."
+        "text": "How much it would cost the town each year to add fluoride to its water supply."
       },
       {
         "key": "B",
-        "text": "Whether the town's water is currently treated for other contaminants."
+        "text": "Whether adults in the town would also have less tooth decay if fluoride were added."
       },
       {
         "key": "C",
-        "text": "Whether neighboring towns add fluoride to their water."
+        "text": "Whether the rate of tooth decay among the town's children is higher than the national average."
       },
       {
         "key": "D",
@@ -1206,9 +1206,9 @@
       "value": "E"
     },
     "distractorRationale": {
-      "A": "The water source, river or reservoir, does not bear on whether adding fluoride will reduce children's tooth decay.",
-      "B": "Whether the water is treated for other contaminants is unrelated to the fluoride proposal's effect on decay.",
-      "C": "What neighboring towns do is irrelevant to whether fluoridation will benefit this town's children; E targets whether children already get enough fluoride elsewhere.",
+      "A": "Cost speaks to the opponents' complaint about wasted money, not to the official's claim that fluoridation will reduce tooth decay among children. That claim is tested by E.",
+      "B": "Effects on adults fall outside the official's claim, which is about children. Whether children already receive enough fluoride from other sources (E) is what determines the program's benefit.",
+      "C": "A comparison with the national average describes the size of the current problem but not whether adding fluoride would shrink it. E addresses whether the added fluoride would make any difference.",
       "D": "Dentists' support is an opinion, not evidence about the program's effect; the decisive question is E, whether children already receive sufficient fluoride from other sources."
     },
     "explanation": "If children already get enough fluoride elsewhere, adding it to the water might produce little additional benefit, so this question directly tests whether the program would reduce decay.",
@@ -1227,7 +1227,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The cereal is displayed near the front of the store."
+        "text": "Shoppers who bought the house-brand cereal also tended to buy milk and fruit on the same trip."
       },
       {
         "key": "B",
@@ -1235,11 +1235,11 @@
       },
       {
         "key": "C",
-        "text": "The store sells several other brands of cereal."
+        "text": "The store's house-brand cereal costs less to produce than the national brands it competes with."
       },
       {
         "key": "D",
-        "text": "The cereal comes in a recyclable box."
+        "text": "The store cut the cereal's price in response to a similar cut at a competing store nearby."
       },
       {
         "key": "E",
@@ -1251,9 +1251,9 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "A front-of-store display might affect sales generally but does not explain why revenue rose despite a lower price; B supplies the volume-driven mechanism.",
-      "C": "Selling other cereal brands is irrelevant to why this cereal's revenue increased after its price was cut.",
-      "D": "A recyclable box is a product feature with no bearing on the revenue increase tied to the price drop.",
+      "A": "Purchases of other items add to the store's revenue, not to revenue from the cereal, which is what rose. Only a large enough jump in boxes sold explains that, as B states.",
+      "C": "Production cost affects profit, not revenue, so it cannot explain why revenue rose after the price was cut. Revenue could rise only if far more boxes were sold (B).",
+      "D": "This explains why the price was lowered, not why revenue increased afterward. Matching a rival's price would not by itself raise revenue; the volume surge in B does.",
       "E": "A fall in the store's overall revenue deepens the puzzle rather than resolving it; B explains the rise by a large enough jump in boxes sold."
     },
     "explanation": "If the lower price drove a large enough jump in volume, total revenue (price times quantity) can rise even though each box earns less, resolving the apparent puzzle.",
@@ -1276,11 +1276,11 @@
       },
       {
         "key": "B",
-        "text": "Many employees enjoy their work."
+        "text": "Even before the change, employees at the company took fewer vacation days than employees at similar firms."
       },
       {
         "key": "C",
-        "text": "The company announced the new policy at a staff meeting."
+        "text": "In both the year before and the year after the change, most vacation days were taken during the summer months."
       },
       {
         "key": "D",
@@ -1288,7 +1288,7 @@
       },
       {
         "key": "E",
-        "text": "The policy applied to all full-time employees equally."
+        "text": "Under the new policy, as under the old one, employees had to give two weeks' notice before taking time off."
       }
     ],
     "correctAnswer": {
@@ -1297,9 +1297,9 @@
     },
     "distractorRationale": {
       "A": "This explains why employees took all their days under the old policy but not why the number fell once vacation became unlimited; D explains the actual decrease.",
-      "B": "Many employees enjoying their work is a vague factor that does not specifically account for taking fewer days after the policy change.",
-      "C": "Announcing the policy at a staff meeting concerns how it was communicated, not why employees took less time off.",
-      "E": "Applying the policy equally to all full-time staff does not explain why the average fell. The resolution is D: uncertainty led employees to take less."
+      "B": "A long-standing habit of taking little vacation held under both policies, so it cannot account for the further drop that followed the change. D identifies what was new: the loss of a fixed allotment.",
+      "C": "The seasonal pattern of vacations was the same in both years, so it cannot explain why the total number of days taken fell after the policy changed.",
+      "E": "A notice requirement that did not change cannot explain a change in behavior. The new element is the absence of a fixed number of days, which left employees unsure how much time off was acceptable (D)."
     },
     "explanation": "If removing a defined allotment left employees unsure what was acceptable and so taking less, that explains why an unlimited policy reduced vacation days. (A explains why the old number was high, but not why the new number fell below it.)",
     "estimatedTimeSeconds": 105
@@ -1362,7 +1362,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The device records speed, braking, and the time of day a car is driven."
+        "text": "Drivers who installed the device received a discount averaging fifteen percent on their premiums."
       },
       {
         "key": "B",
@@ -1370,11 +1370,11 @@
       },
       {
         "key": "C",
-        "text": "Drivers who installed the device reported that it was easy to use."
+        "text": "Drivers who knew their driving was being tracked tended to drive more cautiously than they had before."
       },
       {
         "key": "D",
-        "text": "The discount was the same for every driver who installed the device."
+        "text": "Drivers who installed the device drove fewer miles a year than drivers who declined it."
       },
       {
         "key": "E",
@@ -1386,10 +1386,10 @@
       "value": "E"
     },
     "distractorRationale": {
-      "A": "What the device records describes its function, not why total payouts rose; E explains the rise via an influx of higher-risk new customers.",
+      "A": "The size of the discount concerns premium revenue, not claim payouts, which is what rose. E explains the payout increase through the influx of higher-risk new customers.",
       "B": "Some drivers removing the device after months is too limited to explain a rise in total payouts and does not address the new-customer mix that E identifies.",
-      "C": "The device being easy to use speaks to user experience, not to why total claim payouts increased.",
-      "D": "A uniform discount is a pricing detail that does not explain higher total payouts. The resolution is E: the discount drew higher-risk new customers."
+      "C": "More cautious driving would push payouts down, deepening the puzzle rather than resolving it. The rise is explained by the higher-risk customers the discount attracted (E).",
+      "D": "Lower mileage would help explain why the device group had fewer accidents, but the question is why the insurer's total payouts rose. Only E accounts for that increase."
     },
     "explanation": "Even if device users are individually safer than non-users, an influx of higher-risk new customers drawn by the discount could raise total payouts, reconciling the two facts.",
     "estimatedTimeSeconds": 120
@@ -1509,7 +1509,7 @@
       },
       {
         "key": "D",
-        "text": "assumes that supplements are affordable for everyone."
+        "text": "treats the absence of evidence against supplements as evidence in their favor."
       },
       {
         "key": "E",
@@ -1523,7 +1523,7 @@
     "distractorRationale": {
       "A": "The argument does not claim the average holds for every individual; its flaw is treating a correlation as causal while ignoring confounding health habits, as C states.",
       "B": "Failing to name the vitamins is a minor gap, not the central problem; the argument overlooks that supplement takers may be healthier in other ways (C).",
-      "D": "Affordability is not the issue; the objection is that the longer life may stem from other health-conscious behaviors, not the supplements themselves (C).",
+      "D": "The writer cites a positive finding from a study rather than reasoning from a lack of contrary evidence, so this misdescribes the argument. The real vulnerability is the ignored confound in C.",
       "E": "The writer does not say the study was too small; the vulnerability is the unaddressed confounding of supplement use with broader healthy living (C)."
     },
     "explanation": "Supplement takers may differ systematically in other healthy behaviors that lengthen life, so the correlation need not mean the supplements themselves are the cause; the argument ignores this confounding.",

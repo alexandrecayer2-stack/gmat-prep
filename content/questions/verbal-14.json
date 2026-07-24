@@ -28,7 +28,7 @@
       },
       {
         "key": "E",
-        "text": "Sales rose more for hardcover books than for paperbacks."
+        "text": "Sales at the store had been flat for the three quarters before the lounge opened."
       }
     ],
     "correctAnswer": {
@@ -39,7 +39,7 @@
       "A": "Comfort of the lounge does not address whether the lounge, rather than another factor, caused the sales rise; it weakly supports the store's claim instead. The festival (C) supplies an alternative cause.",
       "B": "More staff recommendations is itself another change that could have lifted sales, but it is the store's own doing and does not undercut crediting the lounge as clearly as an external traffic surge does.",
       "D": "Expanding the children's section is another internal change that, if anything, offers a competing explanation; but it is vaguer than the festival, which clearly drove traffic to all shops. The correct answer points to an outside cause for the rise.",
-      "E": "Which book format rose faster says nothing about what caused the overall increase, so it neither weakens nor strengthens the lounge claim."
+      "E": "A flat pre-lounge baseline rules out a pre-existing upward trend and therefore supports the store's claim; the weakener is the festival that lifted traffic at all local shops."
     },
     "explanation": "A general increase in traffic at neighboring businesses provides another plausible cause for the sales increase.",
     "estimatedTimeSeconds": 90
@@ -102,7 +102,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The bus lane has clear markings."
+        "text": "Buses using the new lane recorded higher average speeds than buses on routes that have no bus lane."
       },
       {
         "key": "B",
@@ -118,7 +118,7 @@
       },
       {
         "key": "E",
-        "text": "The city also added new bus shelters."
+        "text": "Commute times measured after the lane opened were shorter than those measured before."
       }
     ],
     "correctAnswer": {
@@ -126,10 +126,10 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "Clear markings describe the lane itself and, if anything, support the claim; they give no alternative reason commute times fell. The holiday traffic data (B) supplies that alternative.",
+      "A": "A speed advantage over lane-free routes backs the city's causal story rather than undercutting it; the weakener is that the commute-time data came from unusually light holiday traffic.",
       "C": "Asking drivers to stay on schedule is another pro-bus-lane factor and does not explain away the time drop as a confound. The correct answer shows the data came from an unusually light-traffic period.",
       "D": "Fewer transfers concerns the rider experience, not why measured commute times dropped, so it fails to weaken the causal claim.",
-      "E": "New bus shelters do not speed up buses or explain shorter commutes; they are irrelevant to the timing comparison."
+      "E": "This restates the very evidence the city relies on, so it cannot cast doubt on the conclusion; the weakener shows those measurements were taken when traffic was unusually light."
     },
     "explanation": "If the data were collected during a period of low traffic, the reduction in travel time may stem from that rather than from the bus lane.",
     "estimatedTimeSeconds": 105
@@ -163,7 +163,7 @@
       },
       {
         "key": "E",
-        "text": "The campaign included a short video."
+        "text": "The charity's earlier appeals had also been sent by email."
       }
     ],
     "correctAnswer": {
@@ -174,7 +174,7 @@
       "B": "A deadline in the subject line is a detail of the appeal that, if anything, supports its persuasiveness; it gives no reason the message was not the cause. The correct answer shows the rise came from prior donors who may give regardless.",
       "C": "A website redesign is a possible alternative cause, but it is not shown to have reached donors the way the email did; the source of the donations (A) more directly undercuts the persuasiveness claim.",
       "D": "Sending fewer emails would, if anything, make the per-email persuasiveness look better, so it does not weaken the argument.",
-      "E": "Including a short video is part of what could make the appeal persuasive and supports rather than weakens the claim."
+      "E": "If the earlier appeals used the same channel, the remaining difference is the message itself, which supports the charity; the weakener is that the extra donations came from prior donors."
     },
     "explanation": "If the increase comes primarily from existing donors, the message is not necessarily the main cause.",
     "estimatedTimeSeconds": 105
@@ -208,7 +208,7 @@
       },
       {
         "key": "E",
-        "text": "Customers can finance the purchase."
+        "text": "Obtaining approval to install the panels can take several months."
       }
     ],
     "correctAnswer": {
@@ -219,7 +219,7 @@
       "A": "A lifespan over ten years supports the savings claim by giving more time to recoup costs; it does not weaken it. The correct answer shows the savings figure omits maintenance costs.",
       "B": "Free installation lowers upfront cost and strengthens, rather than undercuts, the case that the panels save money.",
       "C": "Rising electricity prices make the panels' offset more valuable, supporting the savings claim instead of weakening it.",
-      "E": "Financing affects how the purchase is paid for, not whether it ultimately saves money; the correct answer attacks the savings calculation directly by noting it ignores maintenance."
+      "E": "A slow approval process is an inconvenience, not a cost that eats into the savings figure; the claim is weakened because that figure ignores maintenance costs."
     },
     "explanation": "If maintenance costs are excluded from the calculation, the estimate of savings is overly optimistic.",
     "estimatedTimeSeconds": 105
@@ -237,7 +237,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The app includes calorie tracking."
+        "text": "Maintaining the app costs the gym more than the dues of the members it retained."
       },
       {
         "key": "B",
@@ -245,7 +245,7 @@
       },
       {
         "key": "C",
-        "text": "Many members downloaded the app."
+        "text": "Members who used the app renewed at a higher rate than members who did not."
       },
       {
         "key": "D",
@@ -261,8 +261,8 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "Calorie tracking is just a feature of the app and offers no reason the app failed to drive retention; it weakly supports the claim. The correct answer shows retention was already rising before launch.",
-      "C": "Many downloads show adoption, not that the app caused retention to improve, so this does not weaken the conclusion.",
+      "A": "This attacks whether the app is worth its cost, not whether it caused retention to improve; an app can be unprofitable and still be the reason members stayed. The correct answer shows retention was already rising before the app launched.",
+      "C": "A renewal gap between users and non-users points toward the app helping rather than away from it; at most it fails to prove causation, which is not the same as weakening. The correct answer shows the retention trend predated the app.",
       "D": "A new class format is a possible alternative cause, but it does not directly show the trend predated the app the way the correct answer does, which removes the app as the driver.",
       "E": "Some users finding scheduling simpler is subjective testimony that, if anything, supports the app's role rather than undercutting it."
     },
@@ -294,7 +294,7 @@
       },
       {
         "key": "D",
-        "text": "The company hired more warehouse staff."
+        "text": "The retailer shipped about the same number of products as in the previous year."
       },
       {
         "key": "E",
@@ -309,7 +309,7 @@
       "A": "Higher production cost attacks the packaging's value, not the waste-reduction claim, so it does not weaken the stated argument. The correct answer shows waste was merely shifted, not eliminated.",
       "B": "Fewer returns occurring only for items on a different carrier hints that the carrier, not the packaging, cut damage, but it concerns returns rather than overall waste; the correct answer directly shows no net reduction in waste.",
       "C": "Survey preference for the design is subjective and supports the packaging rather than undercutting the waste claim.",
-      "D": "Hiring more warehouse staff has no clear bearing on whether overall waste fell; the correct answer shows the waste was relocated to suppliers."
+      "D": "Steady shipping volume rules out 'fewer shipments' as an alternative explanation for the drop in damaged returns, so it supports the retailer's reasoning instead of undercutting it. The correct answer shows the waste was relocated to suppliers rather than eliminated."
     },
     "explanation": "If the waste was simply shifted to suppliers, the overall reduction has not been demonstrated.",
     "estimatedTimeSeconds": 120
@@ -343,7 +343,7 @@
       },
       {
         "key": "E",
-        "text": "The office was closed on Fridays."
+        "text": "Employee turnover rose slightly after the policy took effect."
       }
     ],
     "correctAnswer": {
@@ -354,7 +354,7 @@
       "A": "Less commuting time is a mechanism that supports remote work helping productivity, not a reason the conclusion fails. The correct answer shows the data came from a single atypical team.",
       "B": "Adding software tools is a possible separate factor, but it does not undercut the generalization as directly as the measure being drawn from one unusually experienced team does.",
       "D": "Preferring to work from home is about attitude, not output, and does not weaken the productivity conclusion.",
-      "E": "Closing the office on Fridays is a scheduling detail with no clear effect on whether the productivity gain generalizes; the correct answer shows the sample was a single atypical group."
+      "E": "Turnover concerns who stays at the company, not how much work gets done; it neither explains the measured output increase nor shows the gain fails to generalize. The correct answer shows the output measure came from a single unusually experienced team."
     },
     "explanation": "A single atypical group does not allow the effect to be generalized to all employees.",
     "estimatedTimeSeconds": 105
@@ -376,19 +376,19 @@
       },
       {
         "key": "B",
-        "text": "The module included more examples."
+        "text": "Errors fell most among the staff who scored highest on the module's final quiz."
       },
       {
         "key": "C",
-        "text": "Employees completed the module on time."
+        "text": "The error rate had held steady for two years before the module was introduced."
       },
       {
         "key": "D",
-        "text": "The trainer used simple language."
+        "text": "Errors that still occur now take longer to correct than before."
       },
       {
         "key": "E",
-        "text": "The company offered certificates to employees."
+        "text": "The new module cost more to develop than the training it replaced."
       }
     ],
     "correctAnswer": {
@@ -396,10 +396,10 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "More examples is a feature of the module that, if anything, supports its effectiveness; it gives no reason the error drop was illusory. The correct answer shows errors were merely recorded later.",
-      "C": "Completing the module on time shows compliance, not that the recorded error decrease was real or caused by the module.",
-      "D": "Simple language describes the training and weakly supports the claim; it does not explain away the apparent error reduction the way delayed reporting does.",
-      "E": "Offering certificates is an incentive unrelated to whether actual errors fell, so it fails to weaken the claim."
+      "B": "A dose-response pattern between mastery of the module and fewer errors points toward the module working, not against it. The correct answer shows the recorded drop may be an artifact of later reporting.",
+      "C": "A flat pre-launch baseline rules out a pre-existing downward trend, so despite describing the period before the module it supports the claim rather than weakening it. The correct answer shows the recorded decrease may not reflect actual errors.",
+      "D": "Longer correction time concerns how errors are handled after the fact, not how many occur, so it leaves the error-reduction claim untouched. The correct answer explains the apparent drop away as delayed reporting.",
+      "E": "Higher development cost bears on whether the module was worth buying, not on whether errors actually fell. The correct answer shows the decline in recorded errors may be illusory."
     },
     "explanation": "If errors are simply recorded later, the observed decrease may be artificial.",
     "estimatedTimeSeconds": 90
@@ -474,11 +474,11 @@
       },
       {
         "key": "D",
-        "text": "The bikes were painted bright colors."
+        "text": "The program's operating costs exceed the revenue it collects from riders."
       },
       {
         "key": "E",
-        "text": "Some stations were near train stops."
+        "text": "Most bike-share trips replace trips riders previously made on foot."
       }
     ],
     "correctAnswer": {
@@ -488,8 +488,8 @@
     "distractorRationale": {
       "B": "More downtown stations is part of the bike-share program itself and supports its role, not an alternative cause. The correct answer shows new bike lanes, a separate change, drove the rise.",
       "C": "New users simply describe who is riding, not why ridership rose, so this does not weaken the program's causal claim.",
-      "D": "Bright paint is a cosmetic feature that, if anything, weakly favors the program; it offers no rival explanation for the increase.",
-      "E": "Stations being near train stops is a placement detail consistent with the program working; the correct answer instead points to newly added bike lanes as the cause."
+      "D": "Losing money speaks to whether the program pays for itself, not to whether it caused ridership to rise. The correct answer points to newly added bike lanes as the real driver of the increase.",
+      "E": "Replacing walking trips still leaves ridership higher and is consistent with short trips having become easier, so it offers no rival explanation for the rise. The correct answer instead ties the increase to new bike lanes."
     },
     "explanation": "Adding bike lanes in certain neighborhoods provides another plausible explanation for the increase.",
     "estimatedTimeSeconds": 120
@@ -740,11 +740,11 @@
       },
       {
         "key": "C",
-        "text": "The city painted the poles a new color."
+        "text": "The new timing was designed using data from the city's busiest intersections."
       },
       {
         "key": "D",
-        "text": "Traffic was heavy on one rainy day."
+        "text": "The new signals cost less to install than the city had budgeted."
       },
       {
         "key": "E",
@@ -757,8 +757,8 @@
     },
     "distractorRationale": {
       "B": "Drivers noticing the sequence changed shows awareness, not reduced delay, so it does not support effectiveness. The correct answer shows travel times fell on all tested routes.",
-      "C": "Repainting the poles is cosmetic and unrelated to whether delays dropped.",
-      "D": "Heavy traffic on one rainy day is an isolated, weather-driven datapoint that, if anything, cuts against smooth flow rather than supporting the new timing.",
+      "C": "How carefully the timing was designed describes the method, not the result, and gives no evidence that delays actually fell. The correct answer reports lower travel times on all three tested routes.",
+      "D": "Coming in under budget concerns cost, not delay, so it provides no support for the engineer's claim. The correct answer provides measured travel-time reductions.",
       "E": "The old signals being outdated motivates the change but does not show the new timing actually reduced delays; the correct answer provides measured time reductions."
     },
     "explanation": "Lower travel times after implementation directly support the effectiveness of the new setting.",
@@ -912,7 +912,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The cups come in several colors."
+        "text": "The cups are more durable than disposable ones."
       },
       {
         "key": "B",
@@ -924,7 +924,7 @@
       },
       {
         "key": "D",
-        "text": "The cups are slightly heavier."
+        "text": "The store earns a small profit on each reusable cup it sells."
       },
       {
         "key": "E",
@@ -936,9 +936,9 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "Coming in several colors is a cosmetic feature with no bearing on cost savings. The correct answer shows break-even comes quickly while the cups last far longer.",
+      "A": "This merely restates the premise that the cups last longer; it adds no evidence that their higher purchase price is recovered. The correct answer shows break-even arrives at 3 months while the cups last a year.",
       "C": "Customers liking the feel is about preference, not whether the cups save money over disposables.",
-      "D": "The cups being slightly heavier is irrelevant to the savings comparison and, if anything, a minor drawback.",
+      "D": "The store's margin concerns the retailer's earnings, not whether buyers save money versus disposables. The correct answer compares break-even directly to the cups' lifespan.",
       "E": "A loyalty discount is a separate promotion that does not show reusable cups themselves save money; the correct answer compares break-even to lifespan directly."
     },
     "explanation": "If the break-even point is reached quickly and the cups last a long time, the total savings are strongly supported.",
@@ -1002,7 +1002,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Customers prefer lunch to dinner."
+        "text": "Delivery orders will not reduce the number of customers who dine in at lunch."
       },
       {
         "key": "B",
@@ -1010,15 +1010,15 @@
       },
       {
         "key": "C",
-        "text": "The restaurant serves food every day."
+        "text": "Lunch delivery will attract customers who do not already order from the restaurant."
       },
       {
         "key": "D",
-        "text": "Lunch orders are larger than breakfast orders."
+        "text": "The fees charged for delivery cover the full cost of transporting each order."
       },
       {
         "key": "E",
-        "text": "Competitors also offer delivery."
+        "text": "Lunch delivery would be more profitable for the restaurant than dinner delivery."
       }
     ],
     "correctAnswer": {
@@ -1026,10 +1026,10 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "Whether customers prefer lunch to dinner is irrelevant; the argument is about whether high lunch volume yields profit, not meal preference. The required assumption is that costs do not wipe out the margin per order.",
-      "C": "Serving food every day is background operations and is not what the profit conclusion depends on.",
-      "D": "Lunch orders being larger than breakfast orders does not bear on whether lunch delivery is profitable; the needed assumption concerns margins after delivery and prep costs.",
-      "E": "Whether competitors offer delivery does not establish that this restaurant profits; the argument requires that per-order margin survives the added costs."
+      "A": "The conclusion is only that the restaurant can profit from lunch delivery, not that its overall lunch business grows. Even if some dine-in customers switch to delivery, those delivery orders can still carry a positive margin, so the argument survives the negation of this statement. The needed assumption is that costs do not erase the margin on each order.",
+      "C": "New customers are a hoped-for benefit, not a requirement. The high volume could come entirely from existing customers and the restaurant would still profit as long as each order's margin survives delivery and preparation costs.",
+      "D": "This is narrower than what the argument needs. Even if delivery fees fall short of transport costs, the margin on the food itself could absorb the shortfall and still leave a profit. The required assumption is the broader one that fees and preparation costs together do not eliminate the per-order margin.",
+      "E": "The argument claims only that lunch delivery can be profitable, not that it beats every alternative. Dinner delivery could be more lucrative and the conclusion would stand, so this comparison is not assumed."
     },
     "explanation": "For volume to be sufficient to generate profit, the margin per order must remain positive after costs.",
     "estimatedTimeSeconds": 105
@@ -1059,11 +1059,11 @@
       },
       {
         "key": "D",
-        "text": "Competing firms have not yet adopted a four-day workweek."
+        "text": "Employees will not be required to work longer hours on each of the four days."
       },
       {
         "key": "E",
-        "text": "Most employees would prefer a four-day week to a pay increase."
+        "text": "The company's current turnover is caused mainly by employee dissatisfaction."
       }
     ],
     "correctAnswer": {
@@ -1073,8 +1073,8 @@
     "distractorRationale": {
       "A": "That employees will be happier on four days is already stated as the argument's premise, so it is not the unstated assumption the conclusion needs. The gap is the link from happiness to retention.",
       "C": "Completing the same work in four days addresses output, not whether happier employees stay; the conclusion is about retention.",
-      "D": "Whether competitors have adopted the policy is irrelevant to whether happiness here will reduce resignations.",
-      "E": "Preferring a four-day week over a raise is a separate comparison and is not required for the happiness-to-retention link the argument depends on."
+      "D": "This defends the argument's stated premise rather than filling its gap. The argument already grants that employees will be happier, so it need not assume anything about how the four days are structured; negating this leaves the happiness premise, and the conclusion, untouched. The unstated link is from happiness to fewer resignations.",
+      "E": "This is stronger than the argument requires. Even if dissatisfaction is not the main driver of turnover, greater happiness could still reduce some resignations and thereby improve retention, so the conclusion survives the negation. All the argument must assume is that happier employees resign less often."
     },
     "explanation": "The link from happiness to retention must hold for the conclusion to stand.",
     "estimatedTimeSeconds": 105
@@ -1092,7 +1092,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Worker satisfaction improved."
+        "text": "The automation let the factory cut the overtime pay it had been giving workers."
       },
       {
         "key": "B",
@@ -1104,11 +1104,11 @@
       },
       {
         "key": "D",
-        "text": "The product is sold in multiple regions."
+        "text": "The factory sold every unit it produced during the period."
       },
       {
         "key": "E",
-        "text": "Customers liked the new packaging."
+        "text": "The new machines produce fewer defective units than the old equipment did."
       }
     ],
     "correctAnswer": {
@@ -1116,10 +1116,10 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "Improved worker satisfaction does not explain why profits fell despite higher output; it is unrelated to the cost-profit gap. The correct answer identifies high interest payments as the drain.",
+      "A": "Lower overtime pay reduces costs and would push profits up, so this makes the fall in profits harder to explain rather than easier. A resolution has to introduce a new expense, as the high-interest loan does.",
       "B": "Producing more units of the same product only restates the higher output and deepens the puzzle rather than resolving it.",
-      "D": "Selling in multiple regions is background that does not explain why higher output coincided with lower profit.",
-      "E": "Customers liking the new packaging, if anything, would help sales and does not account for the profit decline; the correct answer points to costly loan interest."
+      "D": "If all the added output was sold, revenue rose as well, which deepens the puzzle and rules out unsold inventory as an explanation. The loan interest is what accounts for the profit decline.",
+      "E": "Fewer defects means less waste and a lower cost per usable unit, which would raise profits. This sharpens the contradiction instead of resolving it."
     },
     "explanation": "High financial charges can reduce profit even if output increases.",
     "estimatedTimeSeconds": 120
@@ -1153,7 +1153,7 @@
       },
       {
         "key": "E",
-        "text": "Are the faculty members qualified to teach the subjects offered in the evening?"
+        "text": "Would evening classes let the university enroll a larger total number of students?"
       }
     ],
     "correctAnswer": {
@@ -1164,7 +1164,7 @@
       "A": "Whether evening classes pull students from daytime classes is a useful concern but secondary; the proposal's viability hinges first on whether enrollment covers the added costs.",
       "C": "Whether evening students earn higher grades is about academic outcomes, not whether the program is financially feasible, which is the key evaluation question.",
       "D": "Effect on the university's standing is a soft, indirect benefit; the decisive question is whether enough students enroll to cover costs.",
-      "E": "Faculty qualification is an implementation detail, not the central feasibility issue; the proposal stands or falls on whether enrollment covers the expense."
+      "E": "Knowing that total enrollment would grow answers only half the question, since added students also bring added costs. The proposal stands or falls on whether enrollment covers those costs, which is precisely what B asks."
     },
     "explanation": "Profitability depends directly on a sufficient enrollment level to cover the additional costs.",
     "estimatedTimeSeconds": 105
@@ -1182,7 +1182,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Planting more trees would lower summer temperatures in any neighborhood."
+        "text": "Tree cover accounts for most of the temperature difference between the neighborhoods."
       },
       {
         "key": "B",
@@ -1206,7 +1206,7 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "Claiming trees would lower temperatures in any neighborhood overgeneralizes a correlation into a guaranteed causal effect everywhere, which the data do not support. The correct answer states only an association.",
+      "A": "The report shows that the two things go together but not why. Building density, pavement, elevation, or proximity to water could account for much of the gap, so attributing most of the difference to trees asserts a causal share the data never measure. The supported conclusion states only an association.",
       "B": "That the highest-tree-cover neighborhoods had the very lowest temperatures adds a specific extreme the report does not establish; only a general association is supported.",
       "D": "Recommending that low-cover neighborhoods add trees is a prescriptive action that assumes causation beyond the observed correlation.",
       "E": "Comparing summer to winter effects introduces data about winter that the report never provides; the supported conclusion is the summer association."
@@ -1235,7 +1235,7 @@
       },
       {
         "key": "C",
-        "text": "Online demand in the city is stronger than in any other city the firm serves."
+        "text": "Expanding into this city will cost the firm less than its previous expansions did."
       },
       {
         "key": "D",
@@ -1252,7 +1252,7 @@
     },
     "distractorRationale": {
       "A": "Whether physical stores can capture the online demand is a real concern, but the argument's expansion plan more fundamentally assumes setup is feasible at acceptable cost. (B) names that load-bearing assumption.",
-      "C": "The plan does not require this city to have the strongest demand of all; it only needs viable expansion here, so this overstates what is assumed.",
+      "C": "The plan does not depend on this expansion being cheaper than earlier ones. Costs could exceed what past expansions required and the plan would still work so long as they are not prohibitive, which is the condition B actually names.",
       "D": "Continued growth of online sales after expanding is not required; the argument only needs the expansion itself to be feasible.",
       "E": "Customers paying the same prices as elsewhere is not necessary for the plan to work; the needed assumption is that expansion is achievable without prohibitive cost or staffing problems."
     },
@@ -1276,19 +1276,19 @@
       },
       {
         "key": "B",
-        "text": "All employees should live near the office."
+        "text": "Shortening an employee's commute would reduce how often that employee misses work."
       },
       {
         "key": "C",
-        "text": "Long commutes never matter for attendance."
+        "text": "Most employees who miss work frequently have commutes longer than 20 minutes."
       },
       {
         "key": "D",
-        "text": "The study proves causation."
+        "text": "Commuting begins to affect attendance once it passes about 20 minutes."
       },
       {
         "key": "E",
-        "text": "Employees prefer commuting by car."
+        "text": "Employees with short commutes are more satisfied with their jobs than employees with long commutes."
       }
     ],
     "correctAnswer": {
@@ -1296,10 +1296,10 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "Saying all employees should live near the office is a prescription that goes far beyond the observed association in the data. The correct answer states only that short commutes are one factor linked to fewer absences.",
-      "C": "Claiming long commutes never matter is an absolute that the study, which shows a tendency rather than a rule, does not support.",
-      "D": "The study shows an association, not proof of causation, so this overreaches what the data establish.",
-      "E": "Employee commuting preferences are not addressed by the study at all, so this conclusion is unsupported."
+      "B": "The study compares two groups of employees; it does not track what happens when someone's commute changes. Healthier or more flexible employees may both choose to live nearby and attend more reliably, so the predicted effect of a change is not established. The supported conclusion states only that short commutes are one associated factor.",
+      "C": "This reverses the comparison the study makes. Knowing that long-commute employees are absent more often says nothing about the composition of the frequently absent group, which depends on how many employees fall into each commute category.",
+      "D": "Twenty minutes is simply the line the study drew to split its two groups. The data reveal nothing about where within either group, or whether at all, a threshold effect exists.",
+      "E": "The study measured absences, not job satisfaction. Satisfaction is a plausible-sounding story for the pattern, but nothing in the data speaks to it."
     },
     "explanation": "The result supports an association, not absolute causation.",
     "estimatedTimeSeconds": 90
@@ -1333,7 +1333,7 @@
       },
       {
         "key": "E",
-        "text": "Shoppers this month bought more items per visit than shoppers last month."
+        "text": "The store ran an advertising campaign this month that drew shoppers from nearby towns."
       }
     ],
     "correctAnswer": {
@@ -1344,7 +1344,7 @@
       "A": "Higher average item prices could explain lower revenue, but the paradox is about fewer items sold despite more visitors, which price does not resolve. The correct answer shows many visitors came for a free event and did not shop.",
       "B": "Stating that this month had the most visitors all year only sharpens the puzzle of why fewer items sold; it does not resolve it.",
       "D": "Popular items being out of stock last month would have reduced last month's sales, making this month look better by comparison, which deepens rather than resolves the contradiction.",
-      "E": "More items bought per visit this month, with more visitors, would predict higher total sales, contradicting the premise instead of explaining it."
+      "E": "This explains only half the puzzle: it accounts for the rise in visitors while leaving the drop in items sold unexplained, and more shoppers would ordinarily mean more sales. The free event explains both halves, since those visitors came and left without shopping."
     },
     "explanation": "More visitors does not mean more purchases if a large portion comes for a free event.",
     "estimatedTimeSeconds": 120
@@ -1362,11 +1362,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "The battery is sold in more colors."
+        "text": "The battery stores more energy at full charge than the model it replaces."
       },
       {
         "key": "B",
-        "text": "The battery is not made of metal."
+        "text": "The gain in battery life is large enough to affect customers' purchasing decisions."
       },
       {
         "key": "C",
@@ -1374,11 +1374,11 @@
       },
       {
         "key": "D",
-        "text": "The battery charges quickly."
+        "text": "The lower discharge rate comes from a new chemical formulation rather than from better insulation."
       },
       {
         "key": "E",
-        "text": "Customers prefer smaller batteries."
+        "text": "The battery's discharge rate was measured by an independent testing laboratory."
       }
     ],
     "correctAnswer": {
@@ -1386,10 +1386,10 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "Being sold in more colors is a cosmetic detail unrelated to the causal link between discharge rate and lifespan. The required assumption is that the lower discharge rate is the main reason the battery lasts longer in real use.",
-      "B": "Whether the battery is made of metal has no bearing on the discharge-rate-to-lifespan argument.",
-      "D": "Fast charging concerns how quickly the battery refills, not how long it lasts, so it is not the assumption the conclusion needs.",
-      "E": "Customer preference for smaller batteries is about demand, not the causal claim about lifespan; the argument must assume discharge rate drives the longer life in typical use."
+      "A": "Greater capacity is a rival explanation for longer life, not something the argument needs. The argument credits the lower discharge rate, and it holds even if capacity is unchanged, so this is not a required assumption.",
+      "B": "Whether the improvement matters commercially is beside the point. The argument makes a causal claim about why the battery lasts longer, and that claim holds even if buyers never notice the difference.",
+      "D": "How the lower discharge rate was achieved is irrelevant. The argument needs only that the rate itself is what drives the longer life in typical use, whatever engineering produced it.",
+      "E": "Who performed the measurement bears on how much one trusts the premise, not on the causal step from a lower discharge rate to a longer life, which is the gap the argument depends on."
     },
     "explanation": "The argument must link the proposed cause to actual lifespan under normal use.",
     "estimatedTimeSeconds": 105
@@ -1407,7 +1407,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The flood barriers eliminated all flood risk in the protected district."
+        "text": "The protected district suffered less flood damage than it had in earlier storm seasons."
       },
       {
         "key": "B",
@@ -1419,7 +1419,7 @@
       },
       {
         "key": "D",
-        "text": "Every district in the city should install identical flood barriers."
+        "text": "Installing the same barriers in the unprotected districts would reduce their flood damage as well."
       },
       {
         "key": "E",
@@ -1431,9 +1431,9 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "Saying the barriers eliminated all flood risk is far stronger than the data, which show less damage, not zero risk. The correct answer claims only that the barriers probably helped reduce damage.",
+      "A": "The report compares districts within a single storm season, not the protected district against its own past. This season's storms could have been milder or fiercer than earlier ones, so no year-over-year conclusion follows. What is supported is that the barriers probably helped.",
       "B": "Asserting the district would have flooded badly without barriers is a counterfactual the comparison does not establish.",
-      "D": "Recommending identical barriers for every district is a prescription that goes beyond what the single comparison supports.",
+      "D": "Extending the result assumes both that the barriers caused the difference and that the other districts face comparable terrain and drainage. The supported conclusion is limited to the district where the barriers were installed.",
       "E": "Concluding the unprotected districts got heavier rainfall invents a rainfall difference not given in the data; the supported conclusion is that the barriers likely helped."
     },
     "explanation": "The comparison is consistent with the idea that the barriers reduced damage.",

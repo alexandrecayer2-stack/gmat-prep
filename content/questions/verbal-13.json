@@ -192,15 +192,15 @@
   "choices": [
    {
     "key": "A",
-    "text": "More bicycles were seen on the street after the lane opened."
+    "text": "The number of cyclists using the street more than doubled after the lane opened, and some of them had previously driven."
    },
    {
     "key": "B",
-    "text": "Some residents like the bike lane."
+    "text": "The bike lane cost considerably more to build than the city had originally budgeted."
    },
    {
     "key": "C",
-    "text": "The lane was painted green."
+    "text": "The 12% drop in average car travel time was smaller than the city's planners had predicted."
    },
    {
     "key": "D",
@@ -216,9 +216,9 @@
    "value": "E"
   },
   "distractorRationale": {
-   "A": "More bicycles is expected and consistent with the city's story, not a weakener; to undercut the congestion claim you need a separate cause for the travel-time drop, like nearby road construction.",
-   "B": "Residents liking the lane is irrelevant to whether the lane caused faster travel; the weakener supplies an alternative explanation, the construction diverting drivers.",
-   "C": "The lane's color has no bearing on traffic flow; only an alternative cause for the 12% drop, such as the nearby road work, weakens the argument.",
+   "A": "Drivers switching to bicycles is an effect of the lane, so this supports the city's causal story rather than undercutting it; weakening requires a cause unrelated to the lane, such as the nearby road construction.",
+   "B": "A cost overrun makes the project look bad but says nothing about what caused the 12% drop in travel time; only an alternative cause for that drop, like the nearby construction, weakens the argument.",
+   "C": "Falling short of a forecast still leaves a genuine 12% drop credited to the lane, so the causal claim is untouched; the weakener supplies a competing explanation, the unrelated road work nearby.",
    "D": "Removing parking spaces would tend to be neutral or even reduce traffic in line with the city's claim, not against it; the genuine weakener is the unrelated construction that drew drivers away."
   },
   "explanation": "Road work on another route provides an alternative explanation for the decrease in vehicle traffic.",
@@ -253,7 +253,7 @@
    },
    {
     "key": "E",
-    "text": "Whether late-night visitors are more satisfied with their experience than daytime visitors."
+    "text": "Whether the cost of keeping the museum open late would exceed what the discounted tickets bring in."
    }
   ],
   "correctAnswer": {
@@ -264,7 +264,7 @@
    "A": "Gift-shop spending is a secondary revenue stream, not the core test of the ticket plan; the decisive question is whether added volume offsets the lower ticket price.",
    "C": "What nearby attractions charge does not settle this museum's own revenue math; the key issue is whether enough extra visitors come to cover the discount.",
    "D": "Staffing willingness is a feasibility detail, not the revenue question; to evaluate the claim you must know whether added attendance offsets the price cut.",
-   "E": "Visitor satisfaction does not directly bear on total revenue; the central evaluation point is whether the discount draws enough additional visitors to compensate for the lower price."
+   "E": "This tests profitability, but the museum's claim is about total revenue, which costs do not affect; the decisive question remains whether the discount draws enough additional visitors to offset the lower ticket price."
   },
   "explanation": "The central issue is whether the additional customer volume offsets the drop in unit price.",
   "estimatedTimeSeconds": 105
@@ -331,19 +331,19 @@
    },
    {
     "key": "B",
-    "text": "The chef enjoys vegetables."
+    "text": "Diners who order the vegetarian tasting menu will spend as much per visit as diners who order the regular menu."
    },
    {
     "key": "C",
-    "text": "Vegetarian dishes are usually colorful."
+    "text": "No nearby restaurant currently offers a comparable vegetarian tasting menu."
    },
    {
     "key": "D",
-    "text": "The restaurant is open on Fridays."
+    "text": "The number of new customers attracted will exceed the number of existing customers the restaurant loses."
    },
    {
     "key": "E",
-    "text": "Competitors also offer desserts."
+    "text": "Most of the restaurant's current customers already order vegetarian dishes from time to time."
    }
   ],
   "correctAnswer": {
@@ -351,10 +351,10 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "The chef's enjoyment of vegetables is irrelevant to retaining current customers; the needed assumption is that they will not see the new menu as lowering quality.",
-   "C": "Dish color is a cosmetic aside, not a precondition for keeping existing diners; the argument depends on current customers not perceiving a drop in quality.",
-   "D": "Friday hours are unrelated to whether the menu attracts new diners without losing old ones; the assumption is that current customers will not be put off.",
-   "E": "What competitors offer for dessert does not bear on this restaurant's customer retention; the load-bearing assumption is that current diners will not view the vegetarian menu as a quality decline."
+   "B": "Spending per diner is a revenue matter, while the claim concerns only attracting new customers without losing existing ones; the claim holds even if vegetarian diners spend less. The needed assumption is that current customers will not see the new menu as lowering quality.",
+   "C": "The restaurant could still attract new diners even if competitors offer something similar, so exclusivity is not required; the argument depends on existing customers not perceiving a drop in quality.",
+   "D": "The claim is that no existing customers are lost at all, so a net-gain condition is a consequence of the conclusion rather than an assumption behind it; the load-bearing assumption is that current diners will not view the vegetarian menu as a quality decline.",
+   "E": "Existing customers need only not be driven away; they need not order vegetarian dishes themselves, so this is not required. The assumption the claim depends on is that they will not read the new menu as lowering quality."
   },
   "explanation": "It must be assumed that current customers will not be driven away by the new menu.",
   "estimatedTimeSeconds": 105
@@ -376,7 +376,7 @@
    },
    {
     "key": "B",
-    "text": "The website had fewer ads."
+    "text": "The magazine also began embedding short videos in many articles, which readers often watch before scrolling on."
    },
    {
     "key": "C",
@@ -384,11 +384,11 @@
    },
    {
     "key": "D",
-    "text": "Readers complained less about navigation."
+    "text": "The magazine did not change how many articles it published each week."
    },
    {
     "key": "E",
-    "text": "The magazine published more photos."
+    "text": "Surveys taken after the change found that most readers said they liked the shorter articles."
    }
   ],
   "correctAnswer": {
@@ -397,9 +397,9 @@
   },
   "distractorRationale": {
    "A": "Noting that some articles got shorter merely restates the premise and does not challenge the reader-preference conclusion; the weakener is the homepage redesign offering another cause for the time drop.",
-   "B": "Fewer ads does not clearly explain less time on site and could even be tangential; the real alternative cause is the layout change that let readers open articles faster.",
-   "D": "Fewer navigation complaints is a positive aside, not a competing explanation for reduced time spent; the weakener is the layout change making articles quicker to access.",
-   "E": "More photos does not account for shorter visits and might lengthen them; the conclusion is undercut by the homepage redesign that sped up article access."
+   "B": "This is a concurrent change like the correct answer, but it would push time on site up rather than down, so it cannot explain the decline; the weakener is the homepage redesign that let readers open articles faster.",
+   "D": "Holding publication volume constant rules out one rival explanation and so mildly helps the magazine's reasoning instead of hurting it; the weakener is the layout change that sped up article access.",
+   "E": "Readers reporting that they like shorter articles supports the conclusion rather than weakening it; undercutting it requires a competing cause for the drop in time spent, namely the homepage redesign."
   },
   "explanation": "The layout change provides an alternative explanation for the decrease in time spent on the site.",
   "estimatedTimeSeconds": 120
@@ -417,19 +417,19 @@
   "choices": [
    {
     "key": "A",
-    "text": "All remote employees live near an office."
+    "text": "The remote employees who visit an office at least once a week are among those who live within commuting distance of one."
    },
    {
     "key": "B",
-    "text": "Most remote employees visit an office weekly."
+    "text": "Remote employees who live within commuting distance of an office visit one more often than those who live farther away do."
    },
    {
     "key": "C",
-    "text": "No remote employees work from home full time."
+    "text": "Most remote employees who live within commuting distance of an office never go into one."
    },
    {
     "key": "D",
-    "text": "The company has only one office."
+    "text": "If the company opened additional offices, more of its remote employees would visit an office at least once a week."
    },
    {
     "key": "E",
@@ -441,10 +441,10 @@
    "value": "E"
   },
   "distractorRationale": {
-   "A": "Claiming all employees live near an office overstates the 70% figure; the valid inference is that some who live nearby do not visit weekly.",
-   "B": "Most visiting weekly contradicts the 20% figure; since 70% live near but only 20% visit, the inference is that some nearby residents do not visit each week.",
-   "C": "Nothing rules out full-time home workers; in fact up to 80% may never come in weekly, so the supported inference is that some nearby employees skip weekly visits.",
-   "D": "The number of offices is not stated; the percentages only support that some employees living within commuting distance do not visit an office weekly."
+   "A": "Nothing links the two groups: since 30% live beyond commuting distance, the whole 20% who visit weekly could come from that group. The supported inference is that some who live nearby do not visit weekly.",
+   "B": "The report gives no visit frequencies broken out by where employees live, so this comparison is unsupported; the figures establish only that some employees living nearby do not visit weekly.",
+   "C": "Not visiting weekly is not the same as never visiting, since those employees could come in monthly; the figures support only that some who live nearby do not visit each week.",
+   "D": "This predicts the result of a change the report never discusses, which two static percentages cannot establish; the valid inference is that some employees living within commuting distance do not visit weekly."
   },
   "explanation": "If 70% live within commuting distance and only 20% visit each week, some nearby residents do not visit every week.",
   "estimatedTimeSeconds": 105
@@ -507,15 +507,15 @@
   "choices": [
    {
     "key": "A",
-    "text": "Most employees prefer coffee to tea."
+    "text": "Employees differ from one another in the hours at which they work most effectively."
    },
    {
     "key": "B",
-    "text": "Adding plants is far less expensive than other measures the office considered."
+    "text": "The productivity gained from flexible start times will more than cover the cost of administering the new schedule."
    },
    {
     "key": "C",
-    "text": "Managers dislike early meetings."
+    "text": "Most employees are dissatisfied with the company's current fixed start time."
    },
    {
     "key": "D",
@@ -523,7 +523,7 @@
    },
    {
     "key": "E",
-    "text": "The company will replace all desks."
+    "text": "The company's clients will not be inconvenienced by employees starting work at different times."
    }
   ],
   "correctAnswer": {
@@ -531,10 +531,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "A coffee-versus-tea preference is irrelevant to whether flexible start times raise productivity; the assumption is that coordination among colleagues is preserved.",
-   "B": "Cost of plants belongs to a different argument entirely and has nothing to do with start times; the needed assumption is that flexibility will not harm team coordination.",
-   "C": "Managers disliking early meetings does not establish that flexible hours boost productivity; the argument assumes employees can still coordinate efficiently.",
-   "E": "Replacing all desks is unrelated to the scheduling claim; the load-bearing assumption is that staggered start times will not break down coordination."
+   "A": "This restates the argument's stated premise rather than supplying an unstated assumption it depends on; the load-bearing assumption is that staggered start times will not break down coordination among colleagues.",
+   "B": "The claim is only that productivity will improve, so cost-effectiveness is not something the argument requires; what it requires is that employees can still coordinate efficiently with one another.",
+   "C": "Employees could be content with the current schedule and still work better on hours of their own choosing, so dissatisfaction is not needed; the assumption is that coordination survives the change.",
+   "E": "Client inconvenience is a business consequence outside the productivity claim, and the argument does not depend on avoiding it; it depends on employees still being able to coordinate efficiently."
   },
   "explanation": "It must be assumed that flexible scheduling will not harm coordination among colleagues.",
   "estimatedTimeSeconds": 120
@@ -560,7 +560,7 @@
    },
    {
     "key": "C",
-    "text": "The school spent more on the tutoring program than it had planned."
+    "text": "Fewer students signed up for the tutoring program than the school had expected."
    },
    {
     "key": "D",
@@ -577,7 +577,7 @@
   },
   "distractorRationale": {
    "B": "Higher science scores too actually fits the self-selection worry and does not defend the math claim; the weakener is that tutored students were already the strongest, as choice A states.",
-   "C": "Spending more than planned concerns budget, not whether tutoring caused the score gain; the weakener is the pre-existing strength of the students who chose tutoring.",
+   "C": "Low enrollment makes the program look disappointing but says nothing about why the students who did attend scored higher; the weakener is that those students were already the strongest in math.",
    "D": "Saying non-attendees studied less would, if anything, support the program rather than weaken it; the real weakener is that tutored students started out stronger.",
    "E": "Experienced tutors would tend to strengthen the program's case, not undermine it; the conclusion is weakened by the fact that attendees were already top math students."
   },
@@ -650,7 +650,7 @@
    },
    {
     "key": "C",
-    "text": "At least one branch failed to adopt the new inventory software."
+    "text": "At least one branch adopted the software in order to automate its reordering."
    },
    {
     "key": "D",
@@ -668,7 +668,7 @@
   "distractorRationale": {
    "A": "Most automating reordering goes beyond what only-some-did supports; the firm inference is that at least one branch used the software without automation.",
    "B": "That every automating branch used the new software is not stated and reverses the given direction; the supported inference is that at least one branch used it without automating.",
-   "C": "The premise says every branch adopted the software, so claiming one failed to adopt it contradicts the text; the valid inference is at least one used it without automating reordering.",
+   "C": "The report gives no motive for adoption — every branch adopted it, for reasons never stated — so no branch's purpose can be inferred; what does follow is that at least one branch used the software without automating reordering.",
    "D": "Inventory levels are never mentioned, so comparing them is unsupported; the only safe inference is that at least one branch used the software without automating reordering."
   },
   "explanation": "Since all branches adopted the software and only some automated their restocking, at least one branch used it without automation.",
@@ -695,15 +695,15 @@
    },
    {
     "key": "C",
-    "text": "Some employers said the law was inconvenient."
+    "text": "Most of the jobs added after the increase were in industries paying well above the new minimum wage."
    },
    {
     "key": "D",
-    "text": "The increase was announced in the newspapers."
+    "text": "The number of people employed in the city a year after the increase exceeded the number employed a year before."
    },
    {
     "key": "E",
-    "text": "Other cities debated similar laws."
+    "text": "Employment grew even faster over the same period in nearby cities that did not raise their minimum wage."
    }
   ],
   "correctAnswer": {
@@ -712,9 +712,9 @@
   },
   "distractorRationale": {
    "A": "Concurrent population and business growth is an alternative explanation for the job rise, so it undercuts using that rise as evidence of no harm — it weakens the argument rather than strengthening it.",
-   "C": "Employers calling the law inconvenient is opinion and bears on neither employment levels nor causation.",
-   "D": "Whether the increase was announced in the newspapers is irrelevant to its effect on employment.",
-   "E": "Other cities debating similar laws says nothing about this city's own employment."
+   "C": "If the growth came from jobs the minimum wage does not touch, the rising job count becomes weaker evidence that the increase did no harm, so this cuts against the argument rather than supporting it.",
+   "D": "This merely restates the premise that jobs rose afterward; repeating evidence already given adds no support to the causal conclusion drawn from it.",
+   "E": "A larger gain in cities without the increase suggests this city's job growth lagged, which undercuts rather than strengthens the claim that the increase caused no harm."
   },
   "explanation": "The economist infers 'no job loss' from a rise in jobs after the increase. C strengthens this by supplying a channel through which the higher wages would support employment: workers who earn more spend more at local businesses, sustaining the jobs there. (A instead supplies an alternative cause for the job rise, which weakens the inference.)",
   "estimatedTimeSeconds": 120
@@ -740,7 +740,7 @@
    },
    {
     "key": "C",
-    "text": "Slowing evaporation is the only way to reduce how often the garden must be watered."
+    "text": "Other gardens in the area that are mulched require watering less often than gardens that are not."
    },
    {
     "key": "D",
@@ -758,7 +758,7 @@
   "distractorRationale": {
    "A": "Improving appearance is a side benefit, not something the water-saving argument needs; the required assumption is that mulch stays in place long enough to slow evaporation.",
    "B": "Cost is outside the evaporation logic the argument relies on; the assumption is that the mulch remains in place to do its job.",
-   "C": "The argument never claims slowing evaporation is the only way to cut watering, so this is too strong to be a needed assumption; what it does assume is that the mulch stays put.",
+   "C": "Corroborating results from other gardens would support the claim but are not something the argument must take for granted; the assumption it needs is that the mulch stays in place long enough to affect soil moisture.",
    "E": "Whether plants are currently overwatered is a separate matter; the assumption the argument depends on is that the mulch will remain long enough to affect soil moisture."
   },
   "explanation": "The argument assumes that the mulch remains in place long enough to fulfill its intended purpose.",
@@ -785,15 +785,15 @@
    },
    {
     "key": "C",
-    "text": "The emergency department renovated its entrance."
+    "text": "The emergency department treated slightly more patients per day after the new system was introduced than before."
    },
    {
     "key": "D",
-    "text": "The hospital's parking lot was repaved."
+    "text": "Patients admitted from the emergency department waited about as long as before for an inpatient bed."
    },
    {
     "key": "E",
-    "text": "Patients liked the new signage."
+    "text": "Nurses reported that the new triage system required more paperwork for each arriving patient than the old one did."
    }
   ],
   "correctAnswer": {
@@ -802,9 +802,9 @@
   },
   "distractorRationale": {
    "B": "Nurse training is part of implementing the new system, so it supports rather than weakens the claim; the weakener is the diversion of low-severity patients next door.",
-   "C": "Renovating the entrance does not plausibly explain a drop in average wait time; the genuine alternative cause is that minor cases were sent to the urgent-care clinic.",
-   "D": "A repaved parking lot has no bearing on emergency wait times; the weakener offers a competing cause, the diversion of low-severity patients.",
-   "E": "Patients liking the signage is irrelevant to wait duration; the claim is weakened because diverting minor cases could account for the shorter average wait."
+   "C": "Handling more patients while average waits fell makes the improvement more impressive, so this helps the hospital's claim; the weakener is that low-severity cases were diverted to the clinic next door.",
+   "D": "Waits for an inpatient bed are a later, separate stage and leave the emergency-department wait figures intact; the competing explanation for those figures is the diversion of low-severity patients.",
+   "E": "Extra paperwork would tend to slow triage, so the drop in waits happened despite it and no alternative cause is offered; the claim is weakened by the diversion of minor cases to the urgent-care clinic."
   },
   "explanation": "Diverting minor cases can explain the reduction in wait times without attributing the entire improvement to the new triage process.",
   "estimatedTimeSeconds": 105
@@ -957,7 +957,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "The manager enjoys short meetings."
+    "text": "Discussing an issue by email takes less of the team's time than discussing it in the meeting."
    },
    {
     "key": "B",
@@ -965,7 +965,7 @@
    },
    {
     "key": "C",
-    "text": "The team meets in a large conference room."
+    "text": "The team began discussing issues by email because the review meeting had grown too long."
    },
    {
     "key": "D",
@@ -973,7 +973,7 @@
    },
    {
     "key": "E",
-    "text": "The review meeting always starts on time."
+    "text": "Planning is the most important function of the quarterly review meeting."
    }
   ],
   "correctAnswer": {
@@ -981,10 +981,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "The manager's enjoyment of short meetings is irrelevant to whether planning is preserved; the assumption is that email already covers the topics the meeting would.",
+   "A": "Relative time cost is not what the argument rests on; even if email discussion took longer overall, planning would be unharmed so long as email already covers the topics the meeting would.",
    "B": "Immediate email reading is a stronger condition than the argument needs; what it assumes is that the email discussions adequately cover the necessary topics.",
-   "C": "Room size has nothing to do with whether shortening the meeting hurts planning; the assumption is that email handles the topics that would need meeting time.",
-   "E": "Punctual start times do not bear on whether email substitutes for discussion; the load-bearing assumption is that email already covers what the meeting otherwise would."
+   "C": "This reverses the direction of the reasoning by explaining why email use started, which the argument never needs; it depends only on email discussions covering the topics that would otherwise require meeting time.",
+   "E": "Ranking planning above the meeting's other functions is unnecessary; the argument holds even if planning were a minor function, provided email already covers what the meeting otherwise would."
   },
   "explanation": "It must be assumed that email exchanges actually cover the topics that would have required more time in meetings.",
   "estimatedTimeSeconds": 120
@@ -1006,11 +1006,11 @@
    },
    {
     "key": "B",
-    "text": "The kiosks had touch screens."
+    "text": "Customers who ordered at the kiosks waited less time in line than customers who ordered at the counter."
    },
    {
     "key": "C",
-    "text": "Some customers used the kiosks more than once."
+    "text": "The café's average rating in the months after the kiosks were installed was higher than in the months before."
    },
    {
     "key": "D",
@@ -1018,7 +1018,7 @@
    },
    {
     "key": "E",
-    "text": "Ratings were collected online."
+    "text": "The kiosks cost more to install and maintain than the owner had expected."
    }
   ],
   "correctAnswer": {
@@ -1026,10 +1026,10 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "Touch screens are a feature description, not a competing cause for higher ratings; the weakener is the simultaneous menu change offering an alternative explanation.",
-   "C": "Repeat kiosk use does not explain the rating rise and does not separate kiosks from other changes; the weakener is the simplified menu introduced at the same time.",
+   "B": "Shorter waits supply a mechanism for the kiosks helping, which supports the owner rather than undermining him; the weakener is the menu change made at the same time.",
+   "C": "This merely restates the evidence the owner already cites, so it cannot cast doubt on the causal claim; the weakener is the simultaneous menu change offering a rival explanation.",
    "D": "Adding tables could raise satisfaction, but the simplified menu is the change the explanation flags as the alternative cause; treat tables as a weaker near-miss and pick the menu confound.",
-   "E": "How ratings were collected does not provide a rival cause for the increase; the argument is weakened because the shortened menu may have driven the higher ratings."
+   "E": "Cost overruns bear on whether the kiosks were worth buying, not on what caused satisfaction to rise; the claim is weakened by the shortened menu introduced at the same time."
   },
   "explanation": "The improvement in ratings may be due to the simplified menu rather than the kiosks themselves.",
   "estimatedTimeSeconds": 90
@@ -1063,7 +1063,7 @@
    },
    {
     "key": "E",
-    "text": "Among people who already snack at night, those who add breakfast snack just as often."
+    "text": "People who skip breakfast tend to eat a larger lunch later in the day."
    }
   ],
   "correctAnswer": {
@@ -1074,7 +1074,7 @@
    "A": "General health-consciousness is a confound that could explain less snacking by itself, not support for breakfast as the cause; the strengthener is the controlled study comparing similar participants.",
    "B": "Late snackers feeling tired addresses an effect of snacking, not whether breakfast reduces it; support comes from the breakfast-versus-skipped comparison in choice C.",
    "D": "A larger breakfast leaving people full speaks to one breakfast detail, not the daily-breakfast versus late-snacking link; the direct strengthener is the comparative study.",
-   "E": "If adding breakfast leaves snacking unchanged, that undercuts the claim rather than strengthening it; the support is fewer late-night snacks among daily breakfast eaters."
+   "E": "Compensating at lunch says nothing about late-night snacking, the behavior the claim is about; the support comes from the study comparing daily breakfast eaters with similar skippers."
   },
   "explanation": "A comparative study showing less snacking among people who eat breakfast directly strengthens the conclusion.",
   "estimatedTimeSeconds": 105
@@ -1137,7 +1137,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "The library is open every day."
+    "text": "The library is quieter than most other public study spaces."
    },
    {
     "key": "B",
@@ -1145,15 +1145,15 @@
    },
    {
     "key": "C",
-    "text": "Books are available at the library."
+    "text": "Most students concentrate better in quiet surroundings than in noisy ones."
    },
    {
     "key": "D",
-    "text": "The student owns a laptop."
+    "text": "The student would be willing to give up studying at home entirely."
    },
    {
     "key": "E",
-    "text": "Home internet is slow."
+    "text": "The library staff enforce a strict policy of silence."
    }
   ],
   "correctAnswer": {
@@ -1161,10 +1161,10 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "Daily library hours are a logistics detail, not what the quieter-is-better claim rests on; the assumption is that quiet actually improves this student's focus.",
-   "C": "Book availability is irrelevant to the comparison about noise; the argument assumes that a quieter setting helps the student concentrate.",
-   "D": "Owning a laptop is not required for the quiet-based claim; the load-bearing assumption is that quiet surroundings improve the student's concentration.",
-   "E": "Slow home internet is a separate disadvantage not invoked by the quietness argument; the assumption is that the student focuses better in quiet places."
+   "A": "The comparison at issue is library versus home, not library versus other public spaces; the assumption is that quiet actually improves this student's focus.",
+   "C": "What most students experience is not required, since the conclusion is about one student; the argument assumes that this student focuses better in quiet places.",
+   "D": "The argument claims only that the library is the better place to study, not that home study must be abandoned; the load-bearing assumption is that quiet helps this student concentrate.",
+   "E": "How the library's quiet is maintained is beside the point, since the quiet is already granted; the assumption is that quiet surroundings improve the student's concentration."
   },
   "explanation": "The argument must assume that quiet surroundings actually improve this student's concentration.",
   "estimatedTimeSeconds": 90
@@ -1182,15 +1182,15 @@
   "choices": [
    {
     "key": "A",
-    "text": "No intern received both training and a mentor."
+    "text": "Most of the interns received a mentor."
    },
    {
     "key": "B",
-    "text": "All interns had mentors."
+    "text": "The interns who received mentors gained more from the program than the other interns did."
    },
    {
     "key": "C",
-    "text": "Some interns were not trained."
+    "text": "The firm did not have enough mentors available for every intern."
    },
    {
     "key": "D",
@@ -1198,7 +1198,7 @@
    },
    {
     "key": "E",
-    "text": "The firm hired only one intern."
+    "text": "At least one intern received a mentor but no training."
    }
   ],
   "correctAnswer": {
@@ -1206,10 +1206,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "No intern getting both contradicts the data, since all were trained and half also had mentors; the inference is that at least one was trained without a mentor.",
-   "B": "All having mentors contradicts the stated half; the supported inference is that at least one trained intern lacked a mentor.",
-   "C": "Some not trained contradicts the premise that all received training; the valid inference is that at least one trained intern had no mentor.",
-   "E": "A single intern is not implied and conflicts with half having mentors; the inference is that at least one intern was trained without a mentor."
+   "A": "Exactly half received mentors, and half is not most; what follows is that at least one intern was trained without a mentor.",
+   "B": "The report says nothing about what interns gained, so no comparison of outcomes follows; the supported inference is that at least one trained intern lacked a mentor.",
+   "C": "Nothing explains why only half got mentors, and the firm may simply have chosen to limit them; the valid inference is that at least one trained intern had no mentor.",
+   "E": "This mirrors the correct answer with the terms swapped and contradicts the premise that all interns were trained; the inference runs the other way, that at least one trained intern had no mentor."
   },
   "explanation": "Since all received training and only some have a mentor, at least one trainee received training without a mentor.",
   "estimatedTimeSeconds": 105
@@ -1231,7 +1231,7 @@
    },
    {
     "key": "B",
-    "text": "The new package used brighter colors."
+    "text": "Sales of the manufacturer's other cereals, whose packaging was unchanged, did not rise during the same period."
    },
    {
     "key": "C",
@@ -1239,11 +1239,11 @@
    },
    {
     "key": "D",
-    "text": "The redesign took six months."
+    "text": "Sales of the cereal were higher in the months after the redesign than in the months before."
    },
    {
     "key": "E",
-    "text": "The cereal was sold in several stores."
+    "text": "The redesign cost more than the additional revenue the cereal earned."
    }
   ],
   "correctAnswer": {
@@ -1251,10 +1251,10 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "Brighter colors are just a feature of the redesign, not an independent cause of higher sales; the weakener is the move to a more noticeable lower shelf.",
+   "B": "Flat sales for unchanged packages rule out a company-wide trend and so support the claim; the weakener is the move to a more noticeable lower shelf.",
    "C": "Some customers liking the old logo would, if anything, argue against the redesign helping; the weakener provides a rival cause, the better shelf placement.",
-   "D": "How long the redesign took does not explain why sales rose; the alternative cause is the cereal being moved to a more visible shelf.",
-   "E": "Being sold in several stores is neutral background, not a competing explanation; the claim is weakened because the lower, more visible shelf could have driven the sales increase."
+   "D": "This restates the evidence the manufacturer already relies on, so it cannot undercut the causal claim; the alternative cause is the cereal's move to a more visible shelf.",
+   "E": "Whether the redesign paid for itself is separate from whether it caused the sales rise; the claim is weakened because the lower, more visible shelf could have driven the increase."
   },
   "explanation": "The shelf repositioning provides a competing explanation for the increase in sales.",
   "estimatedTimeSeconds": 120
@@ -1362,7 +1362,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "Most users live in apartments."
+    "text": "Most of the app's users would prefer a darker interface."
    },
    {
     "key": "B",
@@ -1370,15 +1370,15 @@
    },
    {
     "key": "C",
-    "text": "The app already has a search feature."
+    "text": "Users spend more time on the app at night than during the day."
    },
    {
     "key": "D",
-    "text": "Users prefer free apps."
+    "text": "Eye strain is the most common complaint the developer receives from users."
    },
    {
     "key": "E",
-    "text": "The developer can update the app quickly."
+    "text": "Apps that added dark mode have received fewer complaints about eye strain."
    }
   ],
   "correctAnswer": {
@@ -1386,10 +1386,10 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "Where users live is irrelevant to whether dark mode reduces eye strain; the assumption is that the current screen is bright enough for the change to matter.",
-   "C": "An existing search feature has nothing to do with eye strain from brightness; the argument assumes the app is bright enough for dark mode to have an effect.",
-   "D": "A preference for free apps does not bear on the eye-strain claim; the assumption is that reducing the app's brightness would actually matter to users.",
-   "E": "How fast the developer can update is a delivery issue, not the eye-strain logic; the load-bearing assumption is that the screen is currently bright enough for dark mode to help."
+   "A": "Preference is not the same as eye strain, and the argument could hold even if users disliked a darker look; the assumption is that the screen is bright enough for the change to matter.",
+   "C": "The argument needs only that users spend many hours at night, not that night use exceeds day use; it assumes the app is bright enough for dark mode to have an effect.",
+   "D": "Dark mode could reduce eye strain even if other complaints were more frequent; the load-bearing assumption is that reducing the app's brightness would actually matter to users.",
+   "E": "Evidence drawn from other apps would support the claim rather than being something the argument takes for granted; the assumption is that this app is currently bright enough for dark mode to help."
   },
   "explanation": "The argument assumes that the current screen is bright enough for dark mode to have a real effect on eye strain.",
   "estimatedTimeSeconds": 120
@@ -1407,15 +1407,15 @@
   "choices": [
    {
     "key": "A",
-    "text": "Expenses never rose."
+    "text": "Expenses fell in the third and fourth quarters."
    },
    {
     "key": "B",
-    "text": "Revenue always exceeded expenses by the same amount."
+    "text": "Profit in the fourth quarter was higher than profit in the first quarter."
    },
    {
     "key": "C",
-    "text": "The company had no debt."
+    "text": "The company was profitable in every quarter of the year."
    },
    {
     "key": "D",
@@ -1423,7 +1423,7 @@
    },
    {
     "key": "E",
-    "text": "Revenue grew more slowly than expenses in all quarters."
+    "text": "Revenue grew faster in the second half of the year than in the first half."
    }
   ],
   "correctAnswer": {
@@ -1431,10 +1431,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "Saying expenses never rose contradicts the premise that they rose in the first two quarters; the valid inference is that profit improved in at least one quarter.",
-   "B": "A constant revenue-minus-expense gap is far more specific than the data allow; the inference is that there was at least one quarter of improved profit.",
-   "C": "Nothing is stated about debt, so that cannot be inferred; the supported inference is that profitability improved in at least one quarter.",
-   "E": "Revenue growing more slowly than expenses in all quarters contradicts expenses being flat after quarter two; the inference is that profit improved in at least one quarter."
+   "A": "Expenses rising only in the first two quarters means they did not rise later, not that they declined; they may simply have held steady. The valid inference is that profit improved in at least one quarter.",
+   "B": "Expenses rose in the second quarter by an unknown amount, so profit could have dropped far enough that the later gains never recovered it; only an improvement in at least one quarter follows.",
+   "C": "The report gives directions of change, not levels, so the company could have lost money all year; what follows is that profit improved in at least one quarter.",
+   "E": "Rates of revenue growth are never given, only that revenue rose in each quarter; the inference is that profit improved in at least one quarter."
   },
   "explanation": "If revenue increased every quarter and expenses only rose at the start, there is at least one quarter in which profitability improved.",
   "estimatedTimeSeconds": 105
@@ -1468,7 +1468,7 @@
    },
    {
     "key": "E",
-    "text": "A rival insurer adopted a similar screening system the following year."
+    "text": "The insurer's standard for classifying a claim as suspicious did not change during the period."
    }
   ],
   "correctAnswer": {
@@ -1479,7 +1479,7 @@
    "B": "A rise in total claims does not explain why the suspicious share fell and does not undercut the system's role; the weakener is the new law's heavier fraud penalties introduced at the same time.",
    "C": "Higher operating cost concerns budget, not whether the system reduced fraud; the weakener offers an alternative cause, the simultaneous stricter penalties.",
    "D": "Policyholders finding the screening easy is a positive aside, not a rival explanation; the claim is weakened by the concurrent law imposing tougher penalties.",
-   "E": "A rival adopting a similar system later says nothing about this insurer's decline; the weakener is the new law deterring fraud at the same time the system launched."
+   "E": "An unchanged standard rules out a measurement artifact and so supports the insurer's reading of the decline; the weakener is the new law imposing heavier fraud penalties at the same time."
   },
   "explanation": "A new law with stricter penalties provides another plausible reason for the decline in suspicious requests.",
   "estimatedTimeSeconds": 120

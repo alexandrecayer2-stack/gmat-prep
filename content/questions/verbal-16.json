@@ -16,7 +16,7 @@
       },
       {
         "key": "B",
-        "text": "The rowing machines were more expensive than the equipment they replaced."
+        "text": "The gym removed several older exercise machines to make room for the rowing machines."
       },
       {
         "key": "C",
@@ -24,11 +24,11 @@
       },
       {
         "key": "D",
-        "text": "The gym is open seven days a week."
+        "text": "Members who use the rowing machines tend to stay longer during each visit."
       },
       {
         "key": "E",
-        "text": "A nearby gym also offers rowing machines."
+        "text": "The gym did not change its membership fees when it installed the rowing machines."
       }
     ],
     "correctAnswer": {
@@ -36,10 +36,10 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "A higher price for the machines speaks to cost, not to whether the rowers caused more visits, so it leaves the causal claim untouched.",
+      "B": "Removing old equipment happened alongside the installation but gives members no reason to come more often, so it is not a rival cause. Only an independent explanation for the rise, such as the post-new-year surge in A, weakens the conclusion.",
       "C": "A few members enjoying the machines is consistent with the owner's claim rather than a weakener; it gives no alternative cause for the rise in visits across the membership.",
-      "D": "The gym's seven-day schedule is unchanged background, irrelevant to why visits rose after the rowers arrived. Only an alternative cause, like the post-new-year surge, weakens the conclusion.",
-      "E": "A competitor's rowing machines say nothing about why this gym's members came in more often; they offer no rival explanation for the increase."
+      "D": "Longer visits are not more frequent visits, and this detail fits the owner's claim rather than undercutting it. It offers no alternative explanation for the rise in visits per week.",
+      "E": "Unchanged fees rule out one competing explanation rather than supplying one, so this if anything supports the owner. The weakener is the seasonal exercise habit described in A."
     },
     "explanation": "If members routinely exercise more right after the new year no matter what equipment is present, that seasonal surge is an alternative cause for the rise in visits, undercutting the claim that the rowing machines were responsible.",
     "estimatedTimeSeconds": 90
@@ -57,7 +57,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The unsweetened drinks were less popular with students than the drinks they replaced."
+        "text": "Sugary drinks are the leading cause of cavities among school-age children."
       },
       {
         "key": "B",
@@ -69,7 +69,7 @@
       },
       {
         "key": "D",
-        "text": "Cavity counts are gathered from the school nurse's annual records."
+        "text": "The same school nurse compiled the cavity counts in both the current year and the prior year."
       },
       {
         "key": "E",
@@ -81,9 +81,9 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "The drinks being less popular does not bear on cavities; an unpopular but sugar-free drink could still cut cavities. The weakener must supply a competing cause, as the sealant program does.",
+      "A": "This supports the principal's claim rather than undercutting it. A weakener must supply a competing cause for the drop, as the new sealant and brushing program does.",
       "C": "A few students bringing drinks from home would, if anything, blunt the policy's effect, not provide an alternative reason cavities fell. Only a separate cause like the new dental program weakens the claim.",
-      "D": "Where the cavity data come from is neutral record-keeping; it offers no rival explanation for the decline.",
+      "D": "Consistent record-keeping removes a possible measurement artifact instead of creating one, leaving the causal claim untouched. Only the separate dental program offers a rival cause.",
       "E": "Continued dessert sales would tend to keep cavities up, not explain the drop, so it fails to undercut the drink-change credit. The competing cause is the sealant and brushing program."
     },
     "explanation": "A new program teaching brushing and applying protective sealants in the same year is an alternative cause for the drop in cavities, weakening the claim that the drink change was responsible. The other options do not provide a competing cause for fewer cavities.",
@@ -114,11 +114,11 @@
       },
       {
         "key": "D",
-        "text": "The company operates in several different cities."
+        "text": "Drivers earned a bonus for each package delivered beyond a daily target, both before and after the switch."
       },
       {
         "key": "E",
-        "text": "A competing firm uses a different navigation app."
+        "text": "The new app costs the company more each month than the app it replaced."
       }
     ],
     "correctAnswer": {
@@ -128,8 +128,8 @@
     "distractorRationale": {
       "A": "A traffic display is part of the app being credited, so it reinforces rather than weakens the app-causes-productivity claim; it is not an independent confound.",
       "B": "Easy-to-learn is a virtue of the app itself, supporting the managers' view, not an alternative cause for the rise in packages per shift.",
-      "D": "Operating in several cities is background that does not explain why deliveries per shift increased after the switch. The real confound is the smaller zones.",
-      "E": "A competitor's different app is irrelevant to why this company's drivers delivered more; only the simultaneous zone shrinkage offers a rival cause."
+      "D": "An incentive in place both before and after the switch cannot account for the increase that followed it. The confound is the simultaneous shrinking of each driver's delivery zone (C).",
+      "E": "Cost bears on whether the switch was worthwhile, not on whether the app's routing caused the productivity gain. Only the smaller delivery zones provide a rival cause."
     },
     "explanation": "Shrinking each driver's zone at the same time means stops were closer together, which independently raises packages per shift. That confound offers an alternative explanation for the increase, weakening the claim that the app's routing was the cause.",
     "estimatedTimeSeconds": 105
@@ -163,7 +163,7 @@
       },
       {
         "key": "E",
-        "text": "The university offers study-abroad programs in more than a dozen countries."
+        "text": "Employers surveyed by the university said they value international experience when hiring."
       }
     ],
     "correctAnswer": {
@@ -174,7 +174,7 @@
       "A": "A few abroad students later switching careers does not address why their starting salaries were higher; it leaves the skills-cause-pay claim standing.",
       "B": "Higher cost of studying abroad speaks to whether it is worth it, not to whether it, rather than family background, caused the pay gap. The confound is the students' wealth and connections.",
       "C": "Employer training given regardless of where one studied applies to both groups, so it cannot explain why abroad students earn more. Only a difference between the groups, like family wealth, weakens the claim.",
-      "E": "The number of program countries is background detail with no bearing on the salary difference or its cause."
+      "E": "Employers valuing international experience supports the career office's reasoning rather than weakening it. The damaging point is that the students who go abroad differ in family wealth and connections (D)."
     },
     "explanation": "If study-abroad students mostly come from wealthy, well-connected families, family connections, rather than skills gained abroad, could explain their higher salaries. This confound undermines both the causal claim and the recommendation that all students go abroad.",
     "estimatedTimeSeconds": 120
@@ -196,7 +196,7 @@
       },
       {
         "key": "B",
-        "text": "Collisions in the city are recorded by the police department."
+        "text": "Traffic engineers say sensor-controlled lights cut the time drivers spend waiting at red lights."
       },
       {
         "key": "C",
@@ -217,7 +217,7 @@
     },
     "distractorRationale": {
       "A": "Higher cost of the sensors concerns budget, not safety, and gives no alternative reason collisions fell. The weakener must supply a rival cause, like the traffic-diverting road closure.",
-      "B": "Who records collisions is neutral and unchanged; it offers no competing explanation for the drop.",
+      "B": "Shorter waits are a benefit of the sensors, so this if anything supports the officials. It supplies no alternative explanation for the drop in collisions, as the road closure in E does.",
       "C": "Drivers feeling the lights are responsive supports the officials' view rather than undercutting it; it is not an alternative cause for fewer crashes.",
       "D": "Installing at the busiest intersections first, if anything, makes the safety gain more impressive; it does not explain the drop away. The real confound is the sharp fall in traffic volume."
     },
@@ -241,7 +241,7 @@
       },
       {
         "key": "B",
-        "text": "The free trial lasts for thirty days."
+        "text": "Readers who finish the free trial receive an email inviting them to subscribe."
       },
       {
         "key": "C",
@@ -249,11 +249,11 @@
       },
       {
         "key": "D",
-        "text": "The publisher also sells a print edition of the newspaper."
+        "text": "The share of trial takers who become paying subscribers has risen steadily since the trial began."
       },
       {
         "key": "E",
-        "text": "Most news websites now offer some form of free trial."
+        "text": "The publication's subscription price has not changed since the free trial was introduced."
       }
     ],
     "correctAnswer": {
@@ -261,10 +261,10 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "The trial's length is a neutral detail that says nothing about whether the trial causes conversions or merely attracts people already set on subscribing.",
+      "B": "A follow-up email is part of how the trial is run and would, if anything, back the publisher's claim. It does not address whether trial takers would have subscribed anyway (A).",
       "C": "Some trial users canceling does not address the comparison driving the conclusion; the self-selection of already-decided sign-ups is what undercuts the causal claim.",
-      "D": "Selling a print edition is unrelated to whether the online trial converts readers; it provides no alternative explanation for the higher subscription rate.",
-      "E": "That other sites offer trials says nothing about whether this trial causes conversions here. The weakener is that sign-ups are self-selected near-subscribers."
+      "D": "A rising conversion rate reinforces the publisher's view rather than undermining it, and it still describes the same self-selected group of sign-ups that A identifies.",
+      "E": "An unchanged price eliminates one alternative explanation instead of providing one. The conclusion is undercut only by the self-selection of sign-ups who had already decided to subscribe (A)."
     },
     "explanation": "If trial sign-ups are mostly readers already intent on subscribing, the trial may not cause conversions but merely attract those who would have subscribed anyway. That self-selection undermines the causal conclusion and the case for promoting the trial.",
     "estimatedTimeSeconds": 120
