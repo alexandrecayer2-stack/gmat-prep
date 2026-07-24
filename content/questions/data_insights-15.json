@@ -2357,10 +2357,10 @@
     "section": "data_insights",
     "type": "multi_source_reasoning",
     "topic": "multi-source reasoning",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "groupId": "g7-msr-grp-1",
     "orderIndex": 1,
-    "stem": "An employee booked airfare of 400 only 10 days before an approved domestic conference. Based on the sources, how much of the airfare will be reimbursed?",
+    "stem": "An employee submits a conference-approval request only 5 days before a domestic conference's start date. Airfare of 320 was booked 10 days in advance. Based on the approval rules and the reimbursement policy together, how much of the airfare will be reimbursed?",
     "choices": [
       {
         "key": "A",
@@ -2368,33 +2368,33 @@
       },
       {
         "key": "B",
-        "text": "100"
+        "text": "80"
       },
       {
         "key": "C",
-        "text": "300"
+        "text": "160"
       },
       {
         "key": "D",
-        "text": "350"
+        "text": "240"
       },
       {
         "key": "E",
-        "text": "400"
+        "text": "320"
       }
     ],
     "correctAnswer": {
       "format": "single",
-      "value": "C"
+      "value": "A"
     },
     "distractorRationale": {
-      "A": "Treats a late booking as fully non-reimbursable, but the policy reduces airfare to 75 percent, not to zero.",
-      "B": "A near-miss that does not match the rule; the correct figure is 75 percent of 400, which is 300, not 100.",
-      "D": "Likely applies a different percentage or subtracts a flat amount; under 14 days the airfare is reimbursed at 75 percent, $0.75\\times 400=300$.",
-      "E": "Assumes full reimbursement, but booking fewer than 14 days ahead triggers the 75 percent rate, giving 300."
+      "B": "25 percent of the fare is not a rate this policy uses anywhere; it doesn't correspond to any valid reimbursement calculation here.",
+      "C": "50 percent of the fare matches no stated rate; the approval was never valid in the first place, so no percentage of the fare applies.",
+      "D": "This is 75 percent of 320, the rate for airfare booked fewer than 14 days out — but that rate only matters for an approved conference, and this request was automatically denied.",
+      "E": "This assumes full reimbursement, but reimbursement requires an approved conference, and this approval request came too late to be valid."
     },
-    "explanation": "The booking was made fewer than 14 days in advance, so airfare is reimbursed at 75 percent: $0.75 \\times 400 = 300$.",
-    "estimatedTimeSeconds": 120
+    "explanation": "Approval requests submitted fewer than 7 days before the conference start date are automatically denied, and 5 days is fewer than 7. Reimbursement is only available for an employee \"attending an approved conference,\" so without a valid approval, none of the airfare is reimbursed — regardless of how far in advance it was booked. The 75 percent late-booking rate (which would apply to an approved trip booked fewer than 14 days out) never comes into play here.",
+    "estimatedTimeSeconds": 165
   },
   {
     "id": "g7-msr-02",
@@ -2487,30 +2487,30 @@
     "section": "data_insights",
     "type": "multi_source_reasoning",
     "topic": "multi-source reasoning",
-    "difficulty": "easy",
+    "difficulty": "hard",
     "groupId": "g7-msr-grp-2",
     "orderIndex": 1,
-    "stem": "Based on the sources, how many of the garden's 40 plots are standard (non-large) plots?",
+    "stem": "As of April 1, every one of the garden's 40 plots is currently assigned. Based on the number of households the waiting-list notice reports, suppose that many plots become available over the next year and each is assigned, one at a time, to the household then at the top of the waiting list (no household declines), until the waiting list is empty. If 2 of these newly assigned plots turn out to be large plots and the rest are standard, what is the total additional annual fee revenue from all of these new assignments?",
     "choices": [
       {
         "key": "A",
-        "text": "6"
+        "text": "70"
       },
       {
         "key": "B",
-        "text": "12"
+        "text": "200"
       },
       {
         "key": "C",
-        "text": "28"
+        "text": "240"
       },
       {
         "key": "D",
-        "text": "34"
+        "text": "270"
       },
       {
         "key": "E",
-        "text": "40"
+        "text": "420"
       }
     ],
     "correctAnswer": {
@@ -2518,13 +2518,13 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "Reports the number of large plots (6) rather than the standard plots asked for. Subtract: $40-6=34$.",
-      "B": "A near-miss not supported by the sources; standard plots are total minus large, $40-6=34$.",
-      "C": "Likely subtracts the wrong figure; the large plots number 6, so standard plots are $40-6=34$, not 28.",
-      "E": "Gives the total number of plots, but the question asks only for the standard (non-large) ones: $40-6=34$."
+      "A": "This is only the revenue from the 2 large plots ($2\\times 35=70$); it drops the 10 standard-plot assignments entirely.",
+      "B": "This is only the revenue from the 10 standard plots ($10\\times 20=200$); it drops the 2 large-plot assignments entirely.",
+      "C": "This treats all 12 new assignments as standard plots ($12\\times 20=240$), ignoring that 2 of them are large plots charged at a higher fee.",
+      "E": "This treats all 12 new assignments as large plots ($12\\times 35=420$), when only 2 of the 12 are large."
     },
-    "explanation": "There are 40 plots in total and 6 large plots, so the standard plots number $40 - 6 = 34$.",
-    "estimatedTimeSeconds": 120
+    "explanation": "Of the 12 newly assigned plots, 10 are standard (fee 20 each) and 2 are large (fee 35 each): $10\\times 20 + 2\\times 35 = 200+70=270$.",
+    "estimatedTimeSeconds": 165
   },
   {
     "id": "g7-msr-05",

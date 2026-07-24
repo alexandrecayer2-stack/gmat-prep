@@ -1203,26 +1203,26 @@
     "section": "data_insights",
     "type": "multi_source_reasoning",
     "topic": "multi-source reasoning",
-    "difficulty": "easy",
+    "difficulty": "hard",
     "groupId": "g8-msr-grp-2",
     "orderIndex": 1,
-    "stem": "A learner enrolls in the Data Track and completes Course 1 and Course 2 but not the capstone. Based on the sources, how many certificate credits does the learner earn?",
+    "stem": "A learner begins Course 1 and proceeds through the Data Track as quickly as the prerequisite and scheduling rules allow, with no gaps between components. What is the minimum number of weeks from the start of Course 1 until the learner holds at least 8 certificate credits?",
     "choices": [
-      {"key": "A", "text": "2"},
-      {"key": "B", "text": "3"},
-      {"key": "C", "text": "5"},
-      {"key": "D", "text": "8"},
-      {"key": "E", "text": "10"}
+      {"key": "A", "text": "5"},
+      {"key": "B", "text": "8"},
+      {"key": "C", "text": "10"},
+      {"key": "D", "text": "12"},
+      {"key": "E", "text": "16"}
     ],
-    "correctAnswer": {"format": "single", "value": "C"},
+    "correctAnswer": {"format": "single", "value": "D"},
     "distractorRationale": {
-      "A": "2 credits counts only Course 1 and forgets Course 2. Course 1 (2) plus Course 2 (3) gives $2 + 3 = 5$.",
-      "B": "3 credits counts only Course 2 and forgets Course 1. Adding both completed courses gives $2 + 3 = 5$.",
-      "D": "8 credits adds in the capstone's 5 ($3 + 5$ or $2 + ... $), but the learner did not complete the capstone. Only the two courses count: $2 + 3 = 5$.",
-      "E": "10 credits is the full certificate total of all three components, but the capstone was not done. The two completed courses give $2 + 3 = 5$."
+      "A": "5 is the credit total after Course 1 and Course 2 ($2+3$), not a number of weeks.",
+      "B": "8 weeks is how long Course 1 and Course 2 take together ($4+4$), but at that point the learner holds only 5 credits, not 8.",
+      "C": "10 is the credit total once the Capstone is added ($2+3+5$), not a number of weeks.",
+      "E": "16 overstates the timeline; it doesn't match any valid schedule since components cannot overlap and each takes exactly 4 weeks."
     },
-    "explanation": "In the Data Track, Course 1 is worth 2 credits and Course 2 is worth 3 credits, while the capstone is worth 5 credits. Completing Course 1 and Course 2 only gives $2 + 3 = 5$ credits. Answer C.",
-    "estimatedTimeSeconds": 120
+    "explanation": "After Course 1 and Course 2 (8 weeks: $4+4$), the learner holds only $2+3=5$ credits — short of 8. Since the Capstone cannot begin until both courses are complete, and credits from a partial set of components don't earn the certificate on their own, the next milestone is finishing all three components at week $4+4+4=12$, which brings the total to $2+3+5=10\\ge 8$. No schedule reaches at least 8 credits any sooner.",
+    "estimatedTimeSeconds": 180
   },
   {
     "id": "g8-msr-05",

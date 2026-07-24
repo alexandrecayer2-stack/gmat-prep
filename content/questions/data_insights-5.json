@@ -359,25 +359,25 @@
     "estimatedTimeSeconds": 150
   },
   {
-    "id": "msr-fest-pass-cost", "section": "data_insights", "type": "multi_source_reasoning", "topic": "multi-source reasoning", "difficulty": "medium",
+    "id": "msr-fest-pass-cost", "section": "data_insights", "type": "multi_source_reasoning", "topic": "multi-source reasoning", "difficulty": "hard",
     "groupId": "msr-festival", "orderIndex": 1,
-    "stem": "Based on the sources, how much does a student pay for a Full Pass?",
+    "stem": "The festival organizers want to know: if the maximum possible number of students who could all fit into one single screening together each bought a Full Pass at the student rate, how much would this group have paid in total for their Full Passes?",
     "choices": [
-      { "key": "A", "text": "$100.00" },
-      { "key": "B", "text": "$112.50" },
-      { "key": "C", "text": "$120.00" },
-      { "key": "D", "text": "$150.00" },
-      { "key": "E", "text": "$187.50" }
+      { "key": "A", "text": "$2,250" },
+      { "key": "B", "text": "$11,250" },
+      { "key": "C", "text": "$22,500" },
+      { "key": "D", "text": "$27,000" },
+      { "key": "E", "text": "$30,000" }
     ],
-    "correctAnswer": { "format": "single", "value": "B" },
+    "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
-      "A": "\\$100 is not the discounted Full Pass; the 25% student discount is taken on the \\$150 Full Pass, giving $150 \\times 0.75 = 112.50$, not a round \\$100.",
-      "C": "\\$120 applies 20% off instead of the stated 25% discount; the correct calculation is $150 \\times 0.75 = 112.50$.",
-      "D": "\\$150 is the full (non-student) price of the pass; it ignores the 25% student discount entirely.",
-      "E": "\\$187.50 adds 25% to the price instead of subtracting it ($150 \\times 1.25$); students pay 25% less, so $150 \\times 0.75 = 112.50$."
+      "A": "\\$2,250 comes from using 20 (the total number of screenings across the whole festival) as the group size, instead of 200 (the number of seats in a single screening).",
+      "B": "\\$11,250 comes from using only 100 students, half of a single screening's actual 200-seat capacity.",
+      "D": "\\$27,000 comes from a per-pass rate between the discounted and full prices, not the actual student rate of \\$112.50.",
+      "E": "\\$30,000 uses the full, non-student Full Pass price of \\$150, ignoring the 25% student discount."
     },
-    "explanation": "A Full Pass is \\$150, and students receive 25% off: $150 \\times 0.75 = 112.50$. The student pays \\$112.50.",
-    "estimatedTimeSeconds": 105
+    "explanation": "Each screening seats 200 people, so at most 200 students could jointly attend a single screening. Each pays the student-discounted Full Pass price of $150\\times 0.75=112.50$. Total: $200\\times 112.50=22{,}500$.",
+    "estimatedTimeSeconds": 165
   },
   {
     "id": "msr-fest-max-screenings", "section": "data_insights", "type": "multi_source_reasoning", "topic": "multi-source reasoning", "difficulty": "medium",
@@ -415,25 +415,25 @@
     "estimatedTimeSeconds": 165
   },
   {
-    "id": "msr-gym-first-month", "section": "data_insights", "type": "multi_source_reasoning", "topic": "multi-source reasoning", "difficulty": "easy",
+    "id": "msr-gym-first-month", "section": "data_insights", "type": "multi_source_reasoning", "topic": "multi-source reasoning", "difficulty": "hard",
     "groupId": "msr-gym", "orderIndex": 1,
-    "stem": "What does a new Basic member pay in the first month, including the joining fee?",
+    "stem": "A new Basic member joins the gym and, since group classes aren't included in the Basic plan, attends 2 group classes as drop-ins during the first month. What is the member's total cost for the first month, including the joining fee?",
     "choices": [
-      { "key": "A", "text": "$30" },
-      { "key": "B", "text": "$40" },
-      { "key": "C", "text": "$50" },
-      { "key": "D", "text": "$60" },
-      { "key": "E", "text": "$70" }
+      { "key": "A", "text": "$40" },
+      { "key": "B", "text": "$50" },
+      { "key": "C", "text": "$60" },
+      { "key": "D", "text": "$70" },
+      { "key": "E", "text": "$90" }
     ],
-    "correctAnswer": { "format": "single", "value": "C" },
+    "correctAnswer": { "format": "single", "value": "D" },
     "distractorRationale": {
-      "A": "\\$30 is just the monthly Basic fee; it omits the one-time \\$20 joining fee that every new member pays, so the first month is $30 + 20 = 50$.",
-      "B": "\\$40 uses a \\$20 monthly rate or a \\$10 joining fee; Basic is \\$30 per month plus the \\$20 joining fee, totaling \\$50.",
-      "D": "\\$60 double-counts the monthly fee (two months); the first month is one \\$30 month plus the \\$20 joining fee, or \\$50.",
-      "E": "\\$70 overstates the total; adding the single \\$30 month and the one-time \\$20 fee gives \\$50, not \\$70."
+      "A": "This is the \\$20 joining fee plus the two \\$10 drop-ins ($20+2\\times10=40$); it drops the \\$30 monthly Basic fee entirely.",
+      "B": "This is the Basic plan plus the joining fee ($30+20=50$), but it ignores the two \\$10 drop-in classes the member attended.",
+      "C": "This is the Basic plan plus the two drop-ins ($30+2\\times10=60$), but it omits the one-time \\$20 joining fee.",
+      "E": "This uses the Plus plan's \\$50 monthly rate instead of Basic's \\$30 ($50+20+2\\times10=90$), but the member joined the Basic plan."
     },
-    "explanation": "The Basic plan is \\$30 per month, plus a one-time \\$20 joining fee for every new member: $30 + 20 = 50$. The first month costs \\$50.",
-    "estimatedTimeSeconds": 105
+    "explanation": "The Basic plan costs \\$30 for the month, plus the one-time \\$20 joining fee, plus two \\$10 drop-in fees for the group classes (not included in Basic): $30+20+2\\times10=70$.",
+    "estimatedTimeSeconds": 150
   },
   {
     "id": "msr-gym-plus-three", "section": "data_insights", "type": "multi_source_reasoning", "topic": "multi-source reasoning", "difficulty": "medium",

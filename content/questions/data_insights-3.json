@@ -168,26 +168,26 @@
     "section": "data_insights",
     "type": "multi_source_reasoning",
     "topic": "multi-source reasoning",
-    "difficulty": "medium",
+    "difficulty": "hard",
     "groupId": "msr-courier",
     "orderIndex": 1,
-    "stem": "Based on the two sources, what is the cost of sending a $4$ kg package by standard delivery?",
+    "stem": "A customer orders a $12$ kg package at $5$ p.m. on a business day. Based on the pricing and schedule together, how many business days after the order is the package delivered?",
     "choices": [
-      { "key": "A", "text": "$9" },
-      { "key": "B", "text": "$11" },
-      { "key": "C", "text": "$13" },
-      { "key": "D", "text": "$15" },
-      { "key": "E", "text": "$20" }
+      { "key": "A", "text": "1" },
+      { "key": "B", "text": "3" },
+      { "key": "C", "text": "4" },
+      { "key": "D", "text": "5" },
+      { "key": "E", "text": "6" }
     ],
     "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
-      "A": "\\$9 omits part of the per-kilogram charge; the rate is \\$2 per kg over all $4$ kg, giving $5+2(4)=13$, not $5+2(2)$.",
-      "B": "\\$11 uses too few kilograms in the per-kg term; the correct count is $4$ kg, so $5+2(4)=13$.",
-      "D": "\\$15 likely adds an extra kilogram or uses a higher base; the standard rate is a \\$5 base plus \\$2 per kg, so $5+2(4)=13$.",
-      "E": "\\$20 ignores the base-plus-rate structure (it is closer to a flat \\$5 per kg); standard delivery is $5+2(4)=13$."
+      "A": "This is express delivery's $1$-business-day transit time, but express is only available for packages under $10$ kg, and this package is $12$ kg.",
+      "B": "This is only standard delivery's $3$-business-day transit; it ignores that an order placed after $4$ p.m. isn't processed until the next business day.",
+      "D": "This adds an extra day beyond the single day of processing delay plus the $3$-day transit.",
+      "E": "This overcounts further, adding more than one extra day on top of the processing delay and transit time."
     },
-    "explanation": "Standard delivery costs a \\$5 base plus \\$2 per kilogram. For a $4$ kg package: $5 + 2(4) = 13$. The cost is \\$13.",
-    "estimatedTimeSeconds": 120,
+    "explanation": "A $12$ kg package exceeds express delivery's under-$10$-kg limit, so only standard delivery is available, which takes $3$ business days. Because the order was placed after $4$ p.m., processing doesn't begin until the next business day, adding $1$ more business day before the $3$-day transit starts. Total: $1+3=4$ business days.",
+    "estimatedTimeSeconds": 165,
     "tags": ["multi-source-reasoning", "data-insights"]
   },
   {
