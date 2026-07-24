@@ -28,7 +28,7 @@
    },
    {
     "key": "E",
-    "text": "The new streetlights would use LED bulbs."
+    "text": "Thefts on the district's unlit streets involve less valuable property than thefts elsewhere."
    }
   ],
   "correctAnswer": {
@@ -39,7 +39,7 @@
    "A": "Daytime market thefts are irrelevant to a plan aimed at nighttime theft on unlit streets; it does not address whether lighting would help at night. The real weakener gives an alternative cause for nighttime theft that lighting cannot fix.",
    "C": "That some streets are already lit does not undermine the plan to light the dark ones where theft concentrates; if anything it is neutral. The weakener must show lighting will not affect nighttime theft.",
    "D": "Resident preference for brighter streets is unrelated to whether lighting reduces theft, and if anything supports the plan rather than weakening it. The weakener must sever the lighting-theft link.",
-   "E": "The type of bulb (LED) says nothing about whether more light reduces theft. The argument is weakened only by showing nighttime theft has a cause lighting cannot address."
+   "E": "The value of what is stolen says nothing about how many nighttime thefts occur or whether lighting would reduce their number, which is what the council claims. The argument is weakened only by showing nighttime theft has a cause lighting cannot address."
   },
   "explanation": "The argument assumes that lack of lighting is the primary cause. If nighttime thefts are mostly committed by repeat offenders targeting unlocked doors, more lighting will have little effect on this type of crime.",
   "estimatedTimeSeconds": 90
@@ -73,7 +73,7 @@
    },
    {
     "key": "E",
-    "text": "The bakery changed its logo at the same time."
+    "text": "The reusable containers cost the bakery less over a year than paper boxes did."
    }
   ],
   "correctAnswer": {
@@ -84,7 +84,7 @@
    "A": "Opening earlier introduces an alternative cause for the rise in repeat purchases, which weakens rather than strengthens the causal claim. Strength comes from isolating the container policy as the driver.",
    "B": "Competitors cutting prices is a rival explanation for changed buying behavior, undercutting the claim instead of supporting it. The strengthener ties loyalty specifically to container users.",
    "C": "Complaints that the containers are heavier give a reason loyalty might fall, working against the claim. The correct evidence shows container users return more, controlling for spending.",
-   "E": "A simultaneous logo change is a confounding factor that could explain the rise on its own, weakening the argument. The strengthener controls for other variables and still links containers to return rate."
+   "E": "Lower container costs speak to the bakery's expenses, not to whether the switch made customers more loyal. The strengthener controls for other variables and still links container use to a higher return rate."
   },
   "explanation": "The fact that customers using reusable containers return more frequently, even after controlling for other variables, directly links the policy to loyalty and strengthens the causal inference.",
   "estimatedTimeSeconds": 90
@@ -151,7 +151,7 @@
    },
    {
     "key": "B",
-    "text": "No households without a subscription borrowed books."
+    "text": "Non-subscribing households borrowed fewer than half as many books as subscribers did."
    },
    {
     "key": "C",
@@ -159,11 +159,11 @@
    },
    {
     "key": "D",
-    "text": "The town has more libraries than bookstores."
+    "text": "Most households in the town subscribe to the public library."
    },
    {
     "key": "E",
-    "text": "All subscribers read exactly the same number of books."
+    "text": "Subscribing households visited the library more often than non-subscribing households."
    }
   ],
   "correctAnswer": {
@@ -172,9 +172,9 @@
   },
   "distractorRationale": {
    "A": "A causal claim ('caused households to read more') goes beyond the data, which only reports a correlation in borrowing. Only the average comparison itself can be properly inferred.",
-   "B": "Saying no non-subscribers borrowed books overstates the data; non-subscribers borrowed fewer, not zero. The supported inference is the average difference between the two groups.",
-   "D": "The number of libraries versus bookstores is never mentioned and cannot be inferred. The statement supports only the average borrowing comparison.",
-   "E": "That all subscribers read exactly the same number is an unsupported absolute; averages say nothing about uniformity. Only the average difference is established."
+   "B": "The survey reports only that subscribers borrowed more, never by how much, so any specific ratio goes beyond the data. The supported inference is the average difference between the two groups.",
+   "D": "The survey compares subscribers with non-subscribers but says nothing about how common subscriptions are, so nothing follows about most households. The statement supports only the average borrowing comparison.",
+   "E": "Borrowing more books per month does not establish more visits, since several books can be borrowed on a single trip. Only the average difference in books borrowed is established."
   },
   "explanation": "The statement provides an average comparison within the sample. A causal conclusion cannot be drawn, but the average difference itself is directly established.",
   "estimatedTimeSeconds": 105
@@ -192,15 +192,15 @@
   "choices": [
    {
     "key": "A",
-    "text": "The restaurant's dinner revenue also increased during the period."
+    "text": "The restaurant's spending on lunch ingredients and staff fell during the period."
    },
    {
     "key": "B",
-    "text": "The restaurant lowered the prices of its most popular lunch dishes."
+    "text": "The decline in the number of lunch customers was smaller than the restaurant had expected."
    },
    {
     "key": "C",
-    "text": "The lunch customers who did come visited the restaurant more frequently than before."
+    "text": "The rise in lunch revenue allowed the restaurant to raise the prices of several lunch dishes."
    },
    {
     "key": "D",
@@ -216,9 +216,9 @@
    "value": "E"
   },
   "distractorRationale": {
-   "A": "Dinner revenue rising does not explain why lunch revenue grew despite fewer lunch customers; the paradox is about lunch alone. The resolution is that each remaining lunch customer spent more.",
-   "B": "Lowering prices on popular dishes would tend to reduce, not raise, revenue per customer, deepening the paradox rather than resolving it. Higher average spending per customer is what reconciles the figures.",
-   "C": "More frequent visits by the same customers would raise the customer count, contradicting the premise that the number of customers fell. The explanation is higher average spending per customer.",
+   "A": "Lower spending affects profit, not revenue, so falling costs cannot explain how lunch revenue rose while customers declined. The resolution is that each remaining lunch customer spent substantially more.",
+   "B": "A smaller-than-expected decline is still a decline, and with spending per customer unchanged revenue would fall rather than rise. Only a higher average amount spent per customer reconciles the figures.",
+   "C": "This reverses the causal order, making the price increase a consequence of the higher revenue rather than a cause of it, so it explains nothing. The discrepancy is resolved by higher average spending per customer.",
    "D": "More server attention per table does not by itself increase revenue and does not explain the rise. The discrepancy is resolved only by higher average spending per customer."
   },
   "explanation": "If fewer customers generate more revenue, the average spending per customer must have increased significantly.",
@@ -245,15 +245,15 @@
    },
    {
     "key": "C",
-    "text": "Whether the company's sales department also changed managers"
+    "text": "Whether the company's profits rose in the months after the policy began"
    },
    {
     "key": "D",
-    "text": "Whether the company used more laptops after the policy began"
+    "text": "Whether employees felt more productive under the four-day schedule"
    },
    {
     "key": "E",
-    "text": "Whether the company offered free coffee on Fridays"
+    "text": "Whether competitors in the same industry have adopted four-day workweeks"
    }
   ],
   "correctAnswer": {
@@ -262,9 +262,9 @@
   },
   "distractorRationale": {
    "A": "Whether employees preferred four days is about satisfaction, not whether output truly rose because of the policy. Evaluating the claim requires a comparison group of five-day companies.",
-   "C": "A change in sales managers is a possible confounder but the choice does not help test the productivity claim directly. The useful question benchmarks the output rise against similar five-day firms.",
-   "D": "Laptop usage is a tangential detail that does not isolate the policy's effect on output. The decisive evaluation compares the increase to that at five-day companies.",
-   "E": "Free Friday coffee is irrelevant to whether the four-day week raised productivity. The claim is best evaluated by comparing output gains with comparable five-day workplaces."
+   "C": "Profits reflect prices, costs, and demand rather than productivity, so they cannot test whether the policy caused output per employee to rise. Evaluating the claim requires comparing the gain with similar five-day companies.",
+   "D": "Employees' impressions of their own productivity do not establish that measured output rose because of the policy. The decisive question benchmarks the output increase against comparable five-day firms.",
+   "E": "Adoption by competitors reports a trend, not output results, so it cannot show whether this company's gain came from the policy. What matters is how the gain compares with output at similar five-day companies."
   },
   "explanation": "Comparing the trend to that of similar companies makes it possible to judge whether the observed increase exceeds what would have been expected without the new policy.",
   "estimatedTimeSeconds": 105
@@ -331,19 +331,19 @@
    },
    {
     "key": "B",
-    "text": "hardcover readers never buy paperbacks"
+    "text": "the paperback edition will sell more copies than the hardcover edition did"
    },
    {
     "key": "C",
-    "text": "the novel won awards after publication"
+    "text": "delaying the paperback for six months will yield greater profits than any other release schedule"
    },
    {
     "key": "D",
-    "text": "the publisher owns all printing presses in the country"
+    "text": "printing the paperback edition will cost less per copy than printing the hardcover did"
    },
    {
     "key": "E",
-    "text": "the novel's author prefers paperbacks"
+    "text": "paperback editions generally outsell hardcover editions across the publishing industry"
    }
   ],
   "correctAnswer": {
@@ -351,10 +351,10 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "The argument does not need hardcover readers to never buy paperbacks; it only needs the paperback not to gut hardcover revenue prematurely. This absolute is far stronger than required.",
-   "C": "Whether the novel won awards is irrelevant to whether the timed paperback release raises total profit. The required assumption is that the paperback does not cannibalize hardcover sales too early.",
-   "D": "Owning all the country's presses is unnecessary for the profit conclusion. The argument depends on the paperback not significantly cutting hardcover sales before they peak.",
-   "E": "The author's format preference has no bearing on total profit. The needed assumption is that the paperback will not heavily reduce hardcover revenue before most of it is earned."
+   "B": "The conclusion needs only added profit, which a paperback selling fewer copies than the hardcover could still deliver. The assumption actually required is that the paperback not cut hardcover revenue before most of it is earned.",
+   "C": "The publisher claims only that profits will increase, not that this timing is the best available, so the argument survives even if another schedule would do better. The needed assumption concerns premature cannibalization of hardcover sales.",
+   "D": "Total profit can rise even if per-copy printing costs are no lower, so this cost comparison is not something the argument depends on. The required assumption is that the paperback not significantly reduce hardcover sales too early.",
+   "E": "An industry-wide pattern would support the plan but is not required by it; profits on this novel could rise whatever the general trend. The assumption the argument needs is that the paperback not gut hardcover revenue before it peaks."
   },
   "explanation": "The argument requires that the paperback release not heavily cannibalize hardcover sales before those sales have generated most of the revenue.",
   "estimatedTimeSeconds": 105
@@ -470,7 +470,7 @@
    },
    {
     "key": "C",
-    "text": "Several visitors said the higher prices made them less likely to return."
+    "text": "The price increase was smaller than the one the museum's board had originally proposed."
    },
    {
     "key": "D",
@@ -487,7 +487,7 @@
   },
   "distractorRationale": {
    "A": "Exempting children's tickets does not explain why total attendance rose after a price increase; lower-priced children's entry was already available. A new popular exhibit boosting demand resolves the paradox.",
-   "C": "Visitors saying higher prices deter return reinforces the puzzle rather than resolving the rise in attendance. The resolution is a popular exhibit that drove demand up.",
+   "C": "A more modest increase might explain why attendance did not fall, but it cannot explain why attendance actually rose. The paradox is resolved by a popular new exhibit that drove demand up.",
    "D": "A competitor's falling attendance does not explain why this museum's attendance rose despite higher prices. The popular new exhibit accounts for the increase.",
    "E": "Repainting galleries with the extra revenue is a consequence of higher revenue, not an explanation for the attendance increase. A popular exhibit resolves the paradox."
   },
@@ -511,11 +511,11 @@
    },
    {
     "key": "B",
-    "text": "Many residents own bicycles already."
+    "text": "Residents who joined the bike-share program report spending less on transportation."
    },
    {
     "key": "C",
-    "text": "The stations were painted the same color."
+    "text": "Traffic speeds rose across the city as a whole during the same period."
    },
    {
     "key": "D",
@@ -523,7 +523,7 @@
    },
    {
     "key": "E",
-    "text": "Some riders used the bikes for recreation."
+    "text": "The city expanded the bike-share program to additional neighborhoods after the period studied."
    }
   ],
   "correctAnswer": {
@@ -532,9 +532,9 @@
   },
   "distractorRationale": {
    "A": "Widening roads near the stations is an alternative cause for higher speeds, weakening the bike-share claim rather than strengthening it. Strength comes from matching the speed gains to bike usage where comparable areas show none.",
-   "B": "Many residents already owning bikes does not connect the bike-share program to the speed increase. The strengthener ties speed gains to peak bike-share usage at the stations.",
-   "C": "Station paint color is irrelevant to traffic speed. The argument is strengthened by the targeted temporal and spatial correlation absent in non-station areas.",
-   "E": "Recreational use of the bikes does not link the program to reduced congestion. Strength comes from speeds rising with usage at stations but not in comparable areas."
+   "B": "Savings for riders is a separate benefit that says nothing about traffic speeds or congestion. The strengthener ties the speed gains to peak bike-share usage at stations while comparable areas show none.",
+   "C": "A citywide rise suggests the faster traffic near stations reflects a general trend rather than the program, undercutting the argument instead of supporting it. Strength comes from a station-specific pattern absent in comparable areas.",
+   "E": "An expansion that occurred after the period cannot support conclusions about speeds during it. Strength comes from speeds rising with usage at stations but not in comparable areas without them."
   },
   "explanation": "The temporal and spatial correlation with the stations, combined with the absence of a comparable effect elsewhere, reinforces the idea that the program contributed to the increase in speeds.",
   "estimatedTimeSeconds": 105
@@ -556,7 +556,7 @@
    },
    {
     "key": "B",
-    "text": "The system required workers to attend training sessions."
+    "text": "The new system costs more to operate than the manufacturer had expected."
    },
    {
     "key": "C",
@@ -564,11 +564,11 @@
    },
    {
     "key": "D",
-    "text": "The defects that remained were easy to repair."
+    "text": "The drop in the defect rate was larger than the manufacturer had predicted."
    },
    {
     "key": "E",
-    "text": "Supervisors preferred the new system."
+    "text": "Similar quality-check systems have reduced defects at other manufacturers."
    }
   ],
   "correctAnswer": {
@@ -576,10 +576,10 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "Training sessions are part of implementing the system and would, if anything, support that the system caused the drop, not weaken it. The weakener supplies an outside cause: a supplier change.",
+   "B": "A higher operating cost is a drawback of the system, not evidence that something else caused the defect rate to fall. The claim is weakened by the simultaneous change in raw-material suppliers.",
    "C": "Producing fewer units does not by itself imply a lower defect rate, which is a proportion; this does not undercut the claim. The weakener is a simultaneous raw-material improvement.",
-   "D": "Whether remaining defects were easy to repair is irrelevant to what caused the rate to fall. The alternative cause is the concurrent change in suppliers.",
-   "E": "Supervisor preference does not explain the defect decline. The claim is weakened by a parallel quality improvement from new raw-material suppliers."
+   "D": "An unexpectedly large drop identifies no alternative cause and is at least as consistent with the system working well as with anything else. The weakener is the concurrent improvement in raw materials.",
+   "E": "Results elsewhere support the idea that such systems work, moving in the opposite direction from a weakener. The claim is undercut by the parallel quality improvement from new raw-material suppliers."
   },
   "explanation": "A parallel improvement tied to raw materials provides an alternative explanation for the decline in defects.",
   "estimatedTimeSeconds": 120
@@ -601,7 +601,7 @@
    },
    {
     "key": "B",
-    "text": "No club members are on the debate team."
+    "text": "Most chess club members are also on the debate team."
    },
    {
     "key": "C",
@@ -613,7 +613,7 @@
    },
    {
     "key": "E",
-    "text": "The debate team meets weekly."
+    "text": "Some debate-team members are not in the chess club."
    }
   ],
   "correctAnswer": {
@@ -622,9 +622,9 @@
   },
   "distractorRationale": {
    "A": "Nothing requires all debate-team members to attend chess practice; only that some debaters are also club members. What must be true is that some club members attend practice.",
-   "B": "The premise says some members are on the debate team, directly contradicting 'no club members are on the debate team.' What follows is that some club members attend weekly practice.",
+   "B": "The premise guarantees only that some members are on the debate team, which is consistent with just a few; 'most' goes beyond what follows. What must be true is that some club members attend weekly practice.",
    "D": "We cannot conclude everyone at practice is in the club; the premises do not exclude other attendees. The valid inference is that some club members attend practice.",
-   "E": "Whether the debate team meets weekly is never stated. The guaranteed conclusion is that some club members attend the weekly chess practice."
+   "E": "That some club members are debaters says nothing about debaters outside the club; every debate-team member could belong to the club. The guaranteed conclusion is that some club members attend weekly practice."
   },
   "explanation": "If there are club members, and all club members attend the weekly practice, then some people necessarily attend that practice.",
   "estimatedTimeSeconds": 90
@@ -650,7 +650,7 @@
    },
    {
     "key": "C",
-    "text": "apples are the store's most profitable item per unit sold"
+    "text": "customers who buy apples at the entrance will spend more in the store overall"
    },
    {
     "key": "D",
@@ -668,7 +668,7 @@
   "distractorRationale": {
    "A": "The plan does not require more traffic at the entrance than the produce aisle; it only needs exposed shoppers to be willing buyers. That willingness is the required assumption.",
    "B": "Freshness throughout the day is a practical concern but not what the visibility-to-sales claim logically depends on. The needed assumption is that those who see the apples are at least somewhat willing to buy.",
-   "C": "Whether apples are the most profitable per unit is irrelevant to whether more exposure lifts apple sales. The assumption is that exposed customers are potential buyers.",
+   "C": "The claim concerns apple sales, not total basket size, so the argument does not depend on shoppers spending more overall. The required assumption is that customers who see the apples are at least somewhat willing to buy them.",
    "D": "Effects on items formerly near the entrance concern net store sales, not the apple-sales claim itself. The required assumption is that viewers of the apples are willing to buy them."
   },
   "explanation": "Being seen increases sales only if the customers who are exposed can become potential buyers.",
@@ -687,7 +687,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "Teachers said they liked the posters."
+    "text": "Posters from the campaign were displayed in classrooms throughout the participating schools."
    },
    {
     "key": "B",
@@ -699,7 +699,7 @@
    },
    {
     "key": "D",
-    "text": "Students missed fewer classes for other reasons."
+    "text": "Flu cases declined citywide during the campaign period."
    },
    {
     "key": "E",
@@ -711,9 +711,9 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "Teachers liking the posters speaks to opinion, not to whether handwashing reduced flu. Strength comes from linking bigger handwashing increases to bigger flu drops, absent in non-campaign schools.",
+   "A": "Wide display shows the campaign reached students but says nothing about handwashing behavior or flu outcomes. Strength comes from linking bigger handwashing increases to bigger flu drops, absent in non-campaign schools.",
    "C": "The campaign's low cost is irrelevant to whether it reduced flu cases. The strengthener matches handwashing increases to flu decreases versus a control.",
-   "D": "Fewer absences for other reasons does not connect the campaign to the flu decline. The strongest support is the dose-response link present only in campaign schools.",
+   "D": "A citywide decline points to a general trend that would have lowered cases with or without the campaign, undercutting the argument rather than supporting it. The support comes from the dose-response pattern seen only in campaign schools.",
    "E": "Year-to-year flu variation introduces noise that could undercut the claim, not support it. Strength comes from the targeted correlation absent in schools without the campaign."
   },
   "explanation": "A targeted correlation between increased handwashing and a drop in cases, absent elsewhere, provides the strongest causal support.",
@@ -732,7 +732,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "The hotel also added more signs in the lobby."
+    "text": "The new elevators travel no faster than the hotel's older elevators."
    },
    {
     "key": "B",
@@ -740,7 +740,7 @@
    },
    {
     "key": "C",
-    "text": "The elevators are quieter than the old ones."
+    "text": "Wait times at the hotel remain longer than at comparable nearby hotels."
    },
    {
     "key": "D",
@@ -748,7 +748,7 @@
    },
    {
     "key": "E",
-    "text": "Guests prefer corner rooms."
+    "text": "Guests now spend less time waiting to check in at the front desk."
    }
   ],
   "correctAnswer": {
@@ -756,10 +756,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "Adding lobby signs is unrelated to elevator wait times and does not undercut the elevator claim. The weakener shows wait times also fell where no elevators were added.",
+   "A": "The claim rests on having more elevators, not faster ones, so equal speed leaves the causal story intact. The weakener is that wait times fell just as much where no elevators were added.",
    "B": "Off-season installation could explain shorter waits via fewer guests, but the strongest weakener is a control building that improved without new elevators. A parallel drop with no added elevators directly breaks the causal link.",
-   "C": "Quieter elevators say nothing about wait times. The claim is weakened by an equivalent decline in a building that added no elevators.",
-   "E": "Guest preference for corner rooms is irrelevant to wait times. The weakener is the matching drop in a neighboring building without new elevators."
+   "C": "Waits can have been reduced even if they are still long by comparison, so a level comparison does not challenge a claim about change. The claim is weakened by the equivalent decline in a building that added no elevators.",
+   "E": "Shorter check-in waits concern a different queue and, if anything, fit the hotel's account rather than undermining it. The weakener is the matching drop in a neighboring building without new elevators."
   },
   "explanation": "If wait times also decrease in a control building without additional elevators, the decrease cannot be attributed to the new elevators.",
   "estimatedTimeSeconds": 105
@@ -793,7 +793,7 @@
    },
    {
     "key": "E",
-    "text": "ignores whether remote work also affected employee productivity"
+    "text": "treats a finding about a group as though it applied to each of its members"
    }
   ],
   "correctAnswer": {
@@ -804,7 +804,7 @@
    "B": "This describes a specific reverse-causation mechanism, but it is one instance of the general logical error rather than the named flaw itself. The flaw is broadly confusing correlation with causation.",
    "C": "Relying on self-reports is a measurement concern, not the reasoning gap; the leap is inferring cause from association. The flaw is treating correlation as causation.",
    "D": "Failing to define 'higher satisfaction' is a clarity issue, not the causal-logic error committed here. The flaw is confusing correlation with causation.",
-   "E": "Ignoring productivity is irrelevant to the satisfaction conclusion. The flaw is inferring causation from a mere correlation."
+   "E": "The company draws no conclusion about individual employees from a group statistic, so this names a different fallacy than the one committed. The flaw here is inferring causation from a mere correlation."
   },
   "explanation": "Higher satisfaction among remote workers does not establish that remote work is the cause.",
   "estimatedTimeSeconds": 90
@@ -838,7 +838,7 @@
    },
    {
     "key": "E",
-    "text": "The new members on average lived farther from the store than existing members did."
+    "text": "Membership fees at competing bookstores in the area are higher than at this store."
    }
   ],
   "correctAnswer": {
@@ -849,7 +849,7 @@
    "A": "Donors falling by a larger percentage than revenue rose contradicts the premise that revenue actually increased. The explanation is that many joined at a lower introductory fee.",
    "B": "Whether new members bought books is about purchases, not membership fees, and does not explain falling fee revenue alongside more members. Lower introductory fees explain the gap.",
    "D": "How far new members lived from the store has no bearing on fee revenue. The discrepancy is explained by many members paying a reduced introductory fee.",
-   "E": "Advertising spending is an expense and does not affect the fees collected. The explanation is that the new members paid lower introductory fees."
+   "E": "How rivals price their memberships does not explain why this store's fee revenue fell while its membership grew. The explanation is that many of the new members paid a reduced introductory fee."
   },
   "explanation": "A drop in the average price or in promotional fees could increase membership while reducing total revenue.",
   "estimatedTimeSeconds": 120
@@ -879,7 +879,7 @@
    },
    {
     "key": "D",
-    "text": "Did the city add the new route in response to resident requests?"
+    "text": "Does the new route serve neighborhoods that previously had no bus service?"
    },
    {
     "key": "E",
@@ -894,7 +894,7 @@
    "A": "Rider satisfaction does not test whether the route caused growth beyond what would have happened anyway. The key question asks whether ridership would have grown without the route.",
    "B": "Fare cost recovery measures financial viability, not whether the route caused the ridership growth. The useful question is whether growth would have occurred regardless.",
    "C": "Growth on other routes is suggestive but the decisive question is the counterfactual for this route. Asking whether ridership would have grown anyway directly tests the success claim.",
-   "D": "Why the city added the route does not bear on whether its growth reflects real success. The crucial question is the counterfactual ridership growth."
+   "D": "Expanded coverage speaks to the route's purpose, not to whether the monthly ridership growth shows any real effect of the route. The crucial question is whether ridership would have grown by a similar amount anyway."
   },
   "explanation": "It is necessary to determine whether the observed growth exceeds what would have occurred anyway.",
   "estimatedTimeSeconds": 105
@@ -961,11 +961,11 @@
    },
    {
     "key": "B",
-    "text": "Some room-temperature samples remained usable after 24 hours."
+    "text": "Some samples stored in a refrigerator spoiled within 24 hours."
    },
    {
     "key": "C",
-    "text": "No sample spoiled in the refrigerator."
+    "text": "Most samples stored in a refrigerator remained usable after 24 hours."
    },
    {
     "key": "D",
@@ -973,7 +973,7 @@
    },
    {
     "key": "E",
-    "text": "Room temperature is safe for all samples."
+    "text": "The samples that spoiled did so because they were not kept cold."
    }
   ],
   "correctAnswer": {
@@ -982,9 +982,9 @@
   },
   "distractorRationale": {
    "A": "'All refrigerator samples remained usable' overstates the evidence, which says only that some did. Supported is that at least one refrigerated sample remained usable.",
-   "B": "Every room-temperature sample spoiled within 24 hours, so none remained usable; this is the opposite of the premise. The support is for at least one refrigerated sample lasting past 24 hours.",
-   "C": "We cannot conclude no refrigerated sample spoiled; only that some survived. The supported statement is that at least one refrigerated sample remained usable.",
-   "E": "Room temperature was unsafe for the samples, which all spoiled, so this contradicts the notes. What is supported is that at least one refrigerated sample stayed usable."
+   "B": "'Some refrigerated samples remained usable' does not imply that the rest spoiled; possibly every refrigerated sample lasted. The notes support only that at least one refrigerated sample remained usable after 24 hours.",
+   "C": "'Some' establishes at least one, never a majority, so the proportion of refrigerated samples that lasted is unknown. What is supported is the minimal claim that at least one refrigerated sample remained usable.",
+   "E": "The notes record storage conditions and outcomes but establish no causal mechanism for spoilage; other differences between samples could be responsible. The supported statement is simply that at least one refrigerated sample stayed usable past 24 hours."
   },
   "explanation": "The statement explicitly says that some refrigerated samples remained usable after 24 hours.",
   "estimatedTimeSeconds": 90
@@ -1051,7 +1051,7 @@
    },
    {
     "key": "B",
-    "text": "Passengers like to travel with luggage."
+    "text": "The free-bag policy substantially raised the airline's baggage-handling costs."
    },
    {
     "key": "C",
@@ -1059,11 +1059,11 @@
    },
    {
     "key": "D",
-    "text": "Some customers read the new policy online."
+    "text": "Complaint rates were lower in the months after the policy began than before it."
    },
    {
     "key": "E",
-    "text": "The airline changed the color of the baggage tags."
+    "text": "The complaint rate among passengers who checked no bags was unchanged after the policy began."
    }
   ],
   "correctAnswer": {
@@ -1072,9 +1072,9 @@
   },
   "distractorRationale": {
    "A": "Shortening the ticket-buying process is an alternative cause for fewer complaints, but it is offered broadly; the sharper weakener pins the drop to seat-spacing routes regardless of free bags. That parallel cause directly undercuts the free-bag claim.",
-   "B": "Passengers liking to travel with luggage is generic and does not undercut the link between free bags and falling complaints. The weakener shows complaints fell where seat spacing improved, free bags or not.",
-   "D": "Some customers reading the policy online does not explain the complaint decline or sever the causal link. The weakener is the seat-spacing improvement that lowered complaints independently.",
-   "E": "Baggage-tag color is trivial and unrelated to satisfaction. The argument is weakened by complaints dropping on routes with better seat spacing whether or not bags were free."
+   "B": "Higher costs to the airline say nothing about how satisfied passengers were, which is what the complaint data are meant to show. The weakener is that complaints fell on routes with improved seat spacing whether or not free bags were offered.",
+   "D": "This merely restates the evidence the airline already cites, so it adds nothing that could undercut the causal claim. The weakener supplies a rival cause: complaints dropped on seat-spacing routes regardless of free bags.",
+   "E": "An unchanged rate among non-checkers actually fits the airline's story, since the policy should affect only bag-checkers; it supports rather than weakens. The argument is undercut by the seat-spacing routes where complaints fell independently of free bags."
   },
   "explanation": "A parallel improvement on certain roads offers an alternative explanation for the decline in complaints.",
   "estimatedTimeSeconds": 105
@@ -1137,7 +1137,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "all customers use smartphones"
+    "text": "the online ticketing service will not raise the fees it charges the theater"
    },
    {
     "key": "B",
@@ -1145,15 +1145,15 @@
    },
    {
     "key": "C",
-    "text": "the theater's lobby is small"
+    "text": "advance online buyers will spend more on concessions than other customers do"
    },
    {
     "key": "D",
-    "text": "actors prefer premium seats"
+    "text": "attendance at performances will rise once premium seats are sold in advance"
    },
    {
     "key": "E",
-    "text": "online payments are never refunded"
+    "text": "most of the theater's customers visit its website before attending a performance"
    }
   ],
   "correctAnswer": {
@@ -1161,10 +1161,10 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "The argument does not need every customer to own a smartphone; advance online buyers are only a subset. The required assumption is that early buyers pay enough premium to offset any lost later sales.",
-   "C": "Lobby size is irrelevant to whether reserving premium seats raises revenue. The needed assumption concerns the price premium covering forgone standard-price sales.",
-   "D": "Actors' seating preferences have no bearing on revenue. The assumption required is that the early-purchase premium offsets any loss from seats otherwise sold later.",
-   "E": "A no-refund policy is not necessary for the revenue conclusion. The argument depends on early buyers paying enough extra to make up for lost later sales."
+   "A": "Service fees are a cost, and the argument concerns revenue, which can rise regardless of what the theater pays in fees. The required assumption is that early buyers pay enough premium to offset any lost later sales.",
+   "C": "Extra concession spending would be a bonus that helps the plan, but the revenue claim does not require it; a strengthener is not an assumption. What the argument needs is that the advance premium covers the forgone standard-price sales.",
+   "D": "Revenue can rise with the same number of seats filled if those seats sell for more, so higher attendance is never needed. The assumption required is that early buyers pay enough extra to make up for lost later sales.",
+   "E": "Only enough advance buyers to fill the premium seats are needed, not a majority of all customers visiting the site. The argument depends on the price premium covering any revenue lost from seats sold later at lower prices."
   },
   "explanation": "Reserving premium seats increases revenue only if the perceived price premium compensates for any potential loss of standard-price sales.",
   "estimatedTimeSeconds": 120
@@ -1235,15 +1235,15 @@
    },
    {
     "key": "C",
-    "text": "Employees said the new bulbs looked brighter."
+    "text": "Electricity use at the company's offices had been declining steadily for several years."
    },
    {
     "key": "D",
-    "text": "The company bought bulbs in bulk."
+    "text": "The LEDs will last several years longer than the bulbs they replaced."
    },
    {
     "key": "E",
-    "text": "The weather was colder that month."
+    "text": "Employees began switching off lights more often after the new bulbs were installed."
    }
   ],
   "correctAnswer": {
@@ -1252,9 +1252,9 @@
   },
   "distractorRationale": {
    "B": "Having the same number of employees is a partial control but does not rule out other causes like weather or rates. Comparison with similar offices that did not switch better isolates the LED effect.",
-   "C": "Bulbs looking brighter is about appearance, not electricity cost, and does not support the savings claim. The strengthener compares usage against offices that kept old bulbs.",
-   "D": "Buying bulbs in bulk affects purchase cost, not ongoing electricity bills. Strength comes from the comparison with non-switching offices.",
-   "E": "Colder weather would tend to raise energy use, working against the claim rather than supporting it. The strongest evidence is the controlled comparison with similar offices."
+   "C": "A pre-existing downward trend offers a rival explanation for the drop, so it undercuts rather than supports the LED claim even though the numbers move the 'right' way. Strength comes from comparing the switched offices with similar offices that kept old bulbs.",
+   "D": "Longer life reduces replacement and maintenance spending, not the electricity consumed, which is what the bills claim rests on. The strengthener is the controlled comparison with offices that did not switch.",
+   "E": "A change in employee behavior is a competing cause for lower usage, so it weakens the attribution to the LEDs themselves. The strongest evidence is that usage fell in the switched offices while holding steady in comparable ones."
   },
   "explanation": "Comparing with similar offices that did not switch helps isolate the effect of the LED lights.",
   "estimatedTimeSeconds": 90
@@ -1288,7 +1288,7 @@
    },
    {
     "key": "E",
-    "text": "The classroom was renovated."
+    "text": "Students in the pilot course spent about as much time studying outside class as students in the usual course did."
    }
   ],
   "correctAnswer": {
@@ -1299,7 +1299,7 @@
    "A": "More breaks between classes is a minor difference that could plausibly aid learning but is weaker than an outright difference in instructor quality. The strongest alternative cause is the more experienced professor teaching the pilot.",
    "B": "If the pilot covered a different subject, the scores would not be comparable at all, but the choice does not clearly do so for the same exam; the cleanest weakener is the teacher difference. A more experienced professor explains the higher scores.",
    "D": "Students liking shorter lectures is about preference, not learning outcomes, and does not undercut the claim. The weakener is the superior instructor in the pilot course.",
-   "E": "A renovated classroom is a trivial factor unlikely to explain the score gap. The argument is weakened by the pilot's far more experienced professor."
+   "E": "Equal outside study time rules out one alternative explanation, which supports the university rather than weakening it. The weakener is that the pilot was taught by the most experienced professor, an alternative cause for the higher scores."
   },
   "explanation": "A difference in teacher provides a plausible alternative cause for the increase in scores.",
   "estimatedTimeSeconds": 120
@@ -1329,7 +1329,7 @@
    },
    {
     "key": "D",
-    "text": "Did moving the checkout counters require the store to reduce its shelf space?"
+    "text": "Did customers exit the store more quickly after the change than they had before?"
    },
    {
     "key": "E",
@@ -1344,7 +1344,7 @@
    "A": "Satisfaction does not measure whether shopping time actually fell because of the move rather than other trends. The useful question compares total shopping time to supermarkets that did not move counters.",
    "B": "Shorter checkout-line waits is only one component and does not establish that total shopping time fell due to the move; customers could linger elsewhere. The decisive question benchmarks against comparable stores.",
    "C": "More customers visiting is about traffic, not whether each shopper's time dropped because of the change. The evaluation needs a comparison with stores that kept their counters.",
-   "D": "Reduced shelf space is a side effect, not a test of the time-saving claim. The useful question is whether comparable supermarkets saw the same decline without moving counters."
+   "D": "Faster exits are already granted as the argument's premise, so confirming them tests nothing and still leaves total shopping time unaddressed. The useful question benchmarks total shopping time against comparable stores that did not move their counters."
   },
   "explanation": "Comparing with similar supermarkets makes it possible to determine whether the decline is due to the change or to other factors.",
   "estimatedTimeSeconds": 105
@@ -1374,11 +1374,11 @@
    },
    {
     "key": "D",
-    "text": "No coats are sold in winter."
+    "text": "Winter jackets are not stocked in stores during the summer months."
    },
    {
     "key": "E",
-    "text": "Winter jackets are never sold."
+    "text": "Some winter jackets are not coats."
    }
   ],
   "correctAnswer": {
@@ -1388,8 +1388,8 @@
   "distractorRationale": {
    "A": "Nothing supports that some coats are winter jackets; in fact July-sold coats cannot be winter jackets. What must be true is that at least one coat sold in July is not a winter jacket.",
    "C": "We are told only that some coats sell in July, not all. The valid conclusion is that at least one July coat is not a winter jacket.",
-   "D": "Whether coats sell in winter is never addressed by the premises. The guaranteed statement is that some coat sold in July is not a winter jacket.",
-   "E": "The premises do not say winter jackets are never sold, only not in July. What must be true is that at least one July-sold coat is not a winter jacket."
+   "D": "The premise covers sales in July only; it says nothing about stocking or about other summer months. What must be true is that at least one coat sold in July is not a winter jacket.",
+   "E": "This illicitly converts the valid conclusion; every winter jacket could still be a coat, since only July sales are constrained. The guaranteed statement runs the other way: at least one coat sold in July is not a winter jacket."
   },
   "explanation": "Since no winter jacket is sold in July, any coat sold in July cannot be a winter jacket; since some coats are sold in July, at least one coat is not a winter jacket.",
   "estimatedTimeSeconds": 90
@@ -1407,7 +1407,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "customers dislike plain boxes"
+    "text": "the warehouse spends less on packaging than its competitors do"
    },
    {
     "key": "B",
@@ -1423,7 +1423,7 @@
    },
    {
     "key": "E",
-    "text": "the stronger packaging is recyclable"
+    "text": "damage rates have been rising at warehouses throughout the industry"
    }
   ],
   "correctAnswer": {
@@ -1431,10 +1431,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "Customers disliking plain boxes is about appearance, not whether stronger packaging is cost-effective at preventing damage. The strategy makes sense if the packaging costs less than the damage it prevents.",
+   "A": "Spending less than competitors hints at room to upgrade but says nothing about whether the upgrade would prevent more damage than it costs. The strategy is best if the stronger packaging costs less than the average value of the damage it prevents.",
    "B": "Short shipping times do not establish that stronger packaging pays off. The condition is that its cost is below the average value of damage avoided.",
    "C": "Storing only fragile items does not by itself justify the switch on cost grounds. The strategy is best if packaging cost is less than the prevented damage value.",
-   "E": "Recyclability is an environmental feature, not a cost-benefit justification for reducing damage. The condition is that the packaging costs less than the damages it averts."
+   "E": "An industry-wide rise establishes that damage is a growing problem, not that stronger packaging is this warehouse's best remedy. The condition that completes the argument is that the packaging costs less than the damage value it averts."
   },
   "explanation": "The strategy is profitable if the cost of the new packaging is less than the average value of damages avoided.",
   "estimatedTimeSeconds": 120
@@ -1460,7 +1460,7 @@
    },
    {
     "key": "C",
-    "text": "The charity received more donations from first-time donors this year."
+    "text": "The charity spent less on fundraising appeals this year than it did last year."
    },
    {
     "key": "D",
@@ -1468,7 +1468,7 @@
    },
    {
     "key": "E",
-    "text": "The charity's expenses rose along with its revenue."
+    "text": "A larger share of this year's donations were made online rather than by mail."
    }
   ],
   "correctAnswer": {
@@ -1477,9 +1477,9 @@
   },
   "distractorRationale": {
    "B": "Donors falling by a larger percentage than revenue rose would not explain how revenue could increase at all; it conflicts with the premise. The explanation is that fewer donors gave much larger average gifts.",
-   "C": "More first-time donors implies more donors, contradicting the premise that the number of donations fell. The discrepancy is resolved by a higher average donation size.",
+   "C": "Lower appeal spending could account for the drop in donations but leaves the rise in revenue entirely unexplained, so it resolves only half the puzzle. The discrepancy is explained by fewer donors giving much larger average gifts.",
    "D": "A trend of rising donations in previous years does not explain this year's rise despite fewer donations. The resolution is a larger average gift per donor.",
-   "E": "Rising expenses concern costs, not revenue, and do not explain how revenue grew with fewer donations. The explanation is a much higher average donation amount."
+   "E": "A shift in how gifts were submitted says nothing about their size, so revenue could not rise on that basis while donations fell. The explanation is a much higher average donation amount."
   },
   "explanation": "Fewer individual donations can produce more revenue if the average amount per donation has increased substantially.",
   "estimatedTimeSeconds": 105
@@ -1497,11 +1497,11 @@
   "choices": [
    {
     "key": "A",
-    "text": "all performers dislike earlier start times"
+    "text": "most commuters who now arrive late will begin attending performances regularly"
    },
    {
     "key": "B",
-    "text": "the theater sells snacks"
+    "text": "the earlier start time will not raise the theater's operating costs"
    },
    {
     "key": "C",
@@ -1509,11 +1509,11 @@
    },
    {
     "key": "D",
-    "text": "the new start time will reduce ticket prices"
+    "text": "the earlier start time will also increase the theater's ticket revenue"
    },
    {
     "key": "E",
-    "text": "parking is free near the theater"
+    "text": "commuters who arrive on time will return for future performances"
    }
   ],
   "correctAnswer": {
@@ -1521,10 +1521,10 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "The argument does not need all performers to dislike earlier times; performer preference is irrelevant to attendance. The required assumption is that commuters are a meaningful share of potential attendees.",
-   "B": "Whether the theater sells snacks has no bearing on whether an earlier start raises attendance. The needed assumption is that commuters make up an important share of the audience.",
-   "D": "An earlier start time does not imply lower ticket prices, and the argument never relies on price changes. The assumption is that commuters are a significant portion of attendees.",
-   "E": "Free parking is unrelated to the claim that an earlier start helps commuters arrive on time. The required assumption is that commuters are an important share of potential attendees."
+   "A": "The conclusion needs only some increase in attendance, so it does not require a majority of late-arriving commuters to become regulars. The required assumption is that commuters make up an important share of potential attendees.",
+   "B": "Operating costs bear on profit, while the conclusion is about attendance, which could rise whatever happens to costs. The needed assumption is that commuters are a meaningful share of the potential audience.",
+   "D": "Revenue is a different outcome from attendance, and the argument neither claims nor needs it. The assumption on which the attendance conclusion rests is that commuters are an important share of potential attendees.",
+   "E": "Repeat visits would be an added benefit, but the argument only needs commuters to attend at all once arriving is easier. The required assumption concerns commuters being a significant portion of potential attendees."
   },
   "explanation": "The argument depends on commuters representing a large enough share of the audience to influence total attendance.",
   "estimatedTimeSeconds": 105

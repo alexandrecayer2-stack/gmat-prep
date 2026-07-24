@@ -11,7 +11,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "Customers prefer loyalty cards to discount coupons."
+    "text": "Customers who visit the bakery frequently are more likely than others to sign up for a loyalty card."
    },
    {
     "key": "B",
@@ -23,11 +23,11 @@
    },
    {
     "key": "D",
-    "text": "Every customer signed up for the loyalty card."
+    "text": "Repeat visits were higher after the loyalty card was introduced than before it."
    },
    {
     "key": "E",
-    "text": "The bakery's prices matched those of competitors."
+    "text": "The higher level of repeat visits will persist in the months ahead."
    }
   ],
   "correctAnswer": {
@@ -35,10 +35,10 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "Whether customers like cards better than coupons is irrelevant; the owner only needs to rule out other causes of the rise, not compare promotion types.",
+   "A": "This describes self-selection running the opposite way — frequent visitors choosing the card — which would undercut the owner's causal claim rather than be required by it, so it cannot be an assumption the conclusion depends on. The owner must instead rule out other causes of the rise.",
    "C": "The profitability of repeat visits says nothing about what caused them to increase, which is the gap the assumption must fill.",
-   "D": "The conclusion does not require universal sign-up; even partial adoption could explain a rise, so this overstates what is assumed. The needed assumption is that no other factor caused the increase.",
-   "E": "Matching competitors' prices addresses competitiveness, not whether the card rather than some other change drove the rise in repeat visits."
+   "D": "This merely restates the evidence already given in the argument, and a stated premise cannot be the unstated assumption that bridges correlation and cause. The needed assumption is that no other factor produced the increase.",
+   "E": "The conclusion is about what caused an increase that has already happened, so whether the gain lasts is beside the point; the argument would stand even if visits fell back next month."
   },
   "explanation": "The owner attributes the rise solely to the card; this holds only if no other factor (a new product, more foot traffic, etc.) explains the increase. (B) states exactly that assumption.",
   "estimatedTimeSeconds": 105
@@ -55,7 +55,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "The lights are costly to maintain."
+    "text": "Officials had expected the decline in nighttime accidents to be larger than it turned out to be."
    },
    {
     "key": "B",
@@ -71,7 +71,7 @@
    },
    {
     "key": "E",
-    "text": "Neighboring towns also installed streetlights."
+    "text": "The decline in nighttime accidents was largest on the roads that received the most lights."
    }
   ],
   "correctAnswer": {
@@ -79,10 +79,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "Maintenance cost is irrelevant to whether the lights, rather than something else, reduced accidents; it attacks the policy's value, not the causal claim.",
+   "A": "A smaller-than-forecast decline is still a decline that the lights could have produced; falling short of a prediction offers no competing cause. Only the factory closure (D) supplies an alternative explanation.",
    "B": "Unchanged daytime counts are consistent with the lights working at night, so this fails to weaken the claim. The factory closure (D) supplies an alternative cause for the nighttime drop.",
    "C": "Drivers feeling safer is subjective and, if anything, weakly supports the lights; it does not provide an alternative cause for fewer accidents.",
-   "E": "What neighboring towns did has no bearing on why accidents fell on these particular roads."
+   "E": "Pairing more lighting with a bigger drop supports the officials' claim rather than weakening it, since it is exactly the pattern a real lighting effect would produce."
   },
   "explanation": "If far fewer cars were on the roads at night because the factory closed, the drop in accidents could be due to reduced exposure rather than the lights — undermining the causal claim.",
   "estimatedTimeSeconds": 105
@@ -103,7 +103,7 @@
    },
    {
     "key": "B",
-    "text": "The cereal tastes better than competing brands."
+    "text": "The eight-week study included participants of a wide range of ages and body types."
    },
    {
     "key": "C",
@@ -123,7 +123,7 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "Better taste does not show the cereal lowers cholesterol; it is irrelevant to the causal claim. A control group with no change (A) isolates the cereal as the cause.",
+   "B": "A varied sample bears on how broadly a result might generalize, not on whether the cereal rather than time or other habits caused the drop; with no comparison group the finding is unsupported no matter who was enrolled. A control group showing no change (A) is what isolates the cereal.",
    "C": "High fiber merely offers a possible mechanism, but it does not establish that this cereal actually produced the observed drop in this study.",
    "D": "That exercise can also lower cholesterol introduces an alternative cause, which weakens rather than strengthens the argument.",
    "E": "Confirming the study ran the full eight weeks restates a premise and adds no support for the cause-and-effect conclusion."
@@ -143,11 +143,11 @@
   "choices": [
    {
     "key": "A",
-    "text": "Every employee received a badge."
+    "text": "Everyone who completed the safety course received a badge."
    },
    {
     "key": "B",
-    "text": "Some contractors received badges."
+    "text": "The contractors were not eligible to take the safety course."
    },
    {
     "key": "C",
@@ -155,7 +155,7 @@
    },
    {
     "key": "D",
-    "text": "All badge holders are contractors."
+    "text": "Some people who are not contractors received badges."
    },
    {
     "key": "E",
@@ -167,9 +167,9 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "Nothing is stated about employees or who did complete the course, so a universal claim about employees cannot be deduced. Only that no contractor got a badge follows.",
-   "B": "This directly contradicts the premises: since no contractor completed the course, none could have received a badge.",
-   "D": "The premises say badge holders completed the course, not that they are contractors; this reverses and overreaches the given relationship.",
+   "A": "The premise makes completing the course necessary for a badge, not sufficient: some who completed it may have received nothing. This reverses the stated relationship.",
+   "B": "The statements say no contractor completed the course but give no reason why; ineligibility is one plausible story among many and is never asserted. All that follows is that no contractor received a badge.",
+   "D": "Nothing establishes that anyone at all received a badge; the premises are fully consistent with no badges having been issued, so this existence claim cannot be deduced.",
    "E": "Whether the course was mandatory is never addressed and cannot be inferred from the statements."
   },
   "explanation": "Since a badge requires completing the course and no contractor completed it, no contractor could have received a badge.",
@@ -231,7 +231,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "The company's past advertisements had won industry awards."
+    "text": "The money saved by cutting the advertising budget improved the company's profit margins this year."
    },
    {
     "key": "B",
@@ -243,7 +243,7 @@
    },
    {
     "key": "D",
-    "text": "The company hired a new marketing director this year."
+    "text": "The company's chief competitor increased its own advertising budget this year."
    },
    {
     "key": "E",
@@ -255,9 +255,9 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "Past award-winning ads do not explain why sales rose this year after the budget was cut; it concerns prior advertising quality, not the current paradox.",
+   "A": "Better margins follow from spending less; they are not a reason customers bought more. The result to be explained is the rise in sales, which higher margins do nothing to account for.",
    "C": "Saying advertising usually raises sales deepens the puzzle rather than resolving it, since the company spent less yet sold more.",
-   "D": "A new marketing director is too vague to explain the rise; it names no mechanism, whereas competitors raising prices (B) directly redirects customers.",
+   "D": "A rival advertising more makes the company's sales increase harder to account for, deepening the puzzle instead of resolving it. Competitors raising prices (B) is what sends customers to the company.",
    "E": "A rival's sales falling the previous year is about a different period and does not explain this year's increase."
   },
   "explanation": "A large shift of customers from competitors who raised prices explains how sales could rise even though the company spent less on advertising.",
@@ -279,7 +279,7 @@
    },
    {
     "key": "B",
-    "text": "When the new fees will take effect."
+    "text": "Whether downtown merchants believe the higher fees will drive customers away."
    },
    {
     "key": "C",
@@ -300,7 +300,7 @@
   },
   "distractorRationale": {
    "A": "Revenue raised measures a side effect, not whether higher fees actually cut the number of cars downtown, which is the plan's stated goal.",
-   "B": "The timing of the fees does not help judge whether they will reduce congestion. Whether drivers have alternatives (D) is what determines success.",
+   "B": "Merchants' beliefs concern a possible side effect on business, not whether fewer cars will come downtown, which is the plan's goal. Whether drivers have alternatives (D) is what settles that.",
    "C": "Knowing which streets are busiest describes the current problem but does not test whether the fee increase will change driving behavior.",
    "E": "Neighboring cities' fees are a comparison point, not evidence about how this city's drivers will respond."
   },
@@ -323,7 +323,7 @@
    },
    {
     "key": "B",
-    "text": "The program is shorter than the previous one."
+    "text": "Before the program began, the representatives who later completed it had weaker sales records than those who did not."
    },
    {
     "key": "C",
@@ -331,7 +331,7 @@
    },
    {
     "key": "D",
-    "text": "The representatives said they enjoyed the program."
+    "text": "Some representatives who completed the program still fall short of the company's sales targets."
    },
    {
     "key": "E",
@@ -343,9 +343,9 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "A shorter program does not undermine the causal claim; it concerns the program's length, not whether prior skill explains the performance gap.",
+   "B": "If the trained group started behind and now leads, the case for the program is stronger, not weaker; this rules out the preexisting-ability explanation rather than supplying it, as A does.",
    "C": "A companywide sales rise affects everyone equally and so cannot explain why the trained group specifically outperforms the others.",
-   "D": "Representatives enjoying the program speaks to satisfaction, not to whether the program, rather than preexisting ability, caused better performance.",
+   "D": "The conclusion is comparative — completers outperform non-completers — so a few completers missing an absolute target is entirely consistent with it and gives no rival cause for the gap.",
    "E": "That training is common in the industry is background and provides no alternative explanation for the gap. Selecting the most experienced reps (A) does."
   },
   "explanation": "If the strongest representatives were the ones chosen for the program, their superior performance may reflect prior skill, not the program — a selection bias that undercuts the causal claim.",
@@ -363,11 +363,11 @@
   "choices": [
    {
     "key": "A",
-    "text": "All paperbacks in the store are on sale."
+    "text": "Some paperbacks in the store are in the sale section."
    },
    {
     "key": "B",
-    "text": "No hardcover books are in the store."
+    "text": "Some hardcover books in the store are not in the sale section."
    },
    {
     "key": "C",
@@ -375,7 +375,7 @@
    },
    {
     "key": "D",
-    "text": "Some books in the sale section are hardcovers."
+    "text": "The store has more books outside the sale section than in it."
    },
    {
     "key": "E",
@@ -387,9 +387,9 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "This contradicts the premise that some paperbacks are not on sale, so it cannot follow.",
-   "B": "Nothing rules out hardcovers existing in the store; the premises only describe the sale section and paperbacks.",
-   "D": "Every sale-section book is a paperback, so claiming some are hardcovers directly contradicts the premise.",
+   "A": "Nothing guarantees that the sale section holds any books at all; 'every book in the sale section is a paperback' remains true of an empty section, so this cannot be deduced.",
+   "B": "The premises never establish that the store stocks any hardcovers, so a claim about existing hardcovers does not follow, however natural it feels.",
+   "D": "The premises guarantee only that at least one book lies outside the sale section; they say nothing about how many are inside, so the sale section could still be the larger group.",
    "E": "No information is given about the proportion of paperbacks, so 'most' cannot be inferred. Only that some books lie outside the sale section follows."
   },
   "explanation": "A paperback that is not on sale cannot be in the sale section, so at least one book in the store lies outside the sale section.",
@@ -407,7 +407,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "Bike lanes are popular with city residents."
+    "text": "Cities with the most bike lanes have obesity rates well below the national average."
    },
    {
     "key": "B",
@@ -431,7 +431,7 @@
    "value": "E"
   },
   "distractorRationale": {
-   "A": "Popularity of bike lanes does not show they reduce obesity; it is irrelevant to the causal claim about the correlation.",
+   "A": "This restates the very correlation the researcher already cites, in sharper form but with no added evidence of causation or of which came first. Obesity falling after lanes are added (E) supplies the causal direction.",
    "B": "That obese people rarely cycle suggests reverse causation or self-selection, which weakens rather than strengthens the argument.",
    "C": "Reduced car traffic is a different effect of bike lanes and does not connect them to lower obesity. Obesity falling after lanes are added (E) supports the causal direction.",
    "D": "Cycling burning calories is general background; it does not establish that adding bike lanes actually lowered obesity in these cities."
@@ -547,7 +547,7 @@
    },
    {
     "key": "C",
-    "text": "Every student will actually use the tablet provided."
+    "text": "Students in the district who do not own tablets score lower than those who do."
    },
    {
     "key": "D",
@@ -564,7 +564,7 @@
   },
   "distractorRationale": {
    "B": "Affordability concerns feasibility, not whether tablets cause higher scores; the plan can be assumed affordable yet still fail if tablets are not the true cause.",
-   "C": "Whether students use the tablets is a separate practical condition; the core assumption is that the tablet itself, not other advantages, produces the higher scores.",
+   "C": "This repeats the evidence the plan is built on rather than supplying the missing link, and a stated premise cannot be the assumption. The plan needs the tablets themselves, not the other advantages of the students who own them, to be producing the higher scores.",
    "D": "Teacher support relates to implementation, not to whether the correlation between tablet ownership and scores reflects causation.",
    "E": "How long the tablets last addresses durability, not the causal assumption that tablets, rather than students' other advantages, raise scores."
   },
@@ -595,7 +595,7 @@
    },
    {
     "key": "D",
-    "text": "Whether the new procedure speeds up the unloading of passengers as well."
+    "text": "Whether boarding times under the new procedure have improved since it was first introduced."
    },
    {
     "key": "E",
@@ -609,7 +609,7 @@
   "distractorRationale": {
    "A": "On-time departures measure a downstream benefit, not whether the new procedure itself is faster than the old; a fair head-to-head comparison (C) is what is needed.",
    "B": "What the fastest-boarding airlines use is an outside correlation that does not test this airline's own before-and-after claim.",
-   "D": "Speeding up unloading concerns a different process entirely and is irrelevant to evaluating the boarding-speed claim.",
+   "D": "Improvement within the new procedure over time shows only that crews grew practiced at it; it never compares the new procedure with the old one, which is what the airline's claim asserts. A like-for-like comparison (C) is what tests it.",
    "E": "Whether agents followed the procedure correctly matters only secondarily; the decisive issue is whether the two procedures were tested under comparable conditions."
   },
   "explanation": "A fair comparison requires similar conditions; if the procedures were tested on very different flights, any difference in boarding time may be due to those differences rather than the procedure.",

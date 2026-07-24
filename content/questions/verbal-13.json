@@ -12,7 +12,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "The bakery introduced a new logo."
+    "text": "The bakery's operating costs rose during the month it extended its hours."
    },
    {
     "key": "B",
@@ -20,7 +20,7 @@
    },
    {
     "key": "C",
-    "text": "Customers reported liking the smell of the bread."
+    "text": "The bakery kept its prices unchanged during the month after the extension."
    },
    {
     "key": "D",
@@ -36,8 +36,8 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "A new logo is a cosmetic change with no shown effect on sales, so it neither explains the revenue rise nor undercuts the hours claim; the weakener must supply an alternative cause, as the nearby bakery's closure does.",
-   "C": "Liking the smell is a vague positive detail that does not account for the timing of the increase; only an alternative cause for that month's revenue, like a competitor closing, weakens the argument.",
+   "A": "Higher costs affect profit, not the revenue figure the bakery cites, so the sales claim is untouched. The weakener must supply a rival cause for that month's revenue, as the nearby bakery's closure does.",
+   "C": "Steady prices eliminate one alternative explanation for the revenue rise, which helps the argument rather than undermining it. The argument is weakened by the competitor's closure diverting customers to this bakery.",
    "D": "One extra cashier speeds service but does not provide an independent reason sales rose that month; the real weakener offers a competing cause, namely the rival bakery's closure diverting customers.",
    "E": "A food festival could plausibly raise sales, but the stem points to the single best weakener; the competitor's closure directly redirects that bakery's own customers, making it the cleaner alternative cause. Treat this as a tempting near-miss and pick the most direct rival explanation."
   },
@@ -57,15 +57,15 @@
   "choices": [
    {
     "key": "A",
-    "text": "The dashboard will use bright colors."
+    "text": "The dashboard will cost less to maintain than the weekly meetings do."
    },
    {
     "key": "B",
-    "text": "Weekly meetings are always boring."
+    "text": "The time freed by cancelling the meetings will be spent on productive work."
    },
    {
     "key": "C",
-    "text": "The team works in the same office."
+    "text": "Other teams that replaced meetings with dashboards have reported saving time."
    },
    {
     "key": "D",
@@ -73,7 +73,7 @@
    },
    {
     "key": "E",
-    "text": "Management prefers dashboards to meetings."
+    "text": "The team's coordination currently depends mainly on what is discussed in the meetings."
    }
   ],
   "correctAnswer": {
@@ -81,10 +81,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "Bright colors are an irrelevant design detail; the claim's success hinges on the dashboard being checked and updated, which is what choice D supplies.",
-   "B": "Whether meetings are boring is a value judgment unrelated to whether the dashboard saves time without losing coordination; the needed assumption is that people will actually use it accurately.",
-   "C": "Being in the same office is not required for the dashboard plan to work; the argument instead depends on members consulting and updating the dashboard reliably.",
-   "E": "Management's preference does not bear on whether coordination is preserved; the load-bearing assumption is that the dashboard will be checked and kept accurate."
+   "A": "The claim is about saved time and preserved coordination, not budget, so relative maintenance cost is never required. The load-bearing assumption is that members will actually check the dashboard and keep it accurate.",
+   "B": "Time is saved the moment the meetings end, whatever the team does with it, so productive use is a hoped-for benefit rather than a requirement. The claim depends on members consulting and updating the dashboard reliably.",
+   "C": "Evidence from other teams could support the claim but is not something the argument must take for granted; support is not an assumption. The needed assumption is that this team will check and update the dashboard accurately.",
+   "E": "If coordination came largely from elsewhere the claim would be easier to sustain, so this is not required; the argument needs the dashboard to carry coordination, not the meetings to have carried it. The assumption is that members will read and update the dashboard reliably."
   },
   "explanation": "The argument assumes that the dashboard will actually be consulted and reliably updated.",
   "estimatedTimeSeconds": 90
@@ -106,11 +106,11 @@
    },
    {
     "key": "B",
-    "text": "Some patients preferred phone calls."
+    "text": "Patients who received the reminder texts said they found them helpful."
    },
    {
     "key": "C",
-    "text": "The clinic also painted the waiting room."
+    "text": "Missed appointments also declined at other clinics in the region during the same period."
    },
    {
     "key": "D",
@@ -118,7 +118,7 @@
    },
    {
     "key": "E",
-    "text": "The clinic saw more social-media followers."
+    "text": "The number of appointments the clinic scheduled rose after the texts began."
    }
   ],
   "correctAnswer": {
@@ -126,10 +126,10 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "A preference for phone calls says nothing about whether texts cut no-shows and if anything mildly undercuts the claim; the strengthener is a measured drop among the same patients.",
-   "C": "Painting the waiting room introduces a confound rather than support, since it offers a rival cause for any change; the real strengthener isolates the texts by tracking the same patients.",
+   "B": "Self-reported helpfulness is an opinion about the texts, not a measure of whether attendance actually improved. The strengthener is the season-adjusted drop in no-shows among the same patients.",
+   "C": "A region-wide decline points to a broader trend as the cause, undercutting rather than supporting the clinic's attribution to its texts. The real strengthener isolates the texts by tracking the same patients before and after.",
    "D": "Lower cost addresses budget, not effectiveness at reducing absences; to strengthen the causal claim you need the season-adjusted decline in no-shows.",
-   "E": "More social-media followers is unrelated to appointment attendance; the link is reinforced only by the same patients showing fewer no-shows after the texts."
+   "E": "More appointments booked is a volume measure and says nothing about the share that were missed. The claim is reinforced by the same patients showing a lower no-show rate after the texts."
   },
   "explanation": "A measured decrease in absences among the same patients directly reinforces the causal link.",
   "estimatedTimeSeconds": 105
@@ -147,11 +147,11 @@
   "choices": [
    {
     "key": "A",
-    "text": "All people who buy reusable bottles use them every day."
+    "text": "Most people who own reusable bottles carry one at least four days a week."
    },
    {
     "key": "B",
-    "text": "Reusable bottles eliminate the need for tap water."
+    "text": "Buying a reusable bottle causes people to carry water more often than they otherwise would."
    },
    {
     "key": "C",
@@ -163,7 +163,7 @@
    },
    {
     "key": "E",
-    "text": "The survey included only athletes."
+    "text": "Most of last year's buyers are still using the bottle they purchased then."
    }
   ],
   "correctAnswer": {
@@ -171,10 +171,10 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "Saying all buyers use bottles every day overstates the data, which only said most carry one on at least four days; the supportable inference is that many use them regularly.",
-   "B": "Eliminating the need for tap water is an unsupported leap about substitution; the survey only licenses the modest inference that many buyers use bottles regularly.",
+   "A": "The survey covered only last year's buyers, so it licenses nothing about bottle owners generally, a broader population. The supportable inference is that many recent buyers are using bottles regularly this year.",
+   "B": "The survey reports what buyers do, not what they would have done otherwise; the people who buy bottles may already have been frequent carriers. The safe inference is the modest one that many recent buyers use bottles regularly.",
    "D": "Whether most survey respondents bought last year is not stated; the data describe behavior among buyers, supporting only that many of them use bottles regularly.",
-   "E": "Nothing restricts the sample to athletes; that is fabricated detail, whereas the safe inference is that many recent buyers are using bottles regularly."
+   "E": "Respondents reported carrying a bottle, not the particular one bought last year, which may have been replaced or lost. What follows is only that many recent buyers are using bottles regularly this year."
   },
   "explanation": "The fact that the majority of buyers report frequent use allows us to infer regular usage among many of them, without generalizing to all.",
   "estimatedTimeSeconds": 105
