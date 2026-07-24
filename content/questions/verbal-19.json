@@ -1,0 +1,436 @@
+[
+ {
+  "id": "cr-hard-01",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "weaken",
+  "difficulty": "hard",
+  "passageOrStimulus": "Last year, a regional coffee chain replaced disposable plastic cups with compostable ones in all its stores. That same year, average revenue per store rose 12 percent, while comparable chains that did not switch saw revenue remain flat. Company executives concluded that the switch to compostable cups drove the revenue increase and are now expanding the initiative nationwide.",
+  "stem": "Which of the following, if true, most weakens the executives' argument?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "Average revenue per store at the chain increased by 12 percent in the year following the switch to compostable cups."
+   },
+   {
+    "key": "B",
+    "text": "The compostable cups cost the chain 18 percent more per unit than the plastic cups they replaced."
+   },
+   {
+    "key": "C",
+    "text": "That same year, the chain closed its ten lowest-traffic suburban locations and opened fifteen new stores in affluent downtown districts."
+   },
+   {
+    "key": "D",
+    "text": "Surveys show that a majority of the chain's customers say they would pay a premium for beverages served in environmentally sustainable packaging."
+   },
+   {
+    "key": "E",
+    "text": "Compostable cups fully decompose within 90 days under industrial composting conditions, unlike the plastic cups previously used."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "Restates the very premise the argument is built on; a number that already appears in the stimulus cannot itself weaken the causal claim drawn from it.",
+   "B": "Addresses per-unit cost, which bears on profit margin, not revenue. The argument concerns what drove revenue up, so a cost fact is out of scope.",
+   "D": "If anything, this supports the executives' causal story by supplying a plausible mechanism (customers valuing sustainability), so it strengthens rather than weakens the argument.",
+   "E": "A true fact about the cups' environmental properties has no bearing on why revenue rose; it doesn't engage the causal claim at all."
+  },
+  "explanation": "The executives infer causation from correlation: revenue rose the same year cups were switched. Choice C introduces a full alternative explanation — a shift in store portfolio toward higher-income, higher-traffic locations — that alone could explain a 12 percent rise in per-store revenue, independent of the cup switch. This directly attacks the causal link, which is the argument's core gap.",
+  "estimatedTimeSeconds": 130
+ },
+ {
+  "id": "cr-hard-02",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "strengthen",
+  "difficulty": "hard",
+  "passageOrStimulus": "In a recent study, hospital patients who took a daily probiotic supplement throughout their course of antibiotics developed antibiotic-associated diarrhea at half the rate of patients who did not take the supplement. Researchers concluded that the probiotic reduced diarrhea risk by helping preserve healthy gut bacteria disrupted by antibiotic treatment, and now recommend routine probiotic use for all hospitalized patients on antibiotics.",
+  "stem": "Which of the following, if true, most strengthens the researchers' conclusion?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "Patients in the study were randomly assigned to receive either the probiotic or a placebo, and the two groups were closely matched in age, illness severity, and the type of antibiotic prescribed."
+   },
+   {
+    "key": "B",
+    "text": "Patients who received the probiotic supplement developed antibiotic-associated diarrhea at half the rate of patients who did not receive it."
+   },
+   {
+    "key": "C",
+    "text": "Probiotic supplements cost significantly less per dose than most drugs used to treat antibiotic-associated diarrhea once it occurs."
+   },
+   {
+    "key": "D",
+    "text": "Patients who did not receive the probiotic were, on average, prescribed broad-spectrum antibiotics for longer durations than those who did."
+   },
+   {
+    "key": "E",
+    "text": "Gut bacteria play a well-documented role in regulating digestion and immune function throughout the body."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "distractorRationale": {
+   "B": "This simply repeats the study's finding stated in the stimulus; a premise cannot be used as its own support.",
+   "C": "Cost-effectiveness relative to treating diarrhea after the fact says nothing about whether the probiotic actually caused the lower diarrhea rate — that's a question of economics, not causation.",
+   "D": "This introduces a confound: if the comparison group also faced a known independent risk factor (longer, broader-spectrum antibiotic courses), the probiotic may not be responsible for the observed difference. This weakens rather than strengthens the causal claim.",
+   "E": "A general true fact about gut bacteria's importance doesn't establish that the probiotic — rather than some other factor — caused this particular study's result."
+  },
+  "explanation": "The researchers infer that the probiotic caused the lower diarrhea rate, but a simple group comparison like this is vulnerable to confounding: the two groups might have differed in ways (illness severity, antibiotic type, etc.) that independently affect diarrhea risk. Choice A rules out these confounds by establishing random assignment and comparable baseline characteristics, isolating the probiotic as the explanatory variable and directly strengthening the causal conclusion.",
+  "estimatedTimeSeconds": 130
+ },
+ {
+  "id": "cr-hard-03",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "assumption",
+  "difficulty": "hard",
+  "passageOrStimulus": "City officials observe that, citywide, neighborhoods with more streetlights per block have markedly lower rates of nighttime street crime than neighborhoods with fewer streetlights. Concluding that additional lighting deters crime by making offenders easier to see and identify, officials plan to install more streetlights in several high-crime neighborhoods, expecting nighttime crime rates there to fall substantially as a result.",
+  "stem": "Which of the following is an assumption on which the officials' plan depends?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "Additional streetlighting would deter nighttime crime more effectively than an equivalent investment in increased police patrols."
+   },
+   {
+    "key": "B",
+    "text": "Neighborhoods with more streetlights per block currently have lower rates of nighttime street crime than neighborhoods with fewer streetlights."
+   },
+   {
+    "key": "C",
+    "text": "Installing additional streetlights in the high-crime neighborhoods would raise property values in those neighborhoods."
+   },
+   {
+    "key": "D",
+    "text": "In several of the low-crime neighborhoods, streetlights were installed only after residents had organized neighborhood watch programs that had already reduced local crime rates."
+   },
+   {
+    "key": "E",
+    "text": "The neighborhoods with more streetlights do not also have some other crime-reducing advantage, such as heavier foot traffic or greater private security spending, that is largely absent from the high-crime neighborhoods slated for new lighting."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "E"
+  },
+  "distractorRationale": {
+   "A": "The plan only requires that added lighting reduce crime to some degree, not that it outperform every alternative such as policing; this comparison is stronger than what's needed and isn't assumed.",
+   "B": "This restates the correlation given in the stimulus. The officials' plan is built on this premise, not on an assumption that it's true — negating a stated premise isn't the same test as negating an assumption.",
+   "C": "Property values are a separate outcome from nighttime crime rates; even if this were false, the officials' crime-reduction plan could still succeed. It doesn't address the causal gap.",
+   "D": "This describes reverse causation — crime fell first, lighting came later — which, if true, would undercut the officials' causal claim rather than support it. An assumption must be something the argument needs to be true, not something that contradicts it."
+  },
+  "explanation": "The officials infer a causal, transferable effect ('lighting deters crime') from a citywide correlation, then assume that installing lights in the high-crime neighborhoods will reproduce the low crime rates seen elsewhere. The gap is that the well-lit, low-crime neighborhoods might have low crime for reasons other than lighting (wealth, foot traffic, private security) that the high-crime neighborhoods lack and that new streetlights won't provide. Choice E denies exactly this alternative explanation. Negation test: if the well-lit neighborhoods DO have some other crime-reducing advantage absent from the high-crime areas, adding lights there might not replicate the low crime rate, and the plan could fail — so E must be true for the conclusion to hold.",
+  "estimatedTimeSeconds": 145
+ },
+ {
+  "id": "cr-hard-04",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "inference",
+  "difficulty": "hard",
+  "passageOrStimulus": "Every firm in Country X's manufacturing sector that adopted robotic automation between 2015 and 2020 reduced its per-unit labor costs. However, among the firms that adopted automation during this period, only those that also invested heavily in workforce retraining maintained stable employment levels; firms that automated without retraining saw net job losses averaging 18 percent.",
+  "stem": "If the statements above are true, which of the following must also be true?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "Investing in workforce retraining causes automating firms to maintain stable employment levels."
+   },
+   {
+    "key": "B",
+    "text": "Some firms in Country X's manufacturing sector that reduced their per-unit labor costs between 2015 and 2020 also experienced net job losses."
+   },
+   {
+    "key": "C",
+    "text": "Firms in Country X's manufacturing sector that maintained stable employment levels automated without investing in workforce retraining."
+   },
+   {
+    "key": "D",
+    "text": "Most firms in Country X's manufacturing sector adopted robotic automation between 2015 and 2020."
+   },
+   {
+    "key": "E",
+    "text": "Firms outside Country X's manufacturing sector that adopted robotic automation between 2015 and 2020 also reduced their per-unit labor costs."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "The stimulus establishes only a pattern (retraining co-occurred with stable employment among automators); it never establishes that retraining is the causal mechanism responsible for that stability. A causal reading goes beyond what's stated.",
+   "C": "This is the reverse of what the stimulus says: automating firms maintained stable employment only if they also retrained. This choice asserts the opposite pairing and is directly contradicted by the premises rather than supported by them.",
+   "D": "The stimulus describes only the outcomes among firms that did adopt automation; it gives no information about what fraction of all manufacturing firms in Country X adopted automation at all.",
+   "E": "The stimulus is restricted to Country X's manufacturing sector. Nothing is said about automation's effects in any other sector, so this claim is entirely unsupported by the given information."
+  },
+  "explanation": "Combine the two statements: (1) every automating firm cut per-unit labor costs, and (2) firms that automated without retraining had net job losses averaging 18 percent — a negative average that requires at least one firm in that subgroup to have actually lost jobs. That firm belongs to the broader group of 'automating firms,' all of which (by statement 1) cut per-unit labor costs. So at least one firm both cut labor costs and lost jobs, making choice B a must-be-true conclusion. The difficulty lies in resisting the causal overreach in A and the reversed-logic trap in C, both of which sound like natural paraphrases but aren't strictly supported.",
+  "estimatedTimeSeconds": 150
+ },
+ {
+  "id": "cr-hard-05",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "flaw",
+  "difficulty": "hard",
+  "passageOrStimulus": "A business magazine examined the 50 highest-revenue startups founded in the past decade and found that 80 percent of them had founders who left college before graduating. The magazine concluded that dropping out of college substantially increases an aspiring entrepreneur's chances of eventually building a highly successful company, and it urged ambitious students to leave school and start businesses immediately.",
+  "stem": "The magazine's reasoning is most vulnerable to criticism on which of the following grounds?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "It relies on a sample of only 50 companies, too small to draw any general conclusion about entrepreneurship."
+   },
+   {
+    "key": "B",
+    "text": "It assumes that dropping out of college and building a highly successful company are associated among the 50 companies studied."
+   },
+   {
+    "key": "C",
+    "text": "It reverses cause and effect, treating a founder's eventual business success as the reason he or she originally dropped out of college."
+   },
+   {
+    "key": "D",
+    "text": "It draws a conclusion about the likelihood of success based only on a sample of already-successful companies, without any information about how many similarly founded companies (led by college dropouts) failed to become highly successful."
+   },
+   {
+    "key": "E",
+    "text": "It fails to establish that leaving college is a financially prudent decision for the typical college student."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "Fifty is a defensible number for examining 'the top 50 startups' as a defined group; the deeper problem isn't the sample's size but which population it was drawn from (only successes) — a flaw of selection, not scale.",
+   "B": "This just paraphrases the study's finding (a correlation observed within the sample) rather than identifying what's wrong with using that finding to infer an increased 'chance of success.'",
+   "C": "The argument's conclusion runs dropout-to-success, not success-to-dropout; nothing in the passage suggests the magazine believes success caused the dropout decision, so this describes an error the argument doesn't actually make.",
+   "E": "Whether leaving college is wise for an average student is a separate policy question from whether the magazine's data support its claim about the probability of entrepreneurial success; the argument's logical gap lies in its evidence, not in this unaddressed practical question."
+  },
+  "explanation": "The magazine samples only successful startups and finds most had dropout founders, then infers that dropping out raises one's odds of success. But to know whether dropping out raises the odds of success, one needs to compare the rate of success among dropout-founded startups to the rate among all startups (or at least non-dropout-founded ones) — including the presumably many dropout-founded startups that failed or never grew large. By sampling only from the successful tail, the magazine cannot support any claim about relative likelihood; this is the classic survivorship-bias flaw, precisely captured by D.",
+  "estimatedTimeSeconds": 135
+ },
+ {
+  "id": "cr-hard-06",
+  "section": "verbal",
+  "type": "critical_reasoning",
+  "topic": "evaluate",
+  "difficulty": "hard",
+  "passageOrStimulus": "Last quarter, an online clothing retailer eliminated its previous \\$6 fee for returning purchased items, offering free returns on all clothing orders instead. In the quarter following the change, the retailer's clothing sales revenue rose 22 percent compared with the same quarter the prior year. Executives concluded that eliminating the return fee drove the revenue increase and now plan to eliminate return fees across all other product categories.",
+  "stem": "Which of the following would be most useful to know in order to evaluate the executives' conclusion?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "What percentage increase in clothing sales revenue the retailer experienced in the quarter following the elimination of the return fee."
+   },
+   {
+    "key": "B",
+    "text": "How the retailer's profit margin on clothing sales changed after the return fee was eliminated."
+   },
+   {
+    "key": "C",
+    "text": "Whether competing online clothing retailers that did not change their return policies experienced a similar increase in clothing sales revenue over the same period."
+   },
+   {
+    "key": "D",
+    "text": "How many employees the retailer assigns to process merchandise returns."
+   },
+   {
+    "key": "E",
+    "text": "Whether most online shoppers, in general, say that free returns influence their choice of which retailer to buy from."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "This figure is already stated in the argument; being told it again provides no new information that would help assess whether the fee elimination, rather than something else, caused it.",
+   "B": "Profit margin depends on costs as well as revenue and is a different metric from the revenue increase the argument is trying to explain; learning about profit wouldn't tell us whether the return-fee change caused the reported revenue jump.",
+   "D": "Return-processing staffing levels have no bearing on why clothing sales revenue rose; neither answer to this question would change how well-supported the executives' causal claim is.",
+   "E": "Even if shoppers broadly value free returns, that general attitude doesn't establish that this retailer's specific 22 percent jump this quarter — rather than a seasonal upswing, a competitor's stumble, or a broader industry trend — was driven by the fee elimination. It doesn't isolate the cause of this particular result."
+  },
+  "explanation": "The executives attribute a 22 percent revenue increase entirely to the return-fee elimination, but the same quarter could have seen industry-wide demand shifts, seasonal effects, or broader economic trends that boosted clothing sales generally. Learning whether competitors who kept their fee-based policies unchanged saw a comparable increase directly tests this alternative: if they did, the fee change likely wasn't the (or the primary) driver; if they didn't, that strengthens the causal claim. Because the answer in either direction materially changes how much support the conclusion has, this is the single most useful question to ask — the hallmark of a correct evaluate answer.",
+  "estimatedTimeSeconds": 130
+ },
+ {
+  "id": "rc-newhard-1",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "main idea",
+  "difficulty": "hard",
+  "groupId": "rc-newhard-grp",
+  "orderIndex": 1,
+  "stem": "Which of the following best expresses the main point of the passage?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "Kin selection has been conclusively shown to be the superior framework for explaining altruism, since group-selection models, once formalized, add nothing beyond a relabeling of inclusive-fitness mathematics."
+   },
+   {
+    "key": "B",
+    "text": "Because the two frameworks yield identical predictions under sufficiently general assumptions, most evolutionary biologists have concluded that inclusive-fitness accounting should be replaced by multilevel selection models that better capture group-level variance."
+   },
+   {
+    "key": "C",
+    "text": "The debate between kin selection and group selection shows that mathematical models in evolutionary biology are reliable only to the extent that their underlying assumptions, such as additive gene action and weak selection, hold in real populations."
+   },
+   {
+    "key": "D",
+    "text": "Although kin-selection and multilevel-selection models can be shown to converge mathematically, biologists disagree about whether that convergence makes the choice between the frameworks inconsequential, since the frameworks appear to differ in the empirical questions they prompt researchers to pursue—a disagreement the mathematics itself does not settle."
+   },
+   {
+    "key": "E",
+    "text": "Because kin selection and multilevel selection cannot both accurately represent the same underlying biology, the persistence of the debate reflects biologists' failure to determine which model correctly describes how altruism evolves."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "distractorRationale": {
+   "A": "Overstated and one-sided: this is presented in the passage only as what kin-selection proponents 'have long maintained,' a position the passage immediately counters with the 'vocal minority' view that mathematical equivalence 'does not entail heuristic equivalence' — it is not the passage's conclusion.",
+   "B": "Unsupported: the passage never says biologists have concluded inclusive fitness 'should be replaced.' It states only that 'the dispute concerns what follows from' the frameworks' convergence, with no resolution or replacement described.",
+   "C": "Subtly out of scope: the point about assumptions like 'additive gene action, weak selection, negligible epistasis' is one argument used by critics of the equivalence claim, not the passage's overall thesis; it overgeneralizes a supporting detail into a claim about model reliability in general, when the passage's real concern is heuristic value.",
+   "E": "Mischaracterizes the debate as being about which model is factually 'correct,' but the passage explicitly states 'neither camp disputes' the mathematical convergence — the disagreement is about the practical/heuristic consequences of that convergence, not about determining a single correct description."
+  },
+  "explanation": "The correct answer synthesizes all three parts of the passage: paragraph 1's kin-selection view that group-selection adds 'no explanatory content' versus the minority's claim that formalisms can be 'mathematically equivalent' yet not 'heuristically equivalent'; paragraph 2's statement that 'neither camp disputes' the mathematical convergence, only 'what follows from that convergence'; and the final sentence's conclusion that this is 'perhaps unresolvable by further mathematics alone.' Only D combines all of these elements without overstating any single one.",
+  "estimatedTimeSeconds": 105
+ },
+ {
+  "id": "rc-newhard-2",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "detail",
+  "difficulty": "hard",
+  "groupId": "rc-newhard-grp",
+  "orderIndex": 2,
+  "stem": "According to the passage, critics of the equivalence argument contend that the mathematical convergence between kin selection and multilevel selection is limited by which of the following?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "The tendency of group-selection models to ignore migration rate and group size entirely, treating them as irrelevant to evolutionary outcomes."
+   },
+   {
+    "key": "B",
+    "text": "Its dependence on conditions, such as additive gene action, weak selection, and negligible epistasis, that critics say rarely hold in the field populations used as the debate's standard examples."
+   },
+   {
+    "key": "C",
+    "text": "The fact that inclusive-fitness mathematics has never been successfully applied to any real population, only to abstract theoretical models."
+   },
+   {
+    "key": "D",
+    "text": "Disagreement among architects of multilevel selection theory about whether within-group and between-group components of selection can be mathematically distinguished at all."
+   },
+   {
+    "key": "E",
+    "text": "The absence of any formal demonstration that the two frameworks predict the same allele frequencies under general assumptions."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "distractorRationale": {
+   "A": "Reversed: the passage says it is inclusive-fitness accounting that 'tends to treat as incidental rather than causal' variables like migration rate and group size; group-selection models are described as directing attention toward these variables, not ignoring them.",
+   "C": "Overstated and unsupported: the passage never claims inclusive-fitness mathematics has 'never' been applied to real populations; the critics' point concerns whether the equivalence's assumptions hold in field populations, not whether the framework has ever been applied at all.",
+   "D": "Not stated: the passage describes multilevel selection's architects as united in partitioning selection into within-group and between-group components, not disputing whether such a partition is possible.",
+   "E": "Contradicts the passage: it states 'the two frameworks can be shown to yield identical predicted trajectories' under general assumptions — this formal demonstration is granted by 'neither camp'; critics dispute the practical scope of the assumptions, not the existence of the proof."
+  },
+  "explanation": "The passage states directly that critics' argument 'depends on assumptions—additive gene action, weak selection, negligible epistasis—that rarely hold in the field populations from which the debate's canonical examples are drawn, so that formal equivalence in the abstract need not imply that either framework is dispensable in practice.' This matches B precisely.",
+  "estimatedTimeSeconds": 95
+ },
+ {
+  "id": "rc-newhard-3",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "inference",
+  "difficulty": "hard",
+  "groupId": "rc-newhard-grp",
+  "orderIndex": 3,
+  "stem": "The passage's mention that \"researchers sympathetic to inclusive fitness\" have made a concession about group-selection language most strongly supports which of the following inferences?",
+  "choices": [
+   {
+    "key": "A",
+    "text": "Some scientists who favor the kin-selection framework do not regard formal mathematical equivalence as sufficient grounds for treating the two frameworks as equally dispensable, since they acknowledge that group-selection language raises empirical questions their own framework does not typically raise."
+   },
+   {
+    "key": "B",
+    "text": "Researchers sympathetic to inclusive fitness now regard multilevel selection as a more empirically accurate description of how altruism evolves than kin selection."
+   },
+   {
+    "key": "C",
+    "text": "The concession indicates that the proof of mathematical equivalence between the two frameworks has since been found to contain an error."
+   },
+   {
+    "key": "D",
+    "text": "Because of this concession, most evolutionary biologists expect the debate to be settled once a single unified formalism is adopted."
+   },
+   {
+    "key": "E",
+    "text": "The concession applies only to questions about migration rate and not to any other variable mentioned in the passage."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "distractorRationale": {
+   "B": "Overstated: conceding that group-selection language surfaces useful empirical questions is not the same as conceding that multilevel selection is 'more empirically accurate'; the passage never equates heuristic usefulness with greater accuracy.",
+   "C": "Unsupported: nothing in the passage suggests the equivalence proof was ever found erroneous; the mathematical convergence is affirmed throughout, including in the sentence immediately before this concession is described.",
+   "D": "Contradicted by the passage's final sentence, which calls the underlying issue 'perhaps unresolvable by further mathematics alone,' the opposite of an expectation that a unified formalism will settle things.",
+   "E": "Too narrow: the concession is specifically tied to 'trait variance among groups,' not migration rate; migration rate and group size are mentioned earlier, in paragraph 1, in a different context (as variables group-selection models highlight), not as the subject of this particular concession."
+  },
+  "explanation": "The passage notes that even 'researchers sympathetic to inclusive fitness' concede group-selection language 'sometimes surfaces empirical questions... that kin-selection formalism rarely poses on its own terms.' Combined with paragraph 1's framing that kin-selection proponents claim group-selection language adds 'no explanatory content,' this concession implies that even sympathizers to that camp do not treat mathematical equivalence as settling the practical question of whether the alternative framework is dispensable — supporting inference A.",
+  "estimatedTimeSeconds": 110
+ },
+ {
+  "id": "rc-newhard-4",
+  "section": "verbal",
+  "type": "reading_comprehension",
+  "topic": "function",
+  "difficulty": "hard",
+  "groupId": "rc-newhard-grp",
+  "orderIndex": 4,
+  "stem": "In the context of the passage, the final sentence primarily serves to",
+  "choices": [
+   {
+    "key": "A",
+    "text": "suggest that ongoing empirical research will eventually reveal which of the two frameworks yields mathematically correct predictions."
+   },
+   {
+    "key": "B",
+    "text": "summarize the formal proof, described earlier in the passage, that kin selection and multilevel selection generate identical predictions under general assumptions."
+   },
+   {
+    "key": "C",
+    "text": "reframe the disagreement discussed earlier as an unresolved question about what criterion, formal parsimony or heuristic usefulness, should determine theory choice in a field where the representation adopted appears to influence which experiments researchers actually perform."
+   },
+   {
+    "key": "D",
+    "text": "concede that, despite the extended debate, the choice between kin-selection and multilevel-selection formalisms has no real effect on how biological research is conducted."
+   },
+   {
+    "key": "E",
+    "text": "criticize multilevel-selection theorists for resisting a sparer, gene-centered formalism that the passage suggests physicists would prefer."
+   }
+  ],
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "distractorRationale": {
+   "A": "Contradicted directly: the sentence calls the matter 'perhaps unresolvable by further mathematics alone,' the opposite of predicting that further research will reveal a mathematically correct answer.",
+   "B": "Misidentifies the sentence's function: it does not summarize the earlier proof of equivalence but instead poses a further, distinct normative question about which criterion should guide theory choice.",
+   "D": "Opposite of what the sentence states: it says the choice of representation 'demonstrably shapes which experiments get run,' meaning the choice does have a real effect on research practice.",
+   "E": "Overstated: the sentence poses the preference for 'the sparest sufficient formalism' as an open, unresolved question ('whether... should govern'), not as a criticism of multilevel-selection theorists; the passage maintains an evenhanded tone toward both camps throughout."
+  },
+  "explanation": "The final sentence pulls together the passage's two threads, the kin-selection camp's preference for the sparer gene-level formalism and the multilevel-selection camp's claim that formalism choice shapes what gets investigated, into an open question about which criterion (parsimony versus heuristic fruitfulness) should govern theory choice, explicitly framed as something mathematics alone cannot resolve. This matches C; it is a reframing/synthesizing move, not a summary, prediction, concession of irrelevance, or criticism.",
+  "estimatedTimeSeconds": 100
+ }
+]

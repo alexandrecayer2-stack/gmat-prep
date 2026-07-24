@@ -1,0 +1,1523 @@
+[
+ {
+  "id": "ta-hard-01",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "The table shows annual revenue, expenses, and headcount for seven stores in a retail chain, grouped by region. Profit margin for a store is defined as (Revenue − Expenses) ÷ Revenue. You may sort the table. For each statement, select True if it can be determined to be true from the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Regional Store Performance ($ thousands)",
+    "columns": [
+     {
+      "key": "store",
+      "label": "Store",
+      "numeric": false
+     },
+     {
+      "key": "region",
+      "label": "Region",
+      "numeric": false
+     },
+     {
+      "key": "revenue",
+      "label": "Revenue ($000)",
+      "numeric": true
+     },
+     {
+      "key": "expenses",
+      "label": "Expenses ($000)",
+      "numeric": true
+     },
+     {
+      "key": "employees",
+      "label": "Employees",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "store": "Aurora",
+      "region": "North",
+      "revenue": 420,
+      "expenses": 336,
+      "employees": 18
+     },
+     {
+      "store": "Brighton",
+      "region": "North",
+      "revenue": 180,
+      "expenses": 153,
+      "employees": 9
+     },
+     {
+      "store": "Cedar",
+      "region": "South",
+      "revenue": 560,
+      "expenses": 420,
+      "employees": 22
+     },
+     {
+      "store": "Dunmore",
+      "region": "South",
+      "revenue": 240,
+      "expenses": 204,
+      "employees": 12
+     },
+     {
+      "store": "Elkridge",
+      "region": "South",
+      "revenue": 90,
+      "expenses": 81,
+      "employees": 6
+     },
+     {
+      "store": "Fairview",
+      "region": "West",
+      "revenue": 310,
+      "expenses": 248,
+      "employees": 14
+     },
+     {
+      "store": "Glenwood",
+      "region": "West",
+      "revenue": 150,
+      "expenses": 126,
+      "employees": 8
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The company-wide profit margin, computed as total profit (across all 7 stores) divided by total revenue, is greater than the simple (unweighted) average of the seven individual store profit margins."
+   },
+   {
+    "key": "s2",
+    "text": "More than half of the stores have a profit margin greater than 15%."
+   },
+   {
+    "key": "s3",
+    "text": "The simple average profit margin of the North region stores is higher than the simple average profit margin of the West region stores."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "True",
+    "s3": "False"
+   }
+  },
+  "explanation": "**s1 — True.** Individual margins are Aurora 20%, Brighton 15%, Cedar 25%, Dunmore 15%, Elkridge 10%, Fairview 20%, Glenwood 16%; the simple average is 121/7 ≈ 17.29%. But the revenue-weighted (company-wide) margin is total profit ÷ total revenue = 382 ÷ 1950 ≈ 19.59%, since the two highest-margin stores (Cedar, 25%, and Aurora, 20%) also carry large revenue, pulling the weighted figure above the simple average. 19.59% > 17.29%, so True. **s2 — True.** Margins above 15% (strictly): Aurora (20%), Cedar (25%), Fairview (20%), Glenwood (16%) = 4 stores. Brighton and Dunmore sit exactly at 15%, which does not satisfy \"greater than 15%.\" 4 out of 7 is more than half, so True. **s3 — False.** North stores: Aurora (20%) and Brighton (15%), average = 17.5%. West stores: Fairview (20%) and Glenwood (16%), average = 18.0%. Since 17.5% < 18.0%, the statement is False — West's simple average is actually slightly higher.",
+  "answerCheck": "(function(){var withMargin=rows.map(r=>Object.assign({},r,{margin:(r.revenue-r.expenses)/r.revenue*100}));var totalRev=sum(rows.map(r=>r.revenue));var totalProfit=sum(rows.map(r=>r.revenue-r.expenses));var weightedMargin=totalProfit/totalRev*100;var simpleAvgMargin=sum(withMargin.map(r=>r.margin))/withMargin.length;var s1=weightedMargin>simpleAvgMargin;var s2=count(withMargin,r=>r.margin>15)>withMargin.length/2;var north=withMargin.filter(r=>r.region==='North');var west=withMargin.filter(r=>r.region==='West');var northAvg=sum(north.map(r=>r.margin))/north.length;var westAvg=sum(west.map(r=>r.margin))/west.length;var s3=northAvg>westAvg;return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()",
+  "estimatedTimeSeconds": 190
+ },
+ {
+  "id": "ta-hard-02",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "The table shows results from seven sites in a clinical drug trial: number of participants, number who responded positively to treatment, and follow-up duration in months. Response rate for a site is defined as Responders ÷ Participants. You may sort the table. For each statement, select True if it can be determined to be true from the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Clinical Trial Site Results",
+    "columns": [
+     {
+      "key": "site",
+      "label": "Site",
+      "numeric": false
+     },
+     {
+      "key": "region",
+      "label": "Region",
+      "numeric": false
+     },
+     {
+      "key": "participants",
+      "label": "Participants",
+      "numeric": true
+     },
+     {
+      "key": "responders",
+      "label": "Responders",
+      "numeric": true
+     },
+     {
+      "key": "followUp",
+      "label": "Follow-up (months)",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "site": "Site A",
+      "region": "East",
+      "participants": 140,
+      "responders": 98,
+      "followUp": 6
+     },
+     {
+      "site": "Site B",
+      "region": "East",
+      "participants": 85,
+      "responders": 43,
+      "followUp": 6
+     },
+     {
+      "site": "Site C",
+      "region": "West",
+      "participants": 120,
+      "responders": 60,
+      "followUp": 12
+     },
+     {
+      "site": "Site D",
+      "region": "West",
+      "participants": 200,
+      "responders": 120,
+      "followUp": 6
+     },
+     {
+      "site": "Site E",
+      "region": "South",
+      "participants": 60,
+      "responders": 31,
+      "followUp": 12
+     },
+     {
+      "site": "Site F",
+      "region": "South",
+      "participants": 150,
+      "responders": 75,
+      "followUp": 6
+     },
+     {
+      "site": "Site G",
+      "region": "North",
+      "participants": 95,
+      "responders": 48,
+      "followUp": 12
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "In more than half of the sites, the response rate exceeds 50%."
+   },
+   {
+    "key": "s2",
+    "text": "The pooled response rate across all participants (total responders ÷ total participants) is higher than the simple average of the seven individual site response rates."
+   },
+   {
+    "key": "s3",
+    "text": "The pooled response rate of the West region sites (Site C and Site D combined) is higher than the pooled response rate of the East region sites (Site A and Site B combined)."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "True",
+    "s3": "False"
+   }
+  },
+  "explanation": "**s1 — True.** Response rates: Site A 70%, Site B ≈ 50.59%, Site C = 50%, Site D 60%, Site E ≈ 51.67%, Site F = 50%, Site G ≈ 50.53%. Sites C and F sit at exactly 50%, which does not \"exceed\" 50%. That leaves A, B, D, E, G = 5 of 7 sites exceeding 50%, which is more than half, so True. **s2 — True.** Total responders = 98+43+60+120+31+75+48 = 475; total participants = 140+85+120+200+60+150+95 = 850; pooled rate = 475/850 ≈ 55.88%. The simple average of the seven site rates ≈ 54.68%. Since the largest sites (Site A at 70% with 140 participants, and Site D at 60% with 200 participants) have above-average rates, the pooled rate is pulled above the simple average: 55.88% > 54.68%, True. **s3 — False.** West pooled: (60+120)/(120+200) = 180/320 = 56.25%. East pooled: (98+43)/(140+85) = 141/225 ≈ 62.67%. Since 56.25% < 62.67%, West's combined rate is actually lower, so the statement is False.",
+  "answerCheck": "(function(){var withRate=rows.map(r=>Object.assign({},r,{rate:r.responders/r.participants*100}));var s1=count(withRate,r=>r.rate>50)>withRate.length/2;var totalResp=sum(rows.map(r=>r.responders));var totalPart=sum(rows.map(r=>r.participants));var pooledRate=totalResp/totalPart*100;var simpleAvgRate=sum(withRate.map(r=>r.rate))/withRate.length;var s2=pooledRate>simpleAvgRate;var west=rows.filter(r=>r.site==='Site C'||r.site==='Site D');var east=rows.filter(r=>r.site==='Site A'||r.site==='Site B');var westPooled=sum(west.map(r=>r.responders))/sum(west.map(r=>r.participants))*100;var eastPooled=sum(east.map(r=>r.responders))/sum(east.map(r=>r.participants))*100;var s3=westPooled>eastPooled;return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()",
+  "estimatedTimeSeconds": 195
+ },
+ {
+  "id": "ta-hard-03",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "The table shows quarterly shipping data for seven distribution warehouses: total orders shipped, the number shipped on time, and total shipping cost. On-time rate is On-Time Shipped ÷ Orders Shipped; cost per order is Total Cost ÷ Orders Shipped. You may sort the table. For each statement, select True if it can be determined to be true from the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Warehouse Shipping Performance (Quarterly)",
+    "columns": [
+     {
+      "key": "warehouse",
+      "label": "Warehouse",
+      "numeric": false
+     },
+     {
+      "key": "region",
+      "label": "Region",
+      "numeric": false
+     },
+     {
+      "key": "ordersShipped",
+      "label": "Orders Shipped",
+      "numeric": true
+     },
+     {
+      "key": "onTimeShipped",
+      "label": "On-Time Shipped",
+      "numeric": true
+     },
+     {
+      "key": "totalCost",
+      "label": "Total Cost ($)",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "warehouse": "Denver",
+      "region": "West",
+      "ordersShipped": 4200,
+      "onTimeShipped": 3822,
+      "totalCost": 88200
+     },
+     {
+      "warehouse": "Atlanta",
+      "region": "South",
+      "ordersShipped": 5600,
+      "onTimeShipped": 4928,
+      "totalCost": 126000
+     },
+     {
+      "warehouse": "Newark",
+      "region": "East",
+      "ordersShipped": 3100,
+      "onTimeShipped": 2945,
+      "totalCost": 77500
+     },
+     {
+      "warehouse": "Dallas",
+      "region": "South",
+      "ordersShipped": 4800,
+      "onTimeShipped": 4176,
+      "totalCost": 94800
+     },
+     {
+      "warehouse": "Phoenix",
+      "region": "West",
+      "ordersShipped": 2500,
+      "onTimeShipped": 2325,
+      "totalCost": 60500
+     },
+     {
+      "warehouse": "Seattle",
+      "region": "West",
+      "ordersShipped": 3900,
+      "onTimeShipped": 3510,
+      "totalCost": 79950
+     },
+     {
+      "warehouse": "Miami",
+      "region": "South",
+      "ordersShipped": 5000,
+      "onTimeShipped": 4450,
+      "totalCost": 94500
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The warehouse with the highest on-time delivery rate also has the lowest cost per order among the seven warehouses."
+   },
+   {
+    "key": "s2",
+    "text": "More than half of the warehouses have a cost per order below $22."
+   },
+   {
+    "key": "s3",
+    "text": "Every warehouse with an on-time rate of at least 90% has a cost per order above $22."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "False",
+    "s2": "True",
+    "s3": "False"
+   }
+  },
+  "explanation": "**s1 — False.** On-time rates: Denver 91%, Atlanta 88%, Newark 95%, Dallas 87%, Phoenix 93%, Seattle 90%, Miami 89%. Newark has the highest rate (95%). Cost per order: Denver $21.00, Atlanta $22.50, Newark $25.00, Dallas $19.75, Phoenix $24.20, Seattle $20.50, Miami $18.90. Newark's cost per order ($25.00) is actually the *highest* of all seven, not the lowest (Miami, $18.90, is lowest) — the most reliable warehouse is also the most expensive per order, so False. **s2 — True.** Costs below $22: Denver ($21.00), Dallas ($19.75), Seattle ($20.50), Miami ($18.90) = 4 warehouses. That's more than half of 7, so True. **s3 — False.** Warehouses with on-time rate ≥ 90%: Denver (91%, $21.00), Newark (95%, $25.00), Phoenix (93%, $24.20), Seattle (90%, $20.50). Denver's cost per order is $21.00, which is not above $22, so the statement fails for Denver — False.",
+  "answerCheck": "(function(){var withRates=rows.map(r=>Object.assign({},r,{onTimeRate:r.onTimeShipped/r.ordersShipped*100,costPerOrder:r.totalCost/r.ordersShipped}));var bestOnTime=withRates.reduce((a,b)=>b.onTimeRate>a.onTimeRate?b:a);var lowestCost=withRates.reduce((a,b)=>b.costPerOrder<a.costPerOrder?b:a);var s1=bestOnTime.warehouse===lowestCost.warehouse;var s2=count(withRates,r=>r.costPerOrder<22)>withRates.length/2;var qualifying=withRates.filter(r=>r.onTimeRate>=90);var s3=qualifying.every(r=>r.costPerOrder>22);return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()",
+  "estimatedTimeSeconds": 200
+ },
+ {
+  "id": "ta-hard-04",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "The table shows 2010 and 2020 population figures and 2020 median age for seven U.S. cities. Population growth rate is defined as (2020 Population − 2010 Population) ÷ 2010 Population. You may sort the table. For each statement, select True if it can be determined to be true from the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "City Population Growth, 2010–2020",
+    "columns": [
+     {
+      "key": "city",
+      "label": "City",
+      "numeric": false
+     },
+     {
+      "key": "region",
+      "label": "Region",
+      "numeric": false
+     },
+     {
+      "key": "pop2010",
+      "label": "Population (2010)",
+      "numeric": true
+     },
+     {
+      "key": "pop2020",
+      "label": "Population (2020)",
+      "numeric": true
+     },
+     {
+      "key": "medianAge",
+      "label": "Median Age (2020)",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "city": "Riverton",
+      "region": "Midwest",
+      "pop2010": 82000,
+      "pop2020": 94300,
+      "medianAge": 34.2
+     },
+     {
+      "city": "Fairhaven",
+      "region": "Northeast",
+      "pop2010": 145000,
+      "pop2020": 151700,
+      "medianAge": 41.5
+     },
+     {
+      "city": "Brookstone",
+      "region": "South",
+      "pop2010": 60000,
+      "pop2020": 81000,
+      "medianAge": 29.8
+     },
+     {
+      "city": "Ashford",
+      "region": "West",
+      "pop2010": 210000,
+      "pop2020": 246000,
+      "medianAge": 36.0
+     },
+     {
+      "city": "Millbrook",
+      "region": "Midwest",
+      "pop2010": 45000,
+      "pop2020": 51750,
+      "medianAge": 38.7
+     },
+     {
+      "city": "Cedar Falls",
+      "region": "South",
+      "pop2010": 98000,
+      "pop2020": 101000,
+      "medianAge": 44.1
+     },
+     {
+      "city": "Port Elizabeth",
+      "region": "West",
+      "pop2010": 130000,
+      "pop2020": 163800,
+      "medianAge": 31.5
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "Exactly two cities have a population growth rate above 15% AND a median age below 35."
+   },
+   {
+    "key": "s2",
+    "text": "The city with the highest 2020 population also has the highest median age."
+   },
+   {
+    "key": "s3",
+    "text": "More than half of the cities had a 2020 population exceeding 100,000."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "True",
+    "s2": "False",
+    "s3": "True"
+   }
+  },
+  "explanation": "**s1 — True.** Growth rates: Riverton 15.0%, Fairhaven ≈ 4.62%, Brookstone 35.0%, Ashford ≈ 17.14%, Millbrook 15.0%, Cedar Falls ≈ 3.06%, Port Elizabeth 26.0%. Riverton and Millbrook sit at exactly 15%, which does not satisfy \"above 15%.\" That leaves Brookstone, Ashford, and Port Elizabeth above 15%. Of those, checking median age below 35: Brookstone (29.8, yes), Ashford (36.0, no — fails), Port Elizabeth (31.5, yes). Exactly two cities (Brookstone and Port Elizabeth) satisfy both conditions, so True. **s2 — False.** The highest 2020 population is Ashford (246,000), with median age 36.0. But the highest median age belongs to Cedar Falls (44.1), a much smaller city. Since the highest-population city is not the highest-median-age city, this is False. **s3 — True.** 2020 populations exceeding 100,000: Fairhaven (151,700), Ashford (246,000), Cedar Falls (101,000), Port Elizabeth (163,800) = 4 cities. That's more than half of 7, so True.",
+  "answerCheck": "(function(){var withGrowth=rows.map(r=>Object.assign({},r,{growth:(r.pop2020-r.pop2010)/r.pop2010*100}));var qualifying=withGrowth.filter(r=>r.growth>15&&r.medianAge<35);var s1=qualifying.length===2;var highestPop=rows.reduce((a,b)=>b.pop2020>a.pop2020?b:a);var highestAge=rows.reduce((a,b)=>b.medianAge>a.medianAge?b:a);var s2=highestPop.city===highestAge.city;var s3=count(rows,r=>r.pop2020>100000)>rows.length/2;return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()",
+  "estimatedTimeSeconds": 200
+ },
+ {
+  "id": "ta-hard-05",
+  "section": "data_insights",
+  "type": "table_analysis",
+  "topic": "table analysis",
+  "difficulty": "hard",
+  "stem": "The table shows department-level HR summary statistics at a company: number of employees, the average annual salary within the department, average years of experience, total training hours logged by the department, and average client/manager rating (out of 5). All salary and rating figures are department averages, not individual employee records. You may sort the table. For each statement, select True if it can be determined to be true from the data, and False otherwise.",
+  "assets": {
+   "table": {
+    "sortable": true,
+    "caption": "Department Compensation Summary",
+    "columns": [
+     {
+      "key": "department",
+      "label": "Department",
+      "numeric": false
+     },
+     {
+      "key": "numEmployees",
+      "label": "Employees",
+      "numeric": true
+     },
+     {
+      "key": "avgSalary",
+      "label": "Avg. Salary ($)",
+      "numeric": true
+     },
+     {
+      "key": "avgYearsExp",
+      "label": "Avg. Years Experience",
+      "numeric": true
+     },
+     {
+      "key": "totalTrainingHours",
+      "label": "Total Training Hours",
+      "numeric": true
+     },
+     {
+      "key": "avgRating",
+      "label": "Avg. Rating (/5)",
+      "numeric": true
+     }
+    ],
+    "rows": [
+     {
+      "department": "Sales",
+      "numEmployees": 24,
+      "avgSalary": 68000,
+      "avgYearsExp": 4.2,
+      "totalTrainingHours": 480,
+      "avgRating": 3.8
+     },
+     {
+      "department": "Engineering",
+      "numEmployees": 35,
+      "avgSalary": 98000,
+      "avgYearsExp": 5.6,
+      "totalTrainingHours": 910,
+      "avgRating": 4.1
+     },
+     {
+      "department": "Support",
+      "numEmployees": 18,
+      "avgSalary": 54000,
+      "avgYearsExp": 3.1,
+      "totalTrainingHours": 396,
+      "avgRating": 4.4
+     },
+     {
+      "department": "Marketing",
+      "numEmployees": 12,
+      "avgSalary": 71000,
+      "avgYearsExp": 4.8,
+      "totalTrainingHours": 204,
+      "avgRating": 3.9
+     },
+     {
+      "department": "Finance",
+      "numEmployees": 15,
+      "avgSalary": 89000,
+      "avgYearsExp": 6.3,
+      "totalTrainingHours": 255,
+      "avgRating": 4.05
+     },
+     {
+      "department": "HR",
+      "numEmployees": 9,
+      "avgSalary": 64000,
+      "avgYearsExp": 5.0,
+      "totalTrainingHours": 162,
+      "avgRating": 4.2
+     }
+    ]
+   },
+   "dichotomous": {
+    "labels": [
+     "True",
+     "False"
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "s1",
+    "text": "The company-wide average salary, weighted by department headcount, exceeds $80,000."
+   },
+   {
+    "key": "s2",
+    "text": "Exactly two departments have both an average salary above $70,000 AND an average rating above 4.0."
+   },
+   {
+    "key": "s3",
+    "text": "The single highest-paid individual employee in the company works in the Engineering department."
+   }
+  ],
+  "correctAnswer": {
+   "format": "dichotomous",
+   "value": {
+    "s1": "False",
+    "s2": "True",
+    "s3": "False"
+   }
+  },
+  "explanation": "**s1 — False.** Total payroll = (68000×24)+(98000×35)+(54000×18)+(71000×12)+(89000×15)+(64000×9) = 1,632,000+3,430,000+972,000+852,000+1,335,000+576,000 = 8,797,000. Total employees = 24+35+18+12+15+9 = 113. Weighted average = 8,797,000 ÷ 113 ≈ $77,850, which is below $80,000, so False (even though Engineering, the largest and highest-paid department, pulls the weighted average above the simple average of $74,000, it's still not enough to clear $80,000). **s2 — True.** Departments with avg salary above $70,000: Engineering ($98,000), Marketing ($71,000), Finance ($89,000). Of these, checking avg rating above 4.0: Engineering (4.1, yes), Marketing (3.9, no — fails), Finance (4.05, yes). Exactly two departments (Engineering and Finance) satisfy both conditions, so True. **s3 — False.** The table only reports department-level averages, not individual salaries. Engineering has the highest average salary, but averages reveal nothing about the spread of individual salaries within a department — it's entirely possible that a single individual in a smaller, lower-average department (e.g., Finance) out-earns every individual in Engineering. This cannot be determined from the data shown, so False.",
+  "answerCheck": "(function(){var totalPayroll=sum(rows.map(r=>r.avgSalary*r.numEmployees));var totalEmp=sum(rows.map(r=>r.numEmployees));var weightedAvgSalary=totalPayroll/totalEmp;var s1=weightedAvgSalary>80000;var qualifying=rows.filter(r=>r.avgSalary>70000&&r.avgRating>4.0);var s2=qualifying.length===2;var s3=false;return (s1===(answer.s1==='True'))&&(s2===(answer.s2==='True'))&&(s3===(answer.s3==='True'));})()",
+  "estimatedTimeSeconds": 200
+ },
+ {
+  "id": "gi-hard-01",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "hard",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Annual Revenue, Meridian Robotics (2017–2023)",
+    "xKey": "year",
+    "xLabel": "Year",
+    "yLabel": "Revenue ($ millions)",
+    "series": [
+     {
+      "key": "revenue",
+      "label": "Revenue ($M)"
+     }
+    ],
+    "data": [
+     {
+      "year": "2017",
+      "revenue": 34
+     },
+     {
+      "year": "2018",
+      "revenue": 71
+     },
+     {
+      "year": "2019",
+      "revenue": 79
+     },
+     {
+      "year": "2020",
+      "revenue": 65
+     },
+     {
+      "year": "2021",
+      "revenue": 84
+     },
+     {
+      "year": "2022",
+      "revenue": 96
+     },
+     {
+      "year": "2023",
+      "revenue": 101
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "The two consecutive years between which Meridian Robotics' revenue increased by the largest amount were",
+     "after": ".",
+     "options": [
+      {
+       "value": "2017–2018"
+      },
+      {
+       "value": "2018–2019"
+      },
+      {
+       "value": "2019–2020"
+      },
+      {
+       "value": "2020–2021"
+      },
+      {
+       "value": "2021–2022"
+      },
+      {
+       "value": "2022–2023"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "From 2017 to 2023, Meridian Robotics' revenue grew by approximately",
+     "after": ".",
+     "options": [
+      {
+       "value": "50%"
+      },
+      {
+       "value": "100%"
+      },
+      {
+       "value": "150%"
+      },
+      {
+       "value": "200%"
+      },
+      {
+       "value": "250%"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "2017–2018",
+    "b2": "200%"
+   }
+  },
+  "explanation": "Year-over-year changes in revenue are: 2017→2018: +37 (34→71); 2018→2019: +8; 2019→2020: −14; 2020→2021: +19; 2021→2022: +12; 2022→2023: +5. The largest increase, +37M, occurred between 2017 and 2018 — note this is NOT the year with the highest revenue (2023) or the most recent large jump; revenue actually grew fastest early on, then decelerated. For the second blank, total growth from 2017 (34) to 2023 (101) is (101−34)/34 = 67/34 ≈ 197.1%, which rounds to the closest listed option, 200%.",
+  "estimatedTimeSeconds": 165,
+  "answerCheck": "(function(){var maxI=0,maxD=-Infinity;for(var i=1;i<data.length;i++){var d=data[i].revenue-data[i-1].revenue;if(d>maxD){maxD=d;maxI=i;}}var label=data[maxI-1].year+\"\\u2013\"+data[maxI].year;return answer.b1===label;})() && (function(){var pct=(data[data.length-1].revenue-data[0].revenue)/data[0].revenue*100;var opts=[50,100,150,200,250];var closest=opts.reduce(function(a,b){return Math.abs(b-pct)<Math.abs(a-pct)?b:a;});return answer.b2===(closest+\"%\");})()"
+ },
+ {
+  "id": "gi-hard-02",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "hard",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Quarterly Marketing Budget Allocation by Channel",
+    "xKey": "channel",
+    "xLabel": "Channel",
+    "yLabel": "Budget ($ thousands)",
+    "series": [
+     {
+      "key": "budget",
+      "label": "Budget ($K)"
+     }
+    ],
+    "data": [
+     {
+      "channel": "Social Media",
+      "budget": 130
+     },
+     {
+      "channel": "Search Ads",
+      "budget": 120
+     },
+     {
+      "channel": "Email",
+      "budget": 45
+     },
+     {
+      "channel": "Content",
+      "budget": 50
+     },
+     {
+      "channel": "Events",
+      "budget": 125
+     },
+     {
+      "channel": "Affiliate",
+      "budget": 30
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "The channel whose budget represents the amount closest to one-quarter (25%) of the total marketing budget is",
+     "after": ".",
+     "options": [
+      {
+       "value": "Social Media"
+      },
+      {
+       "value": "Search Ads"
+      },
+      {
+       "value": "Email"
+      },
+      {
+       "value": "Content"
+      },
+      {
+       "value": "Events"
+      },
+      {
+       "value": "Affiliate"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "The Social Media budget is approximately",
+     "after": "the Affiliate budget.",
+     "options": [
+      {
+       "value": "2 times"
+      },
+      {
+       "value": "3 times"
+      },
+      {
+       "value": "4 times"
+      },
+      {
+       "value": "5 times"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "Events",
+    "b2": "4 times"
+   }
+  },
+  "explanation": "Total budget = 130+120+45+50+125+30 = 500 (in thousands of dollars). As a share of total: Social Media 130/500=26%, Search Ads 120/500=24%, Email 9%, Content 10%, Events 125/500=25% exactly, Affiliate 6%. Both Social Media (26%) and Search Ads (24%) are only 1 point off 25%, but Events matches 25% exactly, making it the closest — the largest bar (Social Media) is a trap since it is NOT the closest to one-quarter. For the second blank, Social Media (130) / Affiliate (30) = 4.33, which rounds to 4 times; a student who instead compares Social Media to the smallest-looking gap or misreads the ratio might be tempted by 5 times, but 4.33 is closer to 4.",
+  "estimatedTimeSeconds": 170,
+  "answerCheck": "(function(){var total=data.reduce(function(s,d){return s+d.budget;},0);var best=data[0],bestDiff=Math.abs(data[0].budget/total*100-25);for(var i=0;i<data.length;i++){var diff=Math.abs(data[i].budget/total*100-25);if(diff<bestDiff){bestDiff=diff;best=data[i];}}return answer.b1===best.channel;})() && (function(){var social=data.find(function(d){return d.channel===\"Social Media\";}).budget;var aff=data.find(function(d){return d.channel===\"Affiliate\";}).budget;var ratio=social/aff;var opts=[2,3,4,5];var closest=opts.reduce(function(a,b){return Math.abs(b-ratio)<Math.abs(a-ratio)?b:a;});return answer.b2===(closest+\" times\");})()"
+ },
+ {
+  "id": "gi-hard-03",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "hard",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "line",
+    "title": "Monthly Traffic to Company Blog (thousand visits)",
+    "xKey": "month",
+    "xLabel": "Month",
+    "yLabel": "Visits (thousands)",
+    "series": [
+     {
+      "key": "visits",
+      "label": "Visits (000s)"
+     }
+    ],
+    "data": [
+     {
+      "month": "Jan",
+      "visits": 42
+     },
+     {
+      "month": "Feb",
+      "visits": 45
+     },
+     {
+      "month": "Mar",
+      "visits": 48
+     },
+     {
+      "month": "Apr",
+      "visits": 44
+     },
+     {
+      "month": "May",
+      "visits": 130
+     },
+     {
+      "month": "Jun",
+      "visits": 50
+     },
+     {
+      "month": "Jul",
+      "visits": 47
+     },
+     {
+      "month": "Aug",
+      "visits": 46
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "Excluding the one month with an unusually large traffic spike, the average monthly traffic for the remaining seven months is closest to",
+     "after": "thousand visits.",
+     "options": [
+      {
+       "value": "42"
+      },
+      {
+       "value": "46"
+      },
+      {
+       "value": "51"
+      },
+      {
+       "value": "56"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "Combined traffic for April through June (inclusive) was",
+     "after": "thousand visits.",
+     "options": [
+      {
+       "value": "94"
+      },
+      {
+       "value": "192"
+      },
+      {
+       "value": "224"
+      },
+      {
+       "value": "271"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "46",
+    "b2": "224"
+   }
+  },
+  "explanation": "May (130) is the outlier month. Excluding it, the other seven months are 42+45+48+44+50+47+46 = 322, and 322/7 = 46.0, matching the first blank exactly (the all-months average of 56.5 is a trap for not excluding the spike). For the second blank, 'April through June' explicitly includes May: 44 (Apr) + 130 (May) + 50 (Jun) = 224. A common error is to instinctively drop the outlier month again (giving only 44+50=94), but the question asks for the literal three-month span, which must include May.",
+  "estimatedTimeSeconds": 175,
+  "answerCheck": "(function(){var max=data.reduce(function(a,b){return b.visits>a.visits?b:a;});var rest=data.filter(function(d){return d!==max;});var avg=rest.reduce(function(s,d){return s+d.visits;},0)/rest.length;var opts=[42,46,51,56];var closestAvg=opts.reduce(function(a,b){return Math.abs(b-avg)<Math.abs(a-avg)?b:a;});return Number(answer.b1)===closestAvg;})() && (function(){var idxApr=data.findIndex(function(d){return d.month===\"Apr\";});var idxJun=data.findIndex(function(d){return d.month===\"Jun\";});var sum=data.slice(idxApr,idxJun+1).reduce(function(s,d){return s+d.visits;},0);return Number(answer.b2)===sum;})()"
+ },
+ {
+  "id": "gi-hard-04",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "hard",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "line",
+    "title": "Active Users of FitTrack App, by Quarter (thousands)",
+    "xKey": "quarter",
+    "xLabel": "Quarter",
+    "yLabel": "Active Users (thousands)",
+    "series": [
+     {
+      "key": "users",
+      "label": "Active Users (000s)"
+     }
+    ],
+    "data": [
+     {
+      "quarter": "Q1 2022",
+      "users": 20
+     },
+     {
+      "quarter": "Q2 2022",
+      "users": 32
+     },
+     {
+      "quarter": "Q3 2022",
+      "users": 40
+     },
+     {
+      "quarter": "Q4 2022",
+      "users": 50
+     },
+     {
+      "quarter": "Q1 2023",
+      "users": 58
+     },
+     {
+      "quarter": "Q2 2023",
+      "users": 90
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "The first quarter in which active users grew by more than 50% compared with the previous quarter was",
+     "after": ".",
+     "options": [
+      {
+       "value": "Q2 2022"
+      },
+      {
+       "value": "Q3 2022"
+      },
+      {
+       "value": "Q4 2022"
+      },
+      {
+       "value": "Q1 2023"
+      },
+      {
+       "value": "Q2 2023"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "The quarter with the smallest quarter-over-quarter percentage increase in active users was",
+     "after": ".",
+     "options": [
+      {
+       "value": "Q2 2022"
+      },
+      {
+       "value": "Q3 2022"
+      },
+      {
+       "value": "Q4 2022"
+      },
+      {
+       "value": "Q1 2023"
+      },
+      {
+       "value": "Q2 2023"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "Q2 2022",
+    "b2": "Q1 2023"
+   }
+  },
+  "explanation": "Quarter-over-quarter growth rates: Q2 2022: (32−20)/20=60%; Q3 2022: (40−32)/32=25%; Q4 2022: (50−40)/40=25%; Q1 2023: (58−50)/50=16%; Q2 2023: (90−58)/58≈55.2%. Two quarters exceed 50% growth (Q2 2022 and Q2 2023), but Q2 2022 is the first — Q2 2023 is a trap because it has the largest absolute increase (32,000 users), tempting a reader to pick it as 'the' answer even though it isn't first. For the second blank, the smallest percentage increase is Q1 2023 at 16%, even though its absolute increase (8,000) is not the smallest in raw terms among all quarters.",
+  "estimatedTimeSeconds": 180,
+  "answerCheck": "(function(){var growth=[];for(var i=1;i<data.length;i++){growth.push({q:data[i].quarter,g:(data[i].users-data[i-1].users)/data[i-1].users*100});}var firstOver50=growth.find(function(x){return x.g>50;});return answer.b1===firstOver50.q;})() && (function(){var growth=[];for(var i=1;i<data.length;i++){growth.push({q:data[i].quarter,g:(data[i].users-data[i-1].users)/data[i-1].users*100});}var minG=growth.reduce(function(a,b){return b.g<a.g?b:a;});return answer.b2===minG.q;})()"
+ },
+ {
+  "id": "gi-hard-05",
+  "section": "data_insights",
+  "type": "graphics_interpretation",
+  "topic": "graphics interpretation",
+  "difficulty": "hard",
+  "stem": "Use the drop-down menus to complete the statements so that they are consistent with the data shown.",
+  "assets": {
+   "chart": {
+    "type": "bar",
+    "title": "Monthly Solar Energy Output, GreenGrid Utility",
+    "xKey": "month",
+    "xLabel": "Month",
+    "yLabel": "Output (GWh)",
+    "series": [
+     {
+      "key": "output",
+      "label": "Output (GWh)"
+     }
+    ],
+    "data": [
+     {
+      "month": "Jan",
+      "output": 15
+     },
+     {
+      "month": "Feb",
+      "output": 21
+     },
+     {
+      "month": "Mar",
+      "output": 36
+     },
+     {
+      "month": "Apr",
+      "output": 54
+     },
+     {
+      "month": "May",
+      "output": 69
+     },
+     {
+      "month": "Jun",
+      "output": 84
+     },
+     {
+      "month": "Jul",
+      "output": 78
+     }
+    ]
+   },
+   "dropdowns": [
+    {
+     "key": "b1",
+     "before": "GreenGrid's solar output in June was approximately",
+     "after": "its output in February.",
+     "options": [
+      {
+       "value": "2 times"
+      },
+      {
+       "value": "3 times"
+      },
+      {
+       "value": "4 times"
+      },
+      {
+       "value": "6 times"
+      }
+     ]
+    },
+    {
+     "key": "b2",
+     "before": "The three months with the lowest individual solar output together accounted for approximately",
+     "after": "of total output for the seven months shown.",
+     "options": [
+      {
+       "value": "10%"
+      },
+      {
+       "value": "20%"
+      },
+      {
+       "value": "30%"
+      },
+      {
+       "value": "40%"
+      }
+     ]
+    }
+   ]
+  },
+  "correctAnswer": {
+   "format": "dropdowns",
+   "value": {
+    "b1": "4 times",
+    "b2": "20%"
+   }
+  },
+  "explanation": "June output (84) / February output (21) = 4.0 exactly. A tempting trap is to instead compute the peak-to-trough ratio (June 84 / January 15 = 5.6, closest to 6), but the question specifically asks about February, not the minimum month. For the second blank, the three lowest months are January (15), February (21), and March (36), summing to 72; total output across all seven months is 15+21+36+54+69+84+78=357, so 72/357≈20.2%, closest to 20%.",
+  "estimatedTimeSeconds": 170,
+  "answerCheck": "(function(){var jun=data.find(function(d){return d.month===\"Jun\";}).output;var feb=data.find(function(d){return d.month===\"Feb\";}).output;var ratio=jun/feb;var opts=[2,3,4,6];var closest=opts.reduce(function(a,b){return Math.abs(b-ratio)<Math.abs(a-ratio)?b:a;});return answer.b1===(closest+\" times\");})() && (function(){var sorted=data.slice().sort(function(a,b){return a.output-b.output;});var threeLowest=sorted.slice(0,3).reduce(function(s,d){return s+d.output;},0);var total=data.reduce(function(s,d){return s+d.output;},0);var pct=threeLowest/total*100;var popts=[10,20,30,40];var closestPct=popts.reduce(function(a,b){return Math.abs(b-pct)<Math.abs(a-pct)?b:a;});return answer.b2===(closestPct+\"%\");})()"
+ },
+ {
+  "id": "tp-hard-01",
+  "section": "data_insights",
+  "type": "two_part_analysis",
+  "topic": "systems of equations",
+  "difficulty": "medium",
+  "stem": "Company A and Company B together hold a total of $900$ shares of a certain stock. If Company A transferred $60$ of its shares to Company B, Company A would then hold exactly half as many shares as Company B would hold after the transfer. In the table, select the number of shares Company A currently holds and the number of shares Company B currently holds. Make exactly one selection in each column.",
+  "assets": {
+   "twoPart": {
+    "columns": [
+     {
+      "key": "partA",
+      "label": "Company A's current shares"
+     },
+     {
+      "key": "partB",
+      "label": "Company B's current shares"
+     }
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "r1",
+    "text": "$300$"
+   },
+   {
+    "key": "r2",
+    "text": "$360$"
+   },
+   {
+    "key": "r3",
+    "text": "$420$"
+   },
+   {
+    "key": "r4",
+    "text": "$480$"
+   },
+   {
+    "key": "r5",
+    "text": "$540$"
+   },
+   {
+    "key": "r6",
+    "text": "$600$"
+   },
+   {
+    "key": "r7",
+    "text": "$660$"
+   }
+  ],
+  "correctAnswer": {
+   "format": "two_part",
+   "value": {
+    "partA": "r2",
+    "partB": "r5"
+   }
+  },
+  "explanation": "Let $a$ = Company A's current shares and $b$ = Company B's current shares. Since the total is fixed: $a + b = 900$. After A transfers 60 shares to B, A has $a-60$ and B has $b+60$, and A's new total is half of B's new total: $a-60 = \\frac{1}{2}(b+60)$. Substitute $a = 900-b$: $(900-b)-60 = \\frac{1}{2}(b+60)$, so $840-b = 0.5b+30$, giving $810 = 1.5b$, so $b = 540$ and $a = 360$. Check: $360+540=900$; after transfer A has $300$ and B has $600$, and indeed $300 = \\frac{1}{2}(600)$. So Company A currently holds $360$ shares and Company B currently holds $540$ shares.",
+  "estimatedTimeSeconds": 175
+ },
+ {
+  "id": "tp-hard-02",
+  "section": "data_insights",
+  "type": "two_part_analysis",
+  "topic": "work-rate",
+  "difficulty": "hard",
+  "stem": "Machines X and Y, working together at their respective constant rates, can complete a production order in $6$ hours. Working alone, Machine X takes $5$ hours longer than Machine Y to complete the same order by itself. In the table, select the number of hours Machine Y takes to complete the order working alone and the number of hours Machine X takes to complete the order working alone. Make exactly one selection in each column.",
+  "assets": {
+   "twoPart": {
+    "columns": [
+     {
+      "key": "partY",
+      "label": "Hours for Machine Y alone"
+     },
+     {
+      "key": "partX",
+      "label": "Hours for Machine X alone"
+     }
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "r1",
+    "text": "$5$"
+   },
+   {
+    "key": "r2",
+    "text": "$8$"
+   },
+   {
+    "key": "r3",
+    "text": "$10$"
+   },
+   {
+    "key": "r4",
+    "text": "$12$"
+   },
+   {
+    "key": "r5",
+    "text": "$15$"
+   },
+   {
+    "key": "r6",
+    "text": "$18$"
+   },
+   {
+    "key": "r7",
+    "text": "$20$"
+   }
+  ],
+  "correctAnswer": {
+   "format": "two_part",
+   "value": {
+    "partY": "r3",
+    "partX": "r5"
+   }
+  },
+  "explanation": "Let $y$ = hours Machine Y needs alone, so $x = y+5$ = hours Machine X needs alone. Combined rate equation: $\\frac{1}{x}+\\frac{1}{y}=\\frac{1}{6}$. Substituting: $\\frac{1}{y+5}+\\frac{1}{y}=\\frac{1}{6}$. Multiplying both sides by $6y(y+5)$: $6y+6(y+5)=y(y+5)$, so $12y+30=y^2+5y$, giving $y^2-7y-30=0$, which factors as $(y-10)(y+3)=0$. Since $y>0$, $y=10$, so $x=15$. Check: $\\frac{1}{15}+\\frac{1}{10}=\\frac{2}{30}+\\frac{3}{30}=\\frac{5}{30}=\\frac{1}{6}$. So Machine Y alone takes $10$ hours and Machine X alone takes $15$ hours.",
+  "estimatedTimeSeconds": 190
+ },
+ {
+  "id": "tp-hard-03",
+  "section": "data_insights",
+  "type": "two_part_analysis",
+  "topic": "mixture and concentration",
+  "difficulty": "medium",
+  "stem": "A lab technician combines Solution P, which is $25\\%$ saline by volume, with Solution Q, which is $40\\%$ saline by volume, to create a mixture containing exactly $17$ liters of pure saline. The number of liters of Solution Q used is $10$ less than twice the number of liters of Solution P used. In the table, select the number of liters of Solution P used and the number of liters of Solution Q used. Make exactly one selection in each column.",
+  "assets": {
+   "twoPart": {
+    "columns": [
+     {
+      "key": "partP",
+      "label": "Liters of Solution P"
+     },
+     {
+      "key": "partQ",
+      "label": "Liters of Solution Q"
+     }
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "r1",
+    "text": "$10$"
+   },
+   {
+    "key": "r2",
+    "text": "$15$"
+   },
+   {
+    "key": "r3",
+    "text": "$20$"
+   },
+   {
+    "key": "r4",
+    "text": "$25$"
+   },
+   {
+    "key": "r5",
+    "text": "$30$"
+   },
+   {
+    "key": "r6",
+    "text": "$35$"
+   },
+   {
+    "key": "r7",
+    "text": "$40$"
+   }
+  ],
+  "correctAnswer": {
+   "format": "two_part",
+   "value": {
+    "partP": "r3",
+    "partQ": "r5"
+   }
+  },
+  "explanation": "Let $p$ = liters of Solution P and $q$ = liters of Solution Q. The volume relationship gives $q = 2p-10$. The saline content equation is $0.25p+0.40q=17$. Substituting: $0.25p+0.40(2p-10)=17$, so $0.25p+0.8p-4=17$, giving $1.05p=21$, so $p=20$. Then $q=2(20)-10=30$. Check: $0.25(20)=5$ liters of saline from P, $0.40(30)=12$ liters from Q, and $5+12=17$ liters total, matching the requirement, and $q=2(20)-10=30$ confirms the volume relationship. So $20$ liters of Solution P and $30$ liters of Solution Q were used.",
+  "estimatedTimeSeconds": 185
+ },
+ {
+  "id": "tp-hard-04",
+  "section": "data_insights",
+  "type": "two_part_analysis",
+  "topic": "ages and ratios",
+  "difficulty": "medium",
+  "stem": "Currently, the ratio of Maria's age to her aunt's age is $2:5$. In $12$ years, the ratio of Maria's age to her aunt's age will be $1:2$. In the table, select Maria's current age and her aunt's current age. Make exactly one selection in each column.",
+  "assets": {
+   "twoPart": {
+    "columns": [
+     {
+      "key": "partMaria",
+      "label": "Maria's current age"
+     },
+     {
+      "key": "partAunt",
+      "label": "Aunt's current age"
+     }
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "r1",
+    "text": "$12$"
+   },
+   {
+    "key": "r2",
+    "text": "$18$"
+   },
+   {
+    "key": "r3",
+    "text": "$24$"
+   },
+   {
+    "key": "r4",
+    "text": "$36$"
+   },
+   {
+    "key": "r5",
+    "text": "$48$"
+   },
+   {
+    "key": "r6",
+    "text": "$60$"
+   },
+   {
+    "key": "r7",
+    "text": "$72$"
+   }
+  ],
+  "correctAnswer": {
+   "format": "two_part",
+   "value": {
+    "partMaria": "r3",
+    "partAunt": "r6"
+   }
+  },
+  "explanation": "Since the current ratio is $2:5$, let Maria's age be $2k$ and her aunt's age be $5k$ for some positive number $k$. In 12 years the ratio becomes $1:2$: $\\frac{2k+12}{5k+12}=\\frac{1}{2}$. Cross-multiplying: $2(2k+12)=5k+12$, so $4k+24=5k+12$, giving $k=12$. So Maria is currently $2(12)=24$ and her aunt is currently $5(12)=60$. Check: currently $24:60=2:5$; in 12 years, $36:72=1:2$. So Maria's current age is $24$ and her aunt's current age is $60$.",
+  "estimatedTimeSeconds": 170
+ },
+ {
+  "id": "tp-hard-05",
+  "section": "data_insights",
+  "type": "two_part_analysis",
+  "topic": "quadratic equations (projectile motion)",
+  "difficulty": "hard",
+  "stem": "A ball is launched straight up from ground level so that its height above the ground, in feet, after $t$ seconds is given by $h(t) = 80t - 16t^2$. The ball reaches a height of $96$ feet at two different times: once on the way up and once on the way down. In the table, select the value of $t$, in seconds, at which the ball first reaches a height of $96$ feet (on the way up), and the value of $t$, in seconds, at which the ball reaches a height of $96$ feet again (on the way down). Make exactly one selection in each column.",
+  "assets": {
+   "twoPart": {
+    "columns": [
+     {
+      "key": "partUp",
+      "label": "t on the way up"
+     },
+     {
+      "key": "partDown",
+      "label": "t on the way down"
+     }
+    ]
+   }
+  },
+  "choices": [
+   {
+    "key": "r1",
+    "text": "$1$"
+   },
+   {
+    "key": "r2",
+    "text": "$2$"
+   },
+   {
+    "key": "r3",
+    "text": "$3$"
+   },
+   {
+    "key": "r4",
+    "text": "$4$"
+   },
+   {
+    "key": "r5",
+    "text": "$5$"
+   },
+   {
+    "key": "r6",
+    "text": "$6$"
+   },
+   {
+    "key": "r7",
+    "text": "$8$"
+   }
+  ],
+  "correctAnswer": {
+   "format": "two_part",
+   "value": {
+    "partUp": "r2",
+    "partDown": "r3"
+   }
+  },
+  "explanation": "Set $h(t)=96$: $80t-16t^2=96$, so $-16t^2+80t-96=0$. Dividing by $-16$: $t^2-5t+6=0$, which factors as $(t-2)(t-3)=0$, giving $t=2$ or $t=3$. The vertex (maximum height) occurs at $t=\\frac{80}{2(16)}=2.5$ seconds, so $t=2$ is on the way up and $t=3$ is on the way down. Check: $h(2)=160-64=96$ and $h(3)=240-144=96$. So the ball first reaches $96$ feet at $t=2$ seconds and again at $t=3$ seconds.",
+  "estimatedTimeSeconds": 180
+ },
+ {
+  "id": "ds-hard-01",
+  "section": "data_insights",
+  "type": "data_sufficiency",
+  "topic": "number properties",
+  "difficulty": "hard",
+  "stem": "If $x$ and $y$ are positive integers, is $x + y$ even?\n\n(1) $x^2 + y^2$ is even\n(2) $xy$ is even",
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "explanation": "Key fact: for an integer $n$, $n^2$ has the same parity as $n$ (even squared is even, odd squared is odd).\n\nStatement (1) ALONE: $x^2+y^2$ is even means $x^2$ and $y^2$ have the same parity (even+even=even and odd+odd=even, but even+odd is always odd, so the only way the sum is even is if $x^2$ and $y^2$ match). Since $x^2$ and $x$ share parity (and likewise for $y$), $x$ and $y$ must also share parity. If both are even, $x+y$ is even; if both are odd, $x+y$ is even (odd+odd=even). Either way, $x+y$ is even, with no exceptions. So statement (1) gives a definitive answer (YES) even though it never pins down the actual values of $x$ and $y$ — SUFFICIENT. This is the trap: it looks like you need to know more about $x$ and $y$ individually, but every case consistent with the statement leads to the same answer.\n\nStatement (2) ALONE: $xy$ even only requires at least one of $x,y$ to be even. Example A: $x=2,y=3$: $xy=6$ even, but $x+y=5$ is odd. Example B: $x=2,y=4$: $xy=8$ even, and $x+y=6$ is even. Both a YES and a NO occur, so statement (2) is INSUFFICIENT.\n\nThe two statements are not in conflict — e.g. $x=2,y=2$ satisfies both ($x^2+y^2=8$ even, $xy=4$ even) simultaneously.\n\nStatement (1) alone suffices, statement (2) alone does not. Answer: A."
+ },
+ {
+  "id": "ds-hard-02",
+  "section": "data_insights",
+  "type": "data_sufficiency",
+  "topic": "algebra",
+  "difficulty": "hard",
+  "stem": "For integers $x$ and $y$, what is the value of $|x - y|$?\n\n(1) $x^2 - 2xy + y^2 = 16$\n(2) $x$ and $y$ are the two solutions of the equation $t^2 - 6t + 5 = 0$",
+  "correctAnswer": {
+   "format": "single",
+   "value": "D"
+  },
+  "explanation": "Statement (1) ALONE: $x^2-2xy+y^2 = (x-y)^2 = 16$, so $x-y = \\pm 4$, which means $|x-y|=4$ regardless of the individual values of $x$ and $y$. It looks like you'd need to know $x$ and $y$ separately, but the question only asks for the absolute difference, and the identity hands that to you directly — SUFFICIENT.\n\nStatement (2) ALONE: solving $t^2-6t+5=0$ gives $(t-1)(t-5)=0$, so $t=1$ or $t=5$. Since $x$ and $y$ are exactly these two solutions (in some order), $\\{x,y\\}=\\{1,5\\}$. Whichever one is $x$ and whichever is $y$, $|x-y| = |5-1| = 4$ — SUFFICIENT, via a completely different route (solving a quadratic rather than recognizing a squared-binomial identity).\n\nThe statements do not contradict: with $x=5, y=1$ (consistent with statement 2), $(x-y)^2 = 16$ also holds, matching statement 1.\n\nBoth statements alone are sufficient and they give the same value (4) by different methods — the classic case where it looks like you'd need both statements together (statement 2 seems to only fix the *set* of values, not which is which), but each alone already determines the required quantity. Answer: D."
+ },
+ {
+  "id": "ds-hard-03",
+  "section": "data_insights",
+  "type": "data_sufficiency",
+  "topic": "inequalities",
+  "difficulty": "hard",
+  "stem": "Is $x > y$?\n\n(1) $x^2 > y^2$\n(2) $x > 0$",
+  "correctAnswer": {
+   "format": "single",
+   "value": "C"
+  },
+  "explanation": "Statement (1) ALONE: $x^2>y^2$ means $|x|>|y|$, but says nothing about signs. Example A: $x=5,y=1$ gives $x^2=25>1=y^2$ and $x>y$ (5>1) is TRUE. Example B: $x=-5,y=-1$ gives $x^2=25>1=y^2$ but $x>y$ becomes $-5>-1$, which is FALSE. Both outcomes occur — INSUFFICIENT.\n\nStatement (2) ALONE: $x>0$ says nothing about $y$. Example: $x=1,y=100$ gives $x<y$; $x=1,y=-100$ gives $x>y$ — INSUFFICIENT.\n\nTOGETHER: suppose, for contradiction, $x \\le y$ while $x>0$. Then $y \\ge x>0$, so $y$ is also positive, and since $0<x\\le y$, squaring preserves the inequality: $x^2 \\le y^2$. This contradicts statement (1)'s $x^2>y^2$. So the assumption $x\\le y$ is impossible; we must have $x>y$. This holds in every case (there is no negative-$y$ escape: if $y$ were negative, $x>0>y$ trivially already). Together, the two statements force a definite YES — SUFFICIENT.\n\nThe statements are mutually consistent (e.g., $x=5,y=1$ satisfies both). Neither alone suffices, but together they do. Answer: C."
+ },
+ {
+  "id": "ds-hard-04",
+  "section": "data_insights",
+  "type": "data_sufficiency",
+  "topic": "geometry",
+  "difficulty": "hard",
+  "stem": "The lengths of the three sides of a triangle are 5, 12, and $x$, where $x$ is an integer. What is the value of $x$?\n\n(1) $x^2 - 29x + 180 = 0$\n(2) $x$ is an odd integer",
+  "correctAnswer": {
+   "format": "single",
+   "value": "A"
+  },
+  "explanation": "Hidden constraint from the stem: because 5, 12, and $x$ are stated to be the sides of an actual triangle, the triangle inequality must hold: $12-5 < x < 12+5$, i.e. $7<x<17$. This restriction is easy to overlook but is essential.\n\nStatement (1) ALONE: $x^2-29x+180=0$ factors as $(x-9)(x-20)=0$, giving $x=9$ or $x=20$ algebraically. But $x=20$ violates the triangle inequality (since $5+12=17<20$), so $x=20$ is impossible given that these three lengths form a triangle. Only $x=9$ survives — SUFFICIENT. This is the trap: the equation looks like it has two valid solutions (which would normally mean INSUFFICIENT), but the geometric validity constraint silently eliminates one of them.\n\nStatement (2) ALONE: $x$ is odd and $7<x<17$, so $x \\in \\{9,11,13,15\\}$ — four possible values remain — INSUFFICIENT.\n\nThe statements do not conflict: $x=9$ (forced by statement 1 together with the triangle-inequality premise) is itself odd, so it is consistent with, though not pinned down by, statement (2).\n\nStatement (1) alone is sufficient; statement (2) alone is not. Answer: A."
+ },
+ {
+  "id": "ds-hard-05",
+  "section": "data_insights",
+  "type": "data_sufficiency",
+  "topic": "functions",
+  "difficulty": "hard",
+  "stem": "For all real numbers $x$, $f(x) = |x - 3| + |x + 2|$. What is the value of $f(a)$?\n\n(1) $a$ is a solution of $a^2 - 6a + 5 = 0$\n(2) $-2 \\le a \\le 3$",
+  "correctAnswer": {
+   "format": "single",
+   "value": "B"
+  },
+  "explanation": "Key structural fact about $f$: for $-2 \\le x \\le 3$, we have $x-3 \\le 0$ and $x+2 \\ge 0$, so $f(x) = (3-x)+(x+2) = 5$ — a CONSTANT on that entire interval, regardless of the specific value of $x$ within it. Outside that interval $f$ is not constant (e.g. for $x>3$, $f(x)=(x-3)+(x+2)=2x-1$, which varies).\n\nStatement (1) ALONE: $a^2-6a+5=0 \\Rightarrow (a-1)(a-5)=0 \\Rightarrow a=1$ or $a=5$. Then $f(1)=|1-3|+|1+2|=2+3=5$, but $f(5)=|5-3|+|5+2|=2+7=9$. Two different values of $f(a)$ are possible — INSUFFICIENT, even though the equation looks like it \"solves for $a$.\"\n\nStatement (2) ALONE: $-2 \\le a \\le 3$ does not pin down a specific value of $a$, so it looks insufficient at first glance. But as shown above, $f(a)=5$ for every single value of $a$ in that range — SUFFICIENT. This is the trap in reverse: a statement that only gives a range (not a specific value) is nonetheless sufficient, because the function is constant across that whole range.\n\nThe statements do not contradict each other: $a=1$ (allowed by statement 1) lies inside $[-2,3]$ (allowed by statement 2), so both can hold simultaneously.\n\nStatement (2) alone is sufficient; statement (1) alone is not. Answer: B."
+ }
+]
