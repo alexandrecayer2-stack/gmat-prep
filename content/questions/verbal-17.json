@@ -11,7 +11,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "argue that every established brand should now operate its own resale platform"
+    "text": "recommend that brands enter the resale market themselves in order to protect their pricing power"
    },
    {
     "key": "B",
@@ -35,7 +35,7 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "The passage reports that some manufacturers enter resale and others resist, and it takes no side; it does not prescribe that all brands should.",
+   "A": "The passage reports, without recommending, that some manufacturers have entered resale while others resist for fear of cannibalizing new sales; it takes no side, so attributing this advice to the passage misstates its descriptive, non-prescriptive purpose.",
    "C": "Authentication is mentioned only as one reason uncertainty fell, not as the passage's subject.",
    "D": "The electronics-versus-luxury contrast is a single supporting example, not the overall purpose.",
    "E": "The stigma is the starting point of the first sentence, not what the passage is mainly about."
@@ -59,7 +59,7 @@
    },
    {
     "key": "B",
-    "text": "limiting each sale to buyers and sellers in the same city"
+    "text": "expanding each seller's reach to buyers nationwide rather than a single local shop"
    },
    {
     "key": "C",
@@ -71,7 +71,7 @@
    },
    {
     "key": "E",
-    "text": "persuading manufacturers to withdraw from the primary market"
+    "text": "prompting some manufacturers to enter the resale market themselves"
    }
   ],
   "correctAnswer": {
@@ -80,9 +80,9 @@
   },
   "distractorRationale": {
    "A": "The passage links lower uncertainty to authentication and standardization, not to low prices.",
-   "B": "It says the opposite: a seller can now reach thousands of buyers rather than a single local shop.",
+   "B": "This describes the platforms' effect on market reach, a benefit for sellers, not the mechanism — the graded condition reports and return policies — that the passage credits with reducing buyers' uncertainty.",
    "C": "No such guarantee is described; the passage discusses expected resale value, not a promise against loss.",
-   "E": "Manufacturers are never said to withdraw from the primary market."
+   "E": "This is the manufacturers' strategic response to resale's growing legitimacy, not the mechanism — condition reports and return policies — that reduced buyers' uncertainty in the first place."
   },
   "explanation": "The passage states that platforms which authenticate and standardize used items let a buyer rely on a graded condition report and a return policy — the direct source of reduced uncertainty.",
   "estimatedTimeSeconds": 90
@@ -107,11 +107,11 @@
    },
    {
     "key": "C",
-    "text": "resale remains a marginal afterthought to the primary market"
+    "text": "resale mainly moves existing goods around without changing how buyers value new purchases"
    },
    {
     "key": "D",
-    "text": "scarcity is the only defensible basis for premium pricing"
+    "text": "preserving an impression of scarcity is essential to sustaining premium prices"
    },
    {
     "key": "E",
@@ -124,8 +124,8 @@
   },
   "distractorRationale": {
    "B": "This is the fear attributed to the manufacturers that resist resale, not the belief of those that embrace it.",
-   "C": "The passage's conclusion is that resale is no longer marginal; a brand acting on that belief would not enter.",
-   "D": "Treating scarcity as the sole basis for premium pricing is the resisters' premise, which entrants reject.",
+   "C": "The passage says the shift does more than move existing goods around — it raises the expected resale value of new purchases and changes how buyers value them, which is exactly why entering resale can support higher new prices.",
+   "D": "This is the resisters' underlying premise — that eroding scarcity threatens premium pricing — not a belief held by manufacturers who choose to enter the resale market themselves.",
    "E": "The passage stresses that effects are category-dependent, so an entrant need not assume the categories behave alike."
   },
   "explanation": "The passage says manufacturers who enter resale reason that a robust secondhand market supports higher new prices and deepens loyalty — exactly A. The other options describe the resisters' view or contradict the passage.",
@@ -231,7 +231,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "contain no photosynthesizing partner at all"
+    "text": "have replaced their original algal partner with a newly discovered photosynthesizing partner"
    },
    {
     "key": "B",
@@ -239,11 +239,11 @@
    },
    {
     "key": "C",
-    "text": "cannot in fact survive on bare stone or tundra"
+    "text": "explain why lichens are able to colonize surfaces such as bare stone and arctic tundra"
    },
    {
     "key": "D",
-    "text": "are genetically identical from one species to the next"
+    "text": "typically comprise dozens of distinct fungal and algal species bound together"
    },
    {
     "key": "E",
@@ -255,9 +255,9 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "The alga remains the photosynthesizing partner; the surveys added partners, they did not remove the alga.",
-   "C": "Colonizing bare stone and tundra is presented as what lichens can do, not something disproved.",
-   "D": "The passage implies variation across species (which partners are present differs), not identity.",
+   "A": "The surveys added an overlooked class of fungi, not a new algal partner — the alga remains the photosynthesizing partner throughout and was never replaced.",
+   "C": "Colonizing such surfaces is credited to the original two-partner alliance described early in the passage; what the genetic surveys specifically revealed is the presence of additional, previously overlooked partners.",
+   "D": "The passage says such lichens contain 'several' partners, including one overlooked class of fungi — it never quantifies the ensemble as dozens of species.",
    "E": "Where control is discussed, it is the fungus that may control the alga, not the reverse."
   },
   "explanation": "The passage states that genetic surveys revealed many lichens contain not two partners but several, including a previously overlooked class of fungi — a partnership taught as a duet is often an ensemble.",
@@ -419,7 +419,7 @@
    },
    {
     "key": "D",
-    "text": "mandated that meadows be used only for team sports"
+    "text": "reserved certain meadows for organized team sports"
    },
    {
     "key": "E",
@@ -434,7 +434,7 @@
    "A": "No admission fee is mentioned; access was managed through conduct rules, not charges.",
    "B": "Parks were meant to invite strolling and orderly gathering, not to compel exercise.",
    "C": "The reformers were themselves middle-class; the rules discouraged certain working-class recreations, not middle-class entry.",
-   "D": "Broad meadows are said to invite orderly gathering rather than being reserved for team sports."
+   "D": "The passage says broad meadows were designed to invite orderly gathering rather than raucous assembly; it never describes meadows being set aside for organized team sports."
   },
   "explanation": "The passage states that early rules banned commerce, restricted games, and discouraged working-class recreations such as drinking, gambling, and boisterous sport, which the correct choice matches directly.",
   "estimatedTimeSeconds": 90

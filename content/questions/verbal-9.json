@@ -858,7 +858,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "To argue that urban beekeeping should be banned in all large cities."
+    "text": "To recommend that cities cap the number of hives permitted on each rooftop."
    },
    {
     "key": "B",
@@ -870,7 +870,7 @@
    },
    {
     "key": "D",
-    "text": "To prove that urban insects are healthier than rural insects."
+    "text": "To suggest that urban insects are generally healthier than rural insects."
    },
    {
     "key": "E",
@@ -882,9 +882,9 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "Far too extreme; the passage discusses careful management, not a ban, so the balanced purpose is B.",
+   "A": "This describes one specific practice mentioned in the passage, not its overall purpose; the passage's aim is the broader balanced point that urban beekeeping is useful but must be managed carefully (C).",
    "B": "Profitability versus rural beekeeping is not the passage's focus; its purpose is to weigh benefits against the need for management (C).",
-   "D": "The passage does not argue urban insects are healthier; it explains that urban beekeeping is useful but must be managed (C).",
+   "D": "The passage never compares the health of urban and rural insects; its purpose is the balanced argument that beekeeping's benefits must be weighed against risks to wild pollinators (C).",
    "E": "A history of city honey production is not the main purpose; the passage's aim is the balanced point in B."
   },
   "explanation": "The correct answer is C. To explain that urban beekeeping can be useful but must be managed carefully.",
@@ -906,19 +906,19 @@
   "choices": [
    {
     "key": "A",
-    "text": "Some rooftops are too windy for bees."
+    "text": "Introducing too many hives at once can crowd out nearby wild pollinators."
    },
    {
     "key": "B",
-    "text": "City bees produce less honey than rural bees."
+    "text": "Rooftop hives mainly serve an educational purpose rather than a honey-production one."
    },
    {
     "key": "C",
-    "text": "Residents prefer native planting initiatives."
+    "text": "The best programs combine beekeeping with native planting and colony monitoring."
    },
    {
     "key": "D",
-    "text": "Rooftop hives are illegal in most cities."
+    "text": "The wild solitary bees sharing urban forage are not actively managed by anyone."
    },
    {
     "key": "E",
@@ -930,10 +930,10 @@
    "value": "E"
   },
   "distractorRationale": {
-   "A": "Wind is not the stated reason; researchers caution because neighborhoods differ in forage and bloom patterns (E).",
-   "B": "The honey-yield comparison is not the cited reason for treating hives differently; varying forage and bloom is (E).",
-   "C": "Resident planting preferences are not given as the caution; the reason is differences in available forage (E).",
-   "D": "Legality is not mentioned as the reason; hives differ because neighborhoods offer different forage and bloom (E)."
+   "A": "This is a true but different point in the passage (about bursts of new hives), not the stated reason rooftops are treated as non-equivalent, which is that neighborhoods vary in forage and bloom patterns (E).",
+   "B": "This is a real detail from earlier in the passage but does not explain why rooftops are treated as non-equivalent; that reason is differing forage and seasonal bloom across sites (E).",
+   "C": "This describes the recommended solution, not the reason researchers caution against treating every rooftop the same, which is variation in forage and bloom patterns (E).",
+   "D": "This is a true but tangential detail; it does not explain why individual rooftops differ, which the passage attributes to varying forage density and bloom patterns (E)."
   },
   "explanation": "The correct answer is E. Different neighborhoods offer different levels of forage and seasonal bloom patterns.",
   "estimatedTimeSeconds": 90,
@@ -954,7 +954,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "Only exotic flowers that bloom year-round."
+    "text": "Introducing exotic flowers to boost forage year-round."
    },
    {
     "key": "B",
@@ -962,15 +962,15 @@
    },
    {
     "key": "C",
-    "text": "Maximum possible hive density on every rooftop."
+    "text": "Increasing hive numbers quickly to meet rising demand for honey."
    },
    {
     "key": "D",
-    "text": "Relocating all wild insects outside the city."
+    "text": "Prioritizing honeybee colonies over the wild pollinators sharing their forage."
    },
    {
     "key": "E",
-    "text": "Focusing exclusively on honey sales."
+    "text": "Expanding honey sales as the program's central goal."
    }
   ],
   "correctAnswer": {
@@ -978,10 +978,10 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "Year-round exotic flowers run counter to the passage's emphasis on native species; a successful program monitors colonies and plants natives (B).",
-   "C": "Maximum hive density contradicts the call for careful management; the suggested practice is monitoring health and native planting (B).",
-   "D": "Relocating wild insects is never proposed; the passage points to colony monitoring and native species (B).",
-   "E": "Focusing only on honey sales ignores the management focus; the implied program emphasizes colony health and native planting (B)."
+   "A": "The passage recommends native planting, not exotic species, to support forage; the implied successful program pairs monitoring with native planting (B).",
+   "C": "Rapidly adding hives is exactly what the passage warns can tip the forage balance and crowd out wild pollinators; success instead requires monitoring and native planting (B).",
+   "D": "The passage frames crowding out wild pollinators as a risk to avoid, not a goal; a successful program monitors colony health and plants natives (B).",
+   "E": "The passage frames success around ecological balance and monitoring, not honey-sales growth; the implied practice is monitoring health and native planting (B)."
   },
   "explanation": "The correct answer is B. Monitoring colony health and planting native species.",
   "estimatedTimeSeconds": 90,
@@ -1054,19 +1054,19 @@
    },
    {
     "key": "B",
-    "text": "Cold-chain logistics is unnecessary because medicines remain effective at room temperature."
+    "text": "Temperature monitoring shows that strict cold-chain controls are unnecessary for most shipments."
    },
    {
     "key": "C",
-    "text": "Pharmaceutical companies should ship all biologic drugs by air."
+    "text": "Firms should prioritize stability data over sensor alarms when judging shipment safety."
    },
    {
     "key": "D",
-    "text": "Sensors have eliminated all delivery delays."
+    "text": "Sensors have made shipment delays less frequent than in the past."
    },
    {
     "key": "E",
-    "text": "Temperature excursions always destroy biologic drugs."
+    "text": "Even brief temperature excursions typically ruin biologic drugs."
    }
   ],
   "correctAnswer": {
@@ -1074,10 +1074,10 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "Contradicts the passage, which treats temperature control as important; the main idea balances visibility with practical risk management (A).",
-   "C": "Shipping all biologics by air is not advocated; the passage's point is balancing control and risk (A).",
-   "D": "The passage does not claim sensors eliminated delays; it argues for balancing control with risk management (A).",
-   "E": "Saying excursions always destroy drugs is too absolute and conflicts with the balanced view in B."
+   "B": "This overstates the passage's narrower point that some brief excursions may do no harm; the passage still treats cold-chain control as important and argues for balancing it with practical risk management (A).",
+   "C": "This elevates one supporting detail (use of stability data) to the level of the main idea; the passage's overall point is the broader balance between visibility and risk management (A).",
+   "D": "The passage argues the opposite: tighter monitoring can increase delays when shipments are held after excursions. The main idea is the balance between visibility and practical risk management (A).",
+   "E": "This overstates the passage's opening point about heat sensitivity while ignoring its later clarification that brief excursions may do no harm; the main idea is the balanced view in (A)."
   },
   "explanation": "The correct answer is A. Temperature monitoring has improved visibility, but firms must balance control with practical risk management.",
   "estimatedTimeSeconds": 90,
@@ -1098,11 +1098,11 @@
   "choices": [
    {
     "key": "A",
-    "text": "It reduces the need for sensors."
+    "text": "It reduces reliance on the occasional spot checks used in the past."
    },
    {
     "key": "B",
-    "text": "It eliminates all risk in transit."
+    "text": "It raises costs somewhat but has no effect on delivery schedules."
    },
    {
     "key": "C",
@@ -1114,7 +1114,7 @@
    },
    {
     "key": "E",
-    "text": "It guarantees faster warehouse loading."
+    "text": "It depends on how much heat a particular drug can absorb before degrading."
    }
   ],
   "correctAnswer": {
@@ -1122,10 +1122,10 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "Tighter control does not reduce the need for sensors; the stated tradeoff is higher costs and delays from holding shipments (C).",
-   "B": "Control does not eliminate all transit risk; the passage notes it can raise costs and slow delivery (C).",
+   "A": "This is a true detail about monitoring's benefits generally, not the tradeoff created by tighter control, which is increased cost and delay when shipments are held back (C).",
+   "B": "This is only half right: the passage states tighter control can raise costs AND delay delivery, not leave delivery schedules unaffected (C).",
    "D": "Tighter control does not make medicines cheaper to produce; it can increase costs and cause delay (C).",
-   "E": "It does not guarantee faster loading; the described tradeoff is added cost and delay when shipments are held (C)."
+   "E": "This describes the stability-data criterion used to judge harm, not the tradeoff created by tighter control itself, which is increased cost and delayed delivery (C)."
   },
   "explanation": "The correct answer is C. It can increase costs and delay delivery if shipments are held back.",
   "estimatedTimeSeconds": 90,
@@ -1146,11 +1146,11 @@
   "choices": [
    {
     "key": "A",
-    "text": "A brief temperature fluctuation is always harmless."
+    "text": "Brief temperature fluctuations generally cause no lasting harm to biologic drugs."
    },
    {
     "key": "B",
-    "text": "All biologic drugs have identical storage requirements."
+    "text": "Most biologic drugs share similar heat-tolerance thresholds."
    },
    {
     "key": "C",
@@ -1170,8 +1170,8 @@
    "value": "E"
   },
   "distractorRationale": {
-   "A": "Too absolute; the passage implies some, not all, fluctuations are tolerable, so 'always harmless' overstates it (E).",
-   "B": "Identical storage requirements for all biologics is not implied; what follows is that minor changes may be acceptable (E).",
+   "A": "This overstates the passage's hedged point that some excursions 'may have done no harm'; the passage implies only that some shipments may be acceptable, not that brief fluctuations are generally harmless (E).",
+   "B": "The passage's reference to drug-specific stability data implies thresholds vary by drug, not that most drugs share similar tolerances; the supported implication is that some shipments may be acceptable despite minor changes (E).",
    "C": "The passage never suggests ignoring sensor data; the implication is that some shipments survive minor excursions (E).",
    "D": "It does not rank speed above risk management; the implied point is that minor temperature changes can be acceptable (E)."
   },
@@ -1194,7 +1194,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "introduce a new problem unrelated to logistics."
+    "text": "reintroduce the earlier contrast between spot checks and continuous monitoring."
    },
    {
     "key": "B",
@@ -1202,15 +1202,15 @@
    },
    {
     "key": "C",
-    "text": "criticize specific companies by name."
+    "text": "single out the specific firms that rely most on stability data."
    },
    {
     "key": "D",
-    "text": "provide an example of a failed shipment."
+    "text": "give a concrete example of a shipment held back after an excursion."
    },
    {
     "key": "E",
-    "text": "shift the topic to drug pricing."
+    "text": "shift the focus specifically to the sensors used for monitoring."
    }
   ],
   "correctAnswer": {
@@ -1218,10 +1218,10 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "The final sentence does not raise an unrelated problem; it sums up the author's broader view (B).",
-   "C": "No companies are named or criticized; the closing line summarizes the author's overall stance (B).",
-   "D": "It is not a failed-shipment example; it functions as a concluding summary of the author's view (B).",
-   "E": "It does not pivot to drug pricing; the sentence rounds off the author's broader perspective (B)."
+   "A": "That contrast appears earlier in the passage; the final sentence instead summarizes the author's broader view that logistics is about managing risk intelligently (B).",
+   "C": "The passage refers only generally to 'some firms' and never singles any out; the final sentence functions as a general summary of the author's view (B).",
+   "D": "That scenario is described earlier as a general possibility, not as a specific example, and is not the function of the closing sentence, which summarizes the author's overall view (B).",
+   "E": "The final sentence broadens the discussion to risk management generally rather than narrowing back to sensor technology; it summarizes the author's overall view (B)."
   },
   "explanation": "The correct answer is B. summarize the author's broader view of the topic.",
   "estimatedTimeSeconds": 90,
@@ -1242,15 +1242,15 @@
   "choices": [
    {
     "key": "A",
-    "text": "Digitization makes originals unnecessary."
+    "text": "Digitization is gradually making it unnecessary to consult original documents."
    },
    {
     "key": "B",
-    "text": "Scholars prefer digital documents because they are always more accurate."
+    "text": "Digital records are considered more objective than the original archival documents."
    },
    {
     "key": "C",
-    "text": "Only dramatic artifacts should be digitized."
+    "text": "Dramatic artifacts deserve richer cataloging than ordinary correspondence receives."
    },
    {
     "key": "D",
@@ -1258,7 +1258,7 @@
    },
    {
     "key": "E",
-    "text": "Metadata has no effect on research."
+    "text": "Metadata mainly affects how quickly items are found, not how they are interpreted."
    }
   ],
   "correctAnswer": {
@@ -1266,10 +1266,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "The passage does not claim originals become unnecessary; its main idea is that digitization choices shape interpretation (D).",
-   "B": "It does not say digital documents are always more accurate; the point is that process choices affect study (D).",
-   "C": "Digitizing only dramatic artifacts is not the main idea; the focus is on how choices shape interpretation (D).",
-   "E": "The passage stresses that metadata does affect research, so saying it has no effect contradicts the main idea (D)."
+   "A": "The passage explicitly states the original record 'remains the ultimate reference' and that digitization creates only an additional layer; the main idea is that digitization's choices shape interpretation (D).",
+   "B": "The passage argues the opposite: digitization is 'not neutral' and constitutes interpretation, not a more objective copy; the main idea is that digitization choices shape how archives are studied (D).",
+   "C": "The passage presents this unequal cataloging as a problem it critiques, not an endorsed recommendation; its main idea is that digitization choices shape interpretation (D).",
+   "E": "The passage states metadata and annotation choices shape what users notice first, i.e., interpretation itself, not merely retrieval speed; the main idea is that digitization choices shape interpretation (D)."
   },
   "explanation": "The correct answer is D. Digitization changes how archives are studied because choices made in the process shape interpretation.",
   "estimatedTimeSeconds": 90,
@@ -1294,19 +1294,19 @@
    },
    {
     "key": "B",
-    "text": "The color of the archive building."
+    "text": "The overall popularity of the artifact among museum visitors."
    },
    {
     "key": "C",
-    "text": "The age of the archivist."
+    "text": "The physical age of the original archival documents."
    },
    {
     "key": "D",
-    "text": "The number of visitors in the reading room."
+    "text": "The number of scholars who previously studied the original."
    },
    {
     "key": "E",
-    "text": "The cost of paper storage."
+    "text": "The labor required to physically preserve original documents."
    }
   ],
   "correctAnswer": {
@@ -1314,10 +1314,10 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "The building's color is irrelevant; what shapes first impressions is resolution, metadata, and annotation (A).",
-   "C": "The archivist's age is not a factor; the passage cites resolution, metadata, and annotation (A).",
-   "D": "Visitor count in the reading room is not mentioned as shaping attention; technical choices like resolution and metadata are (A).",
-   "E": "Paper storage cost is not the stated factor; resolution, metadata, and annotation shape what users notice (A)."
+   "B": "Popularity is described as a result of rich cataloging, not a cause of what shapes attention; the passage cites resolution, metadata, and annotation as the shaping factors (A).",
+   "C": "Document age is not cited as shaping user attention; the passage names resolution, metadata, and annotation as the relevant factors (A).",
+   "D": "Prior scholarly attention is not cited as a factor; the passage attributes shaped attention to resolution, metadata, and annotation choices (A).",
+   "E": "The passage refers to the 'labor of description' (i.e., cataloging and annotation), not preservation labor; the cited factors are resolution, metadata, and annotation (A)."
   },
   "explanation": "The correct answer is A. The resolution, metadata, and annotation used.",
   "estimatedTimeSeconds": 90,
@@ -1342,7 +1342,7 @@
    },
    {
     "key": "B",
-    "text": "replace all other archival records."
+    "text": "become as easily searchable as more dramatic artifacts."
    },
    {
     "key": "C",
@@ -1350,11 +1350,11 @@
    },
    {
     "key": "D",
-    "text": "eliminate the need for annotation."
+    "text": "receive the same richer cataloging that dramatic artifacts do."
    },
    {
     "key": "E",
-    "text": "reduce the need for search tools."
+    "text": "surface more readily in keyword searches once properly tagged."
    }
   ],
   "correctAnswer": {
@@ -1363,9 +1363,9 @@
   },
   "distractorRationale": {
    "A": "Digitization does not make correspondence more dramatic; its value is in revealing daily life (C).",
-   "B": "It does not replace other records; ordinary letters are valuable for what they show about everyday life (C).",
-   "D": "It does not remove the need for annotation; the cited value is insight into daily life (C).",
-   "E": "It does not reduce the need for search tools; the passage values such correspondence for revealing daily life (C)."
+   "B": "Searchability is a separate point about how items are found, not the passage's stated reason ordinary correspondence is valuable, which is that it reveals more about daily life (C).",
+   "D": "The passage laments that ordinary correspondence does NOT receive this richer cataloging; its value instead lies in revealing more about daily life (C).",
+   "E": "This describes how items become visible in search, not why ordinary correspondence is valuable, which the passage locates in its revealing daily life (C)."
   },
   "explanation": "The correct answer is C. reveal more about daily life.",
   "estimatedTimeSeconds": 90,

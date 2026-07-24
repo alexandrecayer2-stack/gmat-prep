@@ -837,11 +837,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "Urban beekeeping is always harmful to city ecosystems."
+        "text": "Urban beekeeping succeeds mainly by placing as many hives as possible in green spaces."
       },
       {
         "key": "B",
-        "text": "Rooftop hives produce more honey than park hives in every city."
+        "text": "Rooftop hives are consistently the best location for urban beekeeping."
       },
       {
         "key": "C",
@@ -849,11 +849,11 @@
       },
       {
         "key": "D",
-        "text": "Pesticides are the only factor that affects honey production."
+        "text": "Pesticide-free surroundings alone are enough to guarantee healthy urban hives."
       },
       {
         "key": "E",
-        "text": "Pollination in cities is impossible without rural land nearby."
+        "text": "Urban beekeeping cannot succeed unless hives are placed on rooftops."
       }
     ],
     "correctAnswer": {
@@ -861,10 +861,10 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "'Always harmful' is an extreme distortion the passage never endorses. The main point is that success depends on habitat diversity, not just on adding hives (C).",
-      "B": "The passage makes no universal claim that rooftop hives beat park hives everywhere. Its main point is that diverse local habitat, not hive count, drives success (C).",
-      "D": "Pesticides are mentioned as one factor, not the sole determinant of honey production. The main point is the need for diverse habitat alongside more hives (C).",
-      "E": "The passage does not say urban pollination is impossible without rural land. Its central claim is that habitat diversity is what makes urban beekeeping work (C)."
+      "A": "The passage explicitly warns that adding more hives without improving floral diversity could intensify competition and stress rather than increase pollination; more hives alone is not the recipe for success. The main point is that success depends on diverse habitat (C).",
+      "B": "The study found location type (rooftop, park, or street) mattered less than the diversity of nearby flowering plants and the presence of pesticide-free green space; it explicitly complicates the image of the rooftop hive as an unambiguous good deed. The main point is that habitat diversity, not hive location, drives success (C).",
+      "D": "The passage says hive health was strongest where flowering plants were diverse AND surroundings were pesticide-free — both conditions together, not pesticide-free space alone. The main point is that diverse habitat is what matters, not any single factor (C).",
+      "E": "The passage never ties success to rooftop placement specifically; it complicates the assumption that rooftop hives are an automatic good deed, tying success instead to surrounding habitat diversity (C)."
     },
     "explanation": "The passage argues that urban beekeeping succeeds only when the surrounding habitat is diverse enough to support the bees; simply increasing hive numbers is not sufficient. Choice C.",
     "estimatedTimeSeconds": 70,
@@ -893,15 +893,15 @@
       },
       {
         "key": "C",
-        "text": "Only on rooftops"
+        "text": "Where flowering plants are diverse, regardless of nearby pesticide use"
       },
       {
         "key": "D",
-        "text": "Only in parks with large ponds"
+        "text": "Wherever the total area of green space is large, regardless of plant variety"
       },
       {
         "key": "E",
-        "text": "Near industrial districts"
+        "text": "Near heavily trafficked streets, as long as flowers are nearby"
       }
     ],
     "correctAnswer": {
@@ -910,9 +910,9 @@
     },
     "distractorRationale": {
       "A": "Heavy traffic is never identified as the condition for strong hives. The passage ties hive health to diverse flowering plants and pesticide-free green spaces (B).",
-      "C": "The passage does not single out rooftops as where hives did best. It points to diverse flora and nearby pesticide-free green spaces (B).",
-      "D": "Large ponds in parks are not the stated condition. Hive health was strongest with diverse flowering plants and pesticide-free surroundings (B).",
-      "E": "Industrial districts are not cited as favorable for hives. The strongest hive health came with diverse flora and pesticide-free green spaces (B)."
+      "C": "The passage requires both diverse flowering plants AND pesticide-free surroundings for the strongest hive health; dropping the pesticide-free condition omits half of what the passage states (B).",
+      "D": "The passage explicitly states that the amount of greenery matters less than its variety; hive health tracked with diverse blooms and pesticide-free surroundings, not sheer size of green space (B).",
+      "E": "The passage states that colonies near heavy traffic 'did no better even when flowers were nearby,' directly contradicting this claim; hive health was strongest with diverse blooms and pesticide-free surroundings (B)."
     },
     "explanation": "The passage says hive health was strongest where flowering plants were diverse and where the immediate surroundings included small, pesticide-free green spaces. Choice B.",
     "estimatedTimeSeconds": 60,
@@ -933,15 +933,15 @@
     "choices": [
       {
         "key": "A",
-        "text": "More hives automatically increase honey production."
+        "text": "Adding more hives increases honey production as long as some flowers are nearby."
       },
       {
         "key": "B",
-        "text": "Disease is more common in rural areas than in cities."
+        "text": "Hives placed in parks are inherently healthier than hives placed on rooftops."
       },
       {
         "key": "C",
-        "text": "Urban bees cannot survive without rooftop hives."
+        "text": "A colony's fate depends more on a beekeeper's enthusiasm than on its surrounding landscape."
       },
       {
         "key": "D",
@@ -949,7 +949,7 @@
       },
       {
         "key": "E",
-        "text": "Pollination is unrelated to the surrounding environment."
+        "text": "Floral diversity affects honey yield but has no bearing on colony disease."
       }
     ],
     "correctAnswer": {
@@ -957,10 +957,10 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "The passage's caution is the opposite: more hives alone do not automatically raise honey output. The supported inference is that adding hives without floral diversity could worsen conditions (D).",
-      "B": "The passage makes no rural-versus-urban comparison about disease. The best inference is that adding hives without more floral diversity could worsen conditions (D).",
-      "C": "Nothing says urban bees depend on rooftop hives specifically. The supported inference concerns hives plus floral diversity (D).",
-      "E": "The passage stresses that the surrounding environment matters greatly, so this contradicts it. The inference is that more hives without more flora could worsen conditions (D)."
+      "A": "The passage's caution is that more hives without greater floral diversity could increase competition and stress rather than pollination — mere presence of 'some flowers' is not enough; the supported inference is that added hives without more diversity could worsen conditions (D).",
+      "B": "The passage attributes hive health to floral diversity and pesticide-free surroundings, not to location type; rooftop, park, and street hives could each fare well or poorly depending on nearby habitat. The supported inference concerns floral diversity, not location (D).",
+      "C": "This reverses the passage's explicit statement that a colony's fate 'depends less on a beekeeper's enthusiasm than on the surrounding landscape.' The supported inference is that adding hives without floral diversity could worsen conditions (D).",
+      "E": "The passage links diversity and pesticide-free surroundings to both honey yield and disease together — low-diversity hives 'produced less honey and showed more disease' — so diversity does bear on disease. The supported inference is that more hives without more diversity could worsen conditions (D)."
     },
     "explanation": "Because the researchers cautioned that more hives without improved floral diversity could intensify competition and stress, the best inference is that adding hives alone could worsen conditions. Choice D.",
     "estimatedTimeSeconds": 75,
@@ -993,7 +993,7 @@
       },
       {
         "key": "D",
-        "text": "It shifts the passage to a historical discussion."
+        "text": "It responds to a counterargument raised earlier in the passage."
       },
       {
         "key": "E",
@@ -1007,7 +1007,7 @@
     "distractorRationale": {
       "B": "The final sentence reinforces the passage's theme rather than introducing a contradiction. It functions as a warning against a simplistic policy fix (A).",
       "C": "The closing sentence gives a caution, not a detailed statistic. Its role is to warn against a simplistic recommendation (A).",
-      "D": "There is no shift to history at the end. The sentence warns readers against an oversimplified solution (A).",
+      "D": "No counterargument is raised earlier for this sentence to answer; the final sentence extends the same caution about oversimplified fixes rather than rebutting an opposing view. Its function is to warn against a simplistic policy recommendation (A).",
       "E": "The sentence does not define an urban hive. It cautions against the simplistic step of just adding more hives (A)."
     },
     "explanation": "The final sentence cautions that expanding hive numbers without improving the habitat could be counterproductive. It functions as a warning against a simplistic solution. Choice A.",
@@ -1033,7 +1033,7 @@
       },
       {
         "key": "B",
-        "text": "Imaging replaces all judgment in restoration work."
+        "text": "Imaging is reliable enough that specialists' interpretation is rarely necessary."
       },
       {
         "key": "C",
@@ -1045,7 +1045,7 @@
       },
       {
         "key": "E",
-        "text": "Restoration is now always faster and cheaper."
+        "text": "The added time and cost of using imaging occur only during the initial scanning phase."
       }
     ],
     "correctAnswer": {
@@ -1054,9 +1054,9 @@
     },
     "distractorRationale": {
       "A": "The passage does not claim old solvents outperform imaging; it presents imaging as a helpful analytical tool. The main idea is that imaging aids analysis but does not remove the need for judgment (D).",
-      "B": "The passage explicitly says imaging does not replace judgment, contradicting this. Its main idea is that imaging helps but judgment remains necessary (D).",
+      "B": "The passage says interpreting the imaging output takes trained specialists and time, and that some spectral signatures overlap and can be misread — meaning specialist judgment is regularly needed, not rarely. The main idea is that imaging aids analysis without eliminating the need for judgment (D).",
       "C": "Conservators are never said to ignore historical value; the passage in fact emphasizes it. The main idea is that imaging assists while judgment is still required (D).",
-      "E": "The passage notes imaging can be slower and costlier, so this overstates the benefit. Its main idea is that imaging supports analysis without replacing judgment (D)."
+      "E": "The passage attributes added time and cost to interpreting the imaging output, which requires trained specialists — an ongoing effort, not one confined to the initial scan. The main idea is that imaging supports analysis without replacing judgment or guaranteeing faster, cheaper work (D)."
     },
     "explanation": "The passage presents multispectral imaging as a useful tool that lets conservators study a work before cleaning it, while emphasizing that human judgment is still necessary. Choice D.",
     "estimatedTimeSeconds": 70,
@@ -1077,15 +1077,15 @@
     "choices": [
       {
         "key": "A",
-        "text": "It has eliminated the need for any chemical cleaning."
+        "text": "It has eliminated the need for solvents in every restoration."
       },
       {
         "key": "B",
-        "text": "It can always identify every pigment without error."
+        "text": "It can identify every pigment layer without any risk of misreading."
       },
       {
         "key": "C",
-        "text": "It has made restorations universally cheaper."
+        "text": "It has lowered the overall cost of restoration projects."
       },
       {
         "key": "D",
@@ -1093,7 +1093,7 @@
       },
       {
         "key": "E",
-        "text": "It has made murals easier to repaint from scratch."
+        "text": "It has made it unnecessary to remove any original material during cleaning."
       }
     ],
     "correctAnswer": {
@@ -1101,10 +1101,10 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "The passage does not say imaging eliminates chemical cleaning. It says mapping composition first has reduced accidental loss of fragile layers (D).",
-      "B": "The passage notes spectral signatures can overlap and be misread, so imaging is not error-free. The reduction in damage comes from mapping before touching the surface (D).",
-      "C": "Universal cheapness is not claimed; imaging can be more expensive. What reduced damage was mapping composition before intervening (D).",
-      "E": "The passage is about analysis before cleaning, not repainting murals from scratch. The damage reduction came from mapping composition first (D)."
+      "A": "Solvents (the traditional cleaning method) are not stated to be eliminated; the passage says imaging changes when analysis happens relative to cleaning, reducing accidental loss by letting teams map composition first (D), not that solvents are no longer used.",
+      "B": "The passage explicitly says some spectral signatures overlap and can be misread, contradicting any claim of zero risk. What reduced accidental damage was mapping composition before touching the surface (D), not error-free pigment identification.",
+      "C": "The passage states the opposite — equipment is costly and interpretation takes specialist time, making some restorations slower and more expensive. The reduction in damage came from mapping composition before intervening (D), not from lower costs.",
+      "E": "The passage describes cases where scans prevented mistaking original glaze for grime, not a general end to removing any material; some cleaning of grime or past repairs still occurs. The reduction in damage came from mapping composition before touching the surface (D)."
     },
     "explanation": "The passage says teams now map the composition before touching the surface, which has reduced accidental loss of fragile layers in several cases. Choice D.",
     "estimatedTimeSeconds": 65,
@@ -1125,7 +1125,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The technique is useless for valuable works."
+        "text": "The technique is most useful for restorations where cost is not a concern."
       },
       {
         "key": "B",
@@ -1137,11 +1137,11 @@
       },
       {
         "key": "D",
-        "text": "The technique always produces the same result as traditional inspection."
+        "text": "The technique mainly confirms what traditional visual inspection had already found."
       },
       {
         "key": "E",
-        "text": "The technique is mainly designed for outdoor sculptures."
+        "text": "The technique is mainly useful for restorations that do not involve layered paint."
       }
     ],
     "correctAnswer": {
@@ -1149,10 +1149,10 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "The passage treats imaging as valuable precisely for important works, so 'useless' is the reverse of its point. The supported inference is that cost is justified by the work's historical value (C).",
+      "A": "The passage frames cost as a real tradeoff weighed against a work's historical value ('the added cost is justified when the work has historical value'), not as irrelevant; the supported inference is that the technique is attractive specifically because its cost can be justified by historical value (C).",
       "B": "Imaging is described as a tool used before cleaning, not only afterward. The best-supported inference is that its cost is justified when the work has historical value (C).",
-      "D": "The passage says imaging can reveal more than traditional inspection and can also be misread, so results are not always identical. The supported inference is the cost-versus-value point (C).",
-      "E": "Outdoor sculptures are not the focus; the passage discusses paintings and layered works. The inference is that imaging is attractive when justified by historical value (C)."
+      "D": "The passage's point is that imaging reveals layers that 'look identical under ordinary viewing' — information traditional inspection could not access, not merely confirmation of it. The supported inference concerns cost being justified by historical value (C).",
+      "E": "The technique's specific value is distinguishing layers — underdrawings, corrections, pigment versus grime — making it most relevant precisely when layered paint is involved, the opposite of this claim. The supported inference is the cost-versus-historical-value point (C)."
     },
     "explanation": "The passage notes that imaging can be slower and more expensive, and that advocates see the cost as justified when the work has historical value that cannot be recovered if lost. That supports choice C.",
     "estimatedTimeSeconds": 80,
@@ -1177,11 +1177,11 @@
       },
       {
         "key": "B",
-        "text": "It introduces a new restoration method unrelated to the main topic."
+        "text": "It contrasts the new imaging technique with the solvent-based cleaning described earlier in the passage."
       },
       {
         "key": "C",
-        "text": "It proves that restoration no longer needs experts."
+        "text": "It shows that specialist interpretation becomes unnecessary once the imaging data is collected."
       },
       {
         "key": "D",
@@ -1198,8 +1198,8 @@
     },
     "distractorRationale": {
       "A": "Emphasizing uncertainty is close, but the sentence's specific job is to qualify the earlier praise by flagging a limitation. Choice E captures that role more precisely.",
-      "B": "The sentence does not introduce a new, unrelated method; it addresses the same imaging technique. It qualifies the prior praise by noting a limitation (E).",
-      "C": "The sentence says the opposite of removing the need for experts: judgment is still required. It qualifies the earlier praise with a limitation (E).",
+      "B": "That contrast is drawn in the passage's opening sentences, not here; this sentence's own job is to flag a limitation of the imaging technique itself (overlapping, misreadable signatures), which is why it qualifies the earlier praise (E).",
+      "C": "The passage says the opposite: interpreting the output 'takes trained specialists and time,' and this very sentence stresses that judgment is still required because signatures can be misread. It qualifies the earlier praise by noting a limitation (E).",
       "D": "There is no shift to anecdote here. The sentence tempers the earlier positive treatment by naming a limit of the technique (E)."
     },
     "explanation": "This sentence qualifies the earlier positive discussion by explaining that imaging has limits and cannot fully replace expert judgment. Choice E.",
@@ -1225,19 +1225,19 @@
       },
       {
         "key": "B",
-        "text": "Wind farms always increase biodiversity in the sea."
+        "text": "The clustering of fish near turbine foundations shows that wind farms increase overall biodiversity."
       },
       {
         "key": "C",
-        "text": "Fish avoid all turbine foundations permanently."
+        "text": "Fish that prefer open water tend to avoid areas near turbine foundations."
       },
       {
         "key": "D",
-        "text": "Construction has no measurable effect on fish populations."
+        "text": "The construction-period dip in fish populations shows that offshore wind farms are generally harmful to marine life."
       },
       {
         "key": "E",
-        "text": "The study focuses mainly on coastal birds."
+        "text": "The study's main focus is documenting how construction disrupted the seabed."
       }
     ],
     "correctAnswer": {
@@ -1245,10 +1245,10 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "The passage does not claim wind farms always raise biodiversity; effects vary by species. The main point is that impacts are uneven and require site-by-site assessment (A).",
-      "C": "Fish are described as rebounding, not permanently avoiding foundations. The main point is the uneven, site-specific nature of the effects (A).",
-      "D": "The passage reports a construction-period dip, so construction does have a measurable effect. The main point is that effects vary and must be judged per site (A).",
-      "E": "The passage focuses on fish, not coastal birds. Its main point is that wind farms affect marine life unevenly and should be assessed site by site (A)."
+      "B": "The passage states researchers found 'no evidence that the farms increased overall biodiversity,' since gains for reef-associated species were offset by the retreat of open-water species. The main point is the uneven, site-specific effect (A).",
+      "C": "This detail is accurate but too narrow to be the main point, which is that effects vary by species and require site-by-site assessment (A), not a single fact about open-water fish.",
+      "D": "The dip is real, but the passage resists any single verdict and notes species later rebounded and even clustered near turbines. The main point is uneven, site-specific effects (A), not general harm.",
+      "E": "Construction disruption is only one stage discussed; the passage's central point concerns the overall uneven, long-term effects on fish and the call for site-by-site evaluation (A)."
     },
     "explanation": "The passage explains that wind farms can help some species and displace others, so their effects must be evaluated site by site. Choice A.",
     "estimatedTimeSeconds": 70,
@@ -1269,11 +1269,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "They disappeared completely during construction and never returned."
+        "text": "They declined during construction and continued declining after the work was finished."
       },
       {
         "key": "B",
-        "text": "They increased only in open water areas."
+        "text": "They increased near the turbine foundations because construction attracted more fish immediately."
       },
       {
         "key": "C",
@@ -1281,11 +1281,11 @@
       },
       {
         "key": "D",
-        "text": "They stayed exactly the same throughout the study."
+        "text": "They dipped during construction and had not yet recovered by the time the study concluded."
       },
       {
         "key": "E",
-        "text": "They were unaffected only near turbine foundations."
+        "text": "They were affected only by noise, not by sediment disturbance."
       }
     ],
     "correctAnswer": {
@@ -1293,10 +1293,10 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "The passage says fish rebounded later, so they did not vanish permanently. The correct detail is a dip during construction followed by a rebound (C).",
-      "B": "The increase described is near the foundations, not only in open water; open-water species stayed sparse. The detail is a construction dip then a rebound (C).",
-      "D": "Populations changed during construction, so they did not stay exactly the same. They dipped and then rebounded (C).",
-      "E": "Fish near the foundations were affected during construction, not unaffected. They dipped and later rebounded (C)."
+      "A": "The decline during construction is accurate, but the passage says populations 'later rebounded once the work was finished,' not that the decline continued. The detail is a dip followed by a rebound (C).",
+      "B": "The passage reverses this timing: fish dipped during construction from noise and disturbed sediment, and only clustered near the foundations later, once the structures functioned as artificial reefs. The detail is a dip then a rebound (C).",
+      "D": "The passage indicates recovery did occur ('later rebounded once the work was finished'), not that it remained incomplete by the study's end. The detail is a dip followed by a completed rebound (C).",
+      "E": "The passage attributes the construction-period dip to both noise and disturbed sediment together, not noise alone. The detail is a dip during construction followed by a rebound (C)."
     },
     "explanation": "The passage says fish populations near turbine foundations initially dipped during construction but later rebounded. Choice C.",
     "estimatedTimeSeconds": 65,
@@ -1317,7 +1317,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The study proves that offshore wind farms always harm fish."
+        "text": "The construction-period decline suggests that offshore wind farms cause lasting harm to fish populations."
       },
       {
         "key": "B",
@@ -1325,15 +1325,15 @@
       },
       {
         "key": "C",
-        "text": "Open-water species thrive near all artificial reefs."
+        "text": "Open-water species are likely drawn to any structure that functions as an artificial reef."
       },
       {
         "key": "D",
-        "text": "Construction never matters once the farm is built."
+        "text": "The rebound in fish populations shows that construction has little lasting influence on which species are found near the turbines."
       },
       {
         "key": "E",
-        "text": "The researchers ignored species differences."
+        "text": "The researchers concluded that offshore wind farms modestly increase overall biodiversity despite reducing it for some species."
       }
     ],
     "correctAnswer": {
@@ -1341,10 +1341,10 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "'Always harm' is an overstatement the passage avoids; some species benefited. The supported inference is that a structure may help one species while displacing another (B).",
-      "C": "Open-water species are described as remaining sparse, not thriving near artificial reefs. The inference is that a structure can help one species and displace another (B).",
-      "D": "The construction-period dip shows construction does matter, contradicting this. The inference is that a structure benefits some species while displacing others (B).",
-      "E": "The researchers in fact distinguished among species, so they did not ignore differences. The supported inference is the help-one, displace-another point (B)."
+      "A": "The decline was temporary; the passage reports that populations rebounded and some species later clustered near turbines, so 'lasting harm' overstates the evidence. The supported inference is that a structure may help one species while displacing another (B).",
+      "C": "The passage says open-water species remained sparse near turbines, avoiding rather than being drawn to the structures. The supported inference is the help-one, displace-another point (B).",
+      "D": "The passage indicates a lasting compositional shift instead: reef-associated species cluster near the turbines while open-water species remain sparse. The supported inference is that a structure may help one species while displacing another (B).",
+      "E": "The passage states researchers found 'no evidence that the farms increased overall biodiversity,' since gains were roughly offset by losses elsewhere. The supported inference is the help-one, displace-another point (B)."
     },
     "explanation": "Because some species clustered around the foundations while open-water species remained sparse, the passage supports the inference that a structure can benefit one species while displacing another. Choice B.",
     "estimatedTimeSeconds": 75,
@@ -1365,15 +1365,15 @@
     "choices": [
       {
         "key": "A",
-        "text": "It dismisses the study as unimportant."
+        "text": "It summarizes the early opposition to offshore wind farms mentioned at the start of the passage."
       },
       {
         "key": "B",
-        "text": "It provides an emotional appeal."
+        "text": "It reassures readers that wind farms pose little threat to marine life."
       },
       {
         "key": "C",
-        "text": "It changes the topic to the economics of wind power."
+        "text": "It calls for banning offshore wind farms until further research is completed."
       },
       {
         "key": "D",
@@ -1389,9 +1389,9 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "The final sentence draws a measured conclusion rather than dismissing the study. It summarizes the cautious site-by-site recommendation (D).",
-      "B": "The sentence offers an analytical conclusion, not an emotional appeal. Its function is to state the cautious per-site conclusion (D).",
-      "C": "There is no shift to economics; the focus stays on environmental effects. The sentence summarizes the site-by-site conclusion (D).",
+      "A": "That summary belongs to the passage's opening, not its closing; the final sentence instead states the authors' own cautious recommendation to evaluate each site separately (D).",
+      "B": "The passage avoids reassurance and stresses that effects vary by site rather than downplaying risk; the sentence instead summarizes the cautious site-by-site conclusion (D).",
+      "C": "The passage recommends site-by-site evaluation, not a moratorium; a ban is not part of the authors' stated conclusion, which is the cautious recommendation to assess each site (D).",
       "E": "The sentence reinforces, rather than counters, the study's central finding. It summarizes the authors' cautious conclusion to evaluate each site separately (D)."
     },
     "explanation": "The final sentence states the authors' cautious conclusion: effects vary, so each site should be judged individually. Choice D.",

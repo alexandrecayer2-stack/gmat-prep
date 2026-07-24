@@ -856,7 +856,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Urban wetlands are attractive only when they replace expensive commercial land."
+        "text": "Urban wetlands are valuable mainly because they eliminate the need for costly levees."
       },
       {
         "key": "B",
@@ -864,7 +864,7 @@
       },
       {
         "key": "C",
-        "text": "Levees are always less effective than wetlands at preventing floods."
+        "text": "The study found that the restored marshes reduced flooding more effectively than traditional seawalls."
       },
       {
         "key": "D",
@@ -880,8 +880,8 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "This narrows the passage to a single condition about commercial land, missing the broader dual-benefit point.",
-      "C": "The passage does not claim levees are always worse than wetlands; it presents wetlands as a complement, not a blanket superior.",
+      "A": "The passage explicitly cautions that wetlands 'are not a complete substitute for levees' and are 'one layer in a wider defense system,' so this overstates their role. The main point is the dual ecological and storm-protection benefit (B).",
+      "C": "This local comparison is a true supporting detail but is too narrow to be the main idea, which is the broader dual-benefit point about ecological and storm-protection value (B), especially since levees remain part of the defense system.",
       "D": "The passage does not side with critics who wanted development; it defends the restoration's value.",
       "E": "Water-quality sensors are a detail, not the central idea, which is the dual ecological and storm-protection benefit."
     },
@@ -952,11 +952,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "The city believes wetlands can replace levees entirely."
+        "text": "The city's long-term goal is to phase out its levees in favor of wetlands."
       },
       {
         "key": "B",
-        "text": "The city restored the marshes only because bird habitats were endangered."
+        "text": "The flood-control benefits of the marshes were anticipated from the very beginning of the project."
       },
       {
         "key": "C",
@@ -976,8 +976,8 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "The passage does not claim wetlands can fully replace levees; the final sentence says the opposite.",
-      "B": "Bird habitat is one benefit, but the passage does not say it was the only reason for restoration.",
+      "A": "The passage explicitly states that wetlands are 'not a complete substitute for levees' and are 'one layer in a wider defense system,' directly contradicting any plan to phase out levees. The supported inference is that planners may value land for multiple functions (C).",
+      "B": "The passage says planners 'soon discovered a second benefit,' indicating the flood-control value was found later, not anticipated from the start. The supported inference is that planners may value land for multiple functions (C).",
       "D": "The passage does not rank storm protection above habitat value; it presents both as valued functions.",
       "E": "Sensors are a minor detail and are not said to outweigh the wetlands; the supported inference is that planners may value land for multiple functions."
     },
@@ -1048,7 +1048,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Medical-device manufacturers should stop using software components."
+        "text": "Modular medical devices eliminate the coordination challenges associated with using multiple suppliers."
       },
       {
         "key": "B",
@@ -1060,11 +1060,11 @@
       },
       {
         "key": "D",
-        "text": "Disposable attachments are the only part of a medical device that matters."
+        "text": "Disposable attachments are the primary source of cost savings in the new modular system."
       },
       {
         "key": "E",
-        "text": "The company changed its products mainly to lower wages."
+        "text": "The company changed its products mainly to reduce the cost of regulatory recertification."
       }
     ],
     "correctAnswer": {
@@ -1072,10 +1072,10 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "The passage does not urge abandoning software components; it describes benefits of modular design.",
+      "A": "The passage reports that critics worry the modular approach 'could increase coordination costs' because more suppliers must meet tighter specifications, the opposite of elimination. The main idea is that modular design eases repair, customization, and adaptation despite needing tighter coordination (B).",
       "C": "The passage does not say hospitals prefer older, simpler devices.",
-      "D": "Disposable attachments are one element, not the only thing that matters.",
-      "E": "Lowering wages is not the stated motive; the main idea is that modular design eases repair, customization, and adaptation despite needing tighter coordination."
+      "D": "The passage attributes savings to keeping the costly base unit in service rather than discarding it, not to the disposable attachments themselves. The main idea is the broader set of benefits from modular design (B).",
+      "E": "The passage states the company adopted the method after hospitals complained devices were hard to repair; easier regulatory updates are mentioned as an additional benefit, not the main stated motive. The main idea is the broader repair, customization, and adaptation benefits (B)."
     },
     "explanation": "The passage explains that modular devices solve repair and customization problems, reduce waste, and can adapt to local regulations, while also creating coordination challenges.",
     "estimatedTimeSeconds": 100,
@@ -1100,19 +1100,19 @@
       },
       {
         "key": "B",
-        "text": "The device never needs software updates."
+        "text": "The device can update its software only when a new attachment is installed."
       },
       {
         "key": "C",
-        "text": "Hospitals no longer need any suppliers."
+        "text": "The modular approach reduces the number of suppliers a hospital must work with."
       },
       {
         "key": "D",
-        "text": "The hardware must be redesigned for every clinic."
+        "text": "The base unit must be recertified whenever a new attachment is introduced."
       },
       {
         "key": "E",
-        "text": "The system eliminates all coordination costs."
+        "text": "The system removes the coordination challenges that critics raised about tighter specifications."
       }
     ],
     "correctAnswer": {
@@ -1120,10 +1120,10 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "The passage does not claim the device never needs software updates.",
-      "C": "It does not say hospitals no longer need suppliers.",
-      "D": "Redesigning hardware for every clinic is the opposite of the stated advantage.",
-      "E": "The passage notes coordination challenges remain, so it does not claim they are eliminated; the stated advantage is that the base unit stays in service when an attachment wears out."
+      "B": "The passage ties software flexibility to serving different clinics and hospitals, not to attachment installation, so this misstates the relationship. The stated advantage is that the base unit stays in service when an attachment wears out (A).",
+      "C": "The passage reports critics' concern that the approach 'could increase coordination costs because more suppliers must meet tighter specifications,' the opposite of a reduction. The stated advantage is that the base unit remains in service when an attachment wears out (A).",
+      "D": "The passage says a rule change may require updating 'only one module rather than recertifying an entire device,' the opposite of requiring base-unit recertification for every new attachment. The stated advantage is that the base unit stays in service when an attachment wears out (A).",
+      "E": "The passage presents supporters as arguing the benefits outweigh the coordination concern, not that the concern is removed; critics' worry stands unresolved. The stated advantage is that the base unit stays in service when an attachment wears out (A)."
     },
     "explanation": "The passage explicitly says the base unit stays in service while worn attachments are replaced, which is one advantage of the modular design.",
     "estimatedTimeSeconds": 100,
@@ -1148,19 +1148,19 @@
       },
       {
         "key": "B",
-        "text": "The company can ignore suppliers because the design is fully self-contained."
+        "text": "The company's reliance on outside suppliers will likely decrease as the modular system matures."
       },
       {
         "key": "C",
-        "text": "Hospitals always prefer devices that cannot be repaired."
+        "text": "Hospitals value repairability more than they value cost savings."
       },
       {
         "key": "D",
-        "text": "The new system guarantees lower production costs in every case."
+        "text": "The modular system guarantees that its cost savings will exceed the added coordination expense."
       },
       {
         "key": "E",
-        "text": "The company will stop selling base units."
+        "text": "The company will eventually replace base units with fully disposable versions."
       }
     ],
     "correctAnswer": {
@@ -1168,10 +1168,10 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "The passage notes coordination challenges, so the company cannot simply ignore suppliers.",
-      "C": "The passage does not say hospitals prefer unrepairable devices; it stresses easier repair.",
-      "D": "The passage does not guarantee lower costs in every case.",
-      "E": "Nothing indicates the company will stop selling base units; the supported inference is that the system suits places with differing local rules."
+      "B": "The passage gives no basis for predicting reduced supplier reliance; critics instead flag that more suppliers are needed to meet tighter specifications. The supported inference is that the system suits places with differing local rules (A).",
+      "C": "The passage does not rank hospitals' priorities between repairability and cost; it presents both as motivations without weighting one over the other. The supported inference is that the system suits places with differing local rules (A).",
+      "D": "The passage presents the savings-versus-coordination-cost tradeoff as a live debate between critics and supporters, without resolving which side wins, so no such guarantee is supported. The supported inference is that the system suits places with differing local rules (A).",
+      "E": "The passage describes the base unit as the durable component meant to stay in service while attachments are replaced, not something to be phased out or made disposable. The supported inference is that the system suits places with differing local rules (A)."
     },
     "explanation": "Because the modular system can adapt software settings without changing hardware, the passage supports the inference that it is useful where local regulations differ.",
     "estimatedTimeSeconds": 100,
@@ -1208,7 +1208,7 @@
       },
       {
         "key": "E",
-        "text": "compare medical devices with consumer electronics only."
+        "text": "restate the hospitals' original complaint about repair difficulty."
       }
     ],
     "correctAnswer": {
@@ -1219,7 +1219,7 @@
       "A": "The final sentence does not single out critics by name.",
       "C": "It does not prove modular devices are cheaper than older ones.",
       "D": "It raises no new hospital complaint.",
-      "E": "It does not restrict the comparison to consumer electronics; its role is to summarize the new strategy in broader terms as a family of interoperable parts."
+      "E": "That complaint is described earlier as the reason the company adopted modular design; the final sentence instead summarizes the company's new strategy in broader terms as a family of interoperable parts (B)."
     },
     "explanation": "The final sentence rephrases the shift as moving from one rigid product to a family of interoperable parts, which broadens the summary of the strategy.",
     "estimatedTimeSeconds": 100,
@@ -1244,7 +1244,7 @@
       },
       {
         "key": "B",
-        "text": "Imported goods prove that all desert communities relied on the same trade routes."
+        "text": "Imported goods prove that the settlement's officials controlled trade routes across the entire region."
       },
       {
         "key": "C",
@@ -1265,7 +1265,7 @@
     },
     "distractorRationale": {
       "A": "The passage argues against reading sparse finds as poverty, so calling the settlement poor misses the point.",
-      "B": "It does not claim all desert communities used the same routes; that overgeneralizes.",
+      "B": "The seal impressions suggest goods were tracked by officials at this settlement, not that it controlled regional trade routes; this overstates the evidence. The main idea is that sparse finds can still reveal participation in long-distance exchange and selective resource management (C).",
       "D": "Ranking seal impressions above ceramic jars is a detail, not the main idea.",
       "E": "The passage does not conclude the site was abandoned quickly; the main idea is that sparse finds can still show participation in long-distance exchange and selective resource management."
     },
@@ -1292,11 +1292,11 @@
       },
       {
         "key": "B",
-        "text": "The settlement had no contact with other regions."
+        "text": "The settlement's contact with other regions was purely accidental rather than organized."
       },
       {
         "key": "C",
-        "text": "The jars were made locally."
+        "text": "The jars were made in nearby workshops within the region."
       },
       {
         "key": "D",
@@ -1312,8 +1312,8 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "The seal impressions point to outside contact through official tracking, not isolation.",
-      "C": "The passage attributes the jars to distant workshops, not local manufacture.",
+      "B": "The seal impressions suggest goods were tracked by officials, implying organized administration rather than accidental contact. According to the passage, the seal impressions indicate goods were tracked by officials rather than traded informally (A).",
+      "C": "The passage states the jars came from workshops 'hundreds of miles away,' not from nearby regional workshops. It is the seal impressions, not the jars' origin, that indicate goods were tracked by officials (A).",
       "D": "Nothing says luxury objects were buried intentionally.",
       "E": "The site is not described as military storage; the seal impressions indicate goods were tracked by officials rather than traded informally."
     },
@@ -1340,7 +1340,7 @@
       },
       {
         "key": "B",
-        "text": "The lack of luxury objects proves that the settlement was isolated."
+        "text": "The small number of recovered objects suggests that the settlement had limited contact with distant communities."
       },
       {
         "key": "C",
@@ -1348,11 +1348,11 @@
       },
       {
         "key": "D",
-        "text": "The archaeologists believe all desert sites had identical records."
+        "text": "The archaeologists compare the settlement's import patterns with those of other, wealthier desert sites in the region."
       },
       {
         "key": "E",
-        "text": "The site was richer than any nearby settlement."
+        "text": "The findings suggest that the settlement was in fact wealthier than earlier scholars believed."
       }
     ],
     "correctAnswer": {
@@ -1361,9 +1361,9 @@
     },
     "distractorRationale": {
       "A": "The passage does not establish that imports were limited strictly to arid-useful goods; this overstates the selective-import point.",
-      "B": "The passage uses the sparse record to argue against isolation, not for it.",
-      "D": "It does not claim all desert sites had identical records.",
-      "E": "The passage makes no comparison ranking this site as richer than neighbors; the supported inference is that the community had connections beyond the site."
+      "B": "The passage explicitly rejects this reading: distant ceramic workshops and administrative seal impressions show real contact; scarcity reflects selective importing, not limited contact. The supported inference is that the community had connections beyond the site (C).",
+      "D": "The passage never introduces or compares data from other desert sites; it focuses solely on this settlement's own artifact record, so this out-of-scope comparison is unsupported. The supported inference concerns this community's own external connections (C).",
+      "E": "The passage revises the 'poverty' reading only to say the settlement was selective and resource-conserving, not that it was wealthy or richer than believed; no wealth ranking is offered. The supported inference is about external connections, not relative wealth (C)."
     },
     "explanation": "Because the passage describes ceramics from distant workshops and official tracking of goods, it supports the inference that the community had connections beyond the site itself.",
     "estimatedTimeSeconds": 100,
@@ -1384,11 +1384,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "reject the new evidence entirely."
+        "text": "restate the earlier point that the settlement imported only what it needed."
       },
       {
         "key": "B",
-        "text": "suggest that the archaeologists are uncertain about the value of any excavation."
+        "text": "suggest that further excavation is needed before firm conclusions can be drawn."
       },
       {
         "key": "C",
@@ -1396,11 +1396,11 @@
       },
       {
         "key": "D",
-        "text": "argue that luxury objects are more reliable than seal impressions."
+        "text": "highlight that seal impressions provide stronger evidence than ceramic jars."
       },
       {
         "key": "E",
-        "text": "imply that the settlement was definitively richer than previously believed."
+        "text": "suggest that the settlement was in fact wealthier than earlier assessments believed."
       }
     ],
     "correctAnswer": {
@@ -1408,10 +1408,10 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "The final sentence does not reject the new evidence; it cautions about interpreting it.",
-      "B": "It does not express doubt about the value of excavation in general.",
-      "D": "It does not claim luxury objects are more reliable than seal impressions.",
-      "E": "It does not declare the settlement definitively richer; it warns against equating a limited artifact record with a limited social world."
+      "A": "This describes an earlier sentence about the community's import behavior, not the function of the final sentence, which warns against equating a limited material record with a limited social world (C).",
+      "B": "The passage never calls for additional excavation; the final sentence's caution concerns interpreting existing evidence, not the need for more digging. Its actual function is warning against equating scarcity with a limited social world (C).",
+      "D": "The final sentence does not rank the reliability of different artifact types; it cautions against equating a limited material record with a limited social world (C).",
+      "E": "The final sentence makes no claim about wealth; it is a methodological caution against inferring a limited social world from a limited material record (C)."
     },
     "explanation": "The final sentence cautions readers not to overinterpret the sparse material record. It does not reject the evidence, only the simplistic inference from that evidence.",
     "estimatedTimeSeconds": 100,

@@ -1721,11 +1721,11 @@
       },
       {
         "key": "B",
-        "text": "Customers care only about the absolute price they pay, not about how that price is set."
+        "text": "Surveys show that perceptions of fairness are the primary factor driving whether a customer returns to an online retailer."
       },
       {
         "key": "C",
-        "text": "Static pricing always produces higher revenue than algorithmic pricing."
+        "text": "Static pricing generally produces higher revenue for online retailers than algorithmic pricing does."
       },
       {
         "key": "D",
@@ -1742,8 +1742,8 @@
     },
     "distractorRationale": {
       "A": "Saying algorithmic pricing is more efficient and should be adopted overstates one side; the passage's point is that per-sale optimization can erode trust and future profit (E).",
-      "B": "That customers care only about absolute price contradicts the passage, which stresses perceptions of fairness over absolute price.",
-      "C": "Claiming static pricing always yields higher revenue overstates the case; the passage does not make this absolute claim, but the nuanced one in E.",
+      "B": "This restates a true supporting detail (surveys tie returns to perceived fairness) but omits the passage's actual point about per-sale optimization eroding trust and prompting firms to restrain their algorithms; it is too narrow to be the main point (E).",
+      "C": "The passage never compares overall revenue between static and algorithmic pricing; it even credits algorithmic pricing with efficiency benefits (clearing inventory faster, matching competitors), so this unsupported comparison is not the passage's point, which is the trust-erosion tension captured in E.",
       "D": "A legal disclosure requirement is never advocated; the passage describes firms voluntarily restraining algorithms, the idea captured in E."
     },
     "explanation": "The passage's central claim is that per-sale optimization can erode trust and thus future profit, prompting some firms to limit their algorithms. A and C overstate one side, B contradicts the passage, and D introduces a legal requirement the passage never advocates.",
@@ -1901,7 +1901,7 @@
       },
       {
         "key": "C",
-        "text": "arguing that the Hanseatic League should be regarded as a kind of state"
+        "text": "arguing that the League's economic coordination could permanently substitute for centralized political authority"
       },
       {
         "key": "D",
@@ -1918,7 +1918,7 @@
     },
     "distractorRationale": {
       "A": "Describing the goods traded is a detail, not the passage's primary concern, which is how voluntary cooperation gave the League power and limited its endurance (B).",
-      "C": "Arguing the League was a kind of state contradicts the passage, which stresses its looseness and lack of central authority.",
+      "C": "The passage's arc contradicts this: the League's voluntary coordination eventually 'faded, eclipsed by the very kind of consolidated political authority it had never possessed,' so coordination did not permanently substitute for that authority. The passage's actual concern is both the power and the limits of that cooperation (B).",
       "D": "Contrasting military strategies is not the focus; the passage centers on economic cooperation and its limits, as B states.",
       "E": "Tracing individual merchants' careers is not what the passage does; its concern is the League's cooperative structure and decline (B)."
     },
@@ -1945,7 +1945,7 @@
       },
       {
         "key": "C",
-        "text": "it controlled the only ports on the Baltic and North Seas"
+        "text": "its member towns granted one another mutual trading privileges"
       },
       {
         "key": "D",
@@ -1963,7 +1963,7 @@
     "distractorRationale": {
       "A": "A powerful standing fleet contradicts the passage, which says the League had no permanent army or fleet; it negotiated because kings depended on its tax revenue (D).",
       "B": "Fixed, regular assemblies are not given as the reason for favorable terms; the leverage came from kings' reliance on Hanseatic tax revenue (D).",
-      "C": "Controlling the only Baltic and North Sea ports is not stated; the negotiating leverage the passage cites is the kings' dependence on tax revenue (D).",
+      "C": "Mutual trading privileges describe how member towns cooperated with each other, not why kings specifically offered favorable terms; the passage ties that negotiating leverage to kings' dependence on Hanseatic tax revenue (D).",
       "E": "Alliances with rival centralized states is unsupported and counter to the passage; the cited reason is the tax revenue kings depended on (D)."
     },
     "explanation": "The passage states that the League could negotiate favorable terms with kings who depended on the taxes that Hanseatic commerce generated. A contradicts the passage (the League had no permanent army or fleet), and the other options are unsupported.",
@@ -2029,7 +2029,7 @@
       },
       {
         "key": "B",
-        "text": "internal disputes over who should serve as its permanent ruler"
+        "text": "growing disagreements among member towns over extending trading privileges to new members"
       },
       {
         "key": "C",
@@ -2050,7 +2050,7 @@
     },
     "distractorRationale": {
       "A": "Exhaustion of traded resources is not the cause the passage gives for the decline; it cites the rise of centralized states the loose League could not match (C).",
-      "B": "Disputes over a permanent ruler is impossible, since the passage stresses the League had no such ruler; the decline came from rival centralized states (C).",
+      "B": "The passage never attributes the League's decline to internal disputes over extending trading privileges; it identifies the cause as the rise of centralized states with standing fleets and unified tariffs, which the loose confederation could not match (C).",
       "D": "A sudden loss of interest in trade is unsupported; the passage attributes the decline to centralized states with fleets and unified tariffs (C).",
       "E": "Towns refusing one another trading privileges is not the stated cause; the decline stemmed from competition with centralized states, as C states."
     },
@@ -2069,7 +2069,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "demonstrate that language has no effect on how people perceive color"
+        "text": "review the history of proposals about language and color perception without reaching any conclusion"
       },
       {
         "key": "B",
@@ -2093,7 +2093,7 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "Claiming language has no effect on color perception is an extreme the passage rejects; its purpose is the moderate, evidence-backed conclusion in B.",
+      "A": "The passage does not merely survey the debate without conclusion; it explicitly reaches a moderate, evidence-based conclusion ('language is neither irrelevant to perception nor its master'), which is the passage's purpose captured in B.",
       "C": "Claiming language determines what speakers can see is the strong extreme the passage scales back, not its purpose, which is the measured view in B.",
       "D": "Describing the anatomy of the visual system is a detail, not the main purpose of presenting a moderate, supported conclusion (B).",
       "E": "Comparing several languages' color vocabularies is a detail; the passage's aim is the balanced conclusion about language and color perception (B)."

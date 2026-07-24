@@ -632,7 +632,7 @@
    },
    {
     "key": "B",
-    "text": "prove that coral reefs can no longer be saved."
+    "text": "warn that coral reefs are likely doomed unless restoration efforts expand dramatically."
    },
    {
     "key": "C",
@@ -653,7 +653,7 @@
   },
   "distractorRationale": {
    "A": "The passage does not advocate abandoning coral gardening; it presents both gardening and heat-tolerant strains as complementary efforts, so this misstates the purpose.",
-   "B": "The passage is not defeatist about reefs; it describes restoration efforts and their value alongside emissions cuts, the opposite of declaring reefs unsavable.",
+   "B": "The passage never portrays reefs as doomed; it says restoration can buy time only if paired with sharp reductions in greenhouse-gas emissions, not that restoration efforts merely need to expand—this both overstates the tone and misstates the passage's actual condition for success.",
    "C": "A detailed cost comparison of two techniques is not the focus; the passage gives a balanced overview rather than a financial analysis.",
    "D": "The passage notes limitations rather than simply celebrating nurseries, so an unqualified celebration overstates its tone."
   },
@@ -685,11 +685,11 @@
    },
    {
     "key": "D",
-    "text": "relocating fish to degraded reefs."
+    "text": "transplanting coral fragments onto degraded reefs without nursery cultivation."
    },
    {
     "key": "E",
-    "text": "covering the ocean floor with artificial structures."
+    "text": "installing artificial reef structures for coral larvae to colonize."
    }
   ],
   "correctAnswer": {
@@ -699,8 +699,8 @@
   "distractorRationale": {
    "A": "Breeding heat-tolerant strains in labs describes the 'super corals' approach, not coral gardening, which grows and transplants fragments.",
    "C": "Cutting emissions at the source is the broader solution the passage urges, not the definition of coral gardening.",
-   "D": "Relocating fish is never described as part of coral gardening, which involves growing coral fragments and transplanting them onto reefs.",
-   "E": "Covering the ocean floor with artificial structures is not what the passage describes; gardening means transplanting nursery-grown coral fragments."
+   "D": "The passage defines coral gardening as growing fragments in nurseries and then transplanting them; skipping the nursery step contradicts that definition, even though transplanting alone is part of the real process.",
+   "E": "The passage describes coral gardening as growing nursery fragments and transplanting them, not as installing artificial structures for larvae—a plausible-sounding restoration idea this passage never mentions."
   },
   "explanation": "The passage defines coral gardening as growing fragments in underwater nurseries and transplanting them onto degraded reefs.",
   "estimatedTimeSeconds": 105
@@ -771,11 +771,11 @@
    },
    {
     "key": "C",
-    "text": "open hostility."
+    "text": "quiet impatience."
    },
    {
     "key": "D",
-    "text": "complete indifference."
+    "text": "detached neutrality."
    },
    {
     "key": "E",
@@ -788,8 +788,8 @@
   },
   "distractorRationale": {
    "B": "Unreserved enthusiasm overstates the author, who repeatedly notes limitations and conditions rather than praising without reservation.",
-   "C": "There is no hostility; the author acknowledges encouraging results, indicating support rather than opposition.",
-   "D": "The author is clearly engaged with the topic, so indifference contradicts the evident concern and qualified endorsement.",
+   "C": "The passage reports encouraging early results and reasoned caveats evenhandedly, showing no frustration with the pace of research—consistent with cautious support rather than impatience.",
+   "D": "The author engages evaluatively, calling early results 'encouraging' while urging emissions cuts—an involved, supportive stance rather than detached neutrality.",
    "E": "The author is not hopeless; noting that restoration helps alongside emissions cuts reflects cautious support, not resignation."
   },
   "explanation": "The author acknowledges encouraging results yet repeatedly notes limitations and conditions, reflecting cautious support.",
@@ -824,7 +824,7 @@
    },
    {
     "key": "E",
-    "text": "describing the software tools that make remote work possible."
+    "text": "evaluating whether remote-work technology has increased employee productivity."
    }
   ],
   "correctAnswer": {
@@ -835,7 +835,7 @@
    "A": "The passage explicitly argues cities are being reshaped, not collapsing, so predicting imminent collapse contradicts its thesis.",
    "B": "The passage analyzes a broad trend rather than advising individual workers on where to live.",
    "D": "Municipal tax policies are mentioned only as strained budgets, not criticized; this is a detail, not the primary concern.",
-   "E": "The software enabling remote work is not the focus; the passage concerns how remote work redistributes urban activity."
+   "E": "The passage concerns how remote work redistributes economic activity across a city's geography, not whether the underlying technology affects productivity—a plausible-sounding question this passage never takes up."
   },
   "explanation": "The passage argues that work is being redistributed within and around cities rather than abandoned, making (C) the central concern.",
   "estimatedTimeSeconds": 105
@@ -906,7 +906,7 @@
    },
    {
     "key": "C",
-    "text": "have stopped receiving any transit funding."
+    "text": "depend on transit-fare revenue that has declined."
    },
    {
     "key": "D",
@@ -923,7 +923,7 @@
   },
   "distractorRationale": {
    "A": "The passage attributes strained budgets to dependence on downtown activity, not to any legal inability to tax remote workers.",
-   "C": "Nothing says transit funding stopped entirely; the strain stems from reliance on commercial property taxes and downtown foot traffic.",
+   "C": "The passage attributes strained budgets specifically to dependence on commercial property taxes and downtown foot traffic; it never mentions transit-fare revenue, so this is not the cause the passage identifies.",
    "D": "Tourism is not named as the chief revenue source; the passage points to commercial property taxes and downtown activity.",
    "E": "The passage does not say suburban governments control these budgets; the strain comes from dependence on downtown commerce."
   },
@@ -1033,11 +1033,11 @@
   "choices": [
    {
     "key": "A",
-    "text": "were funded entirely by philanthropists."
+    "text": "were funded mainly by philanthropists promoting literacy."
    },
    {
     "key": "B",
-    "text": "contained only practical, non-fiction books."
+    "text": "mainly equipped workers with practical knowledge."
    },
    {
     "key": "C",
@@ -1045,7 +1045,7 @@
    },
    {
     "key": "D",
-    "text": "were open exclusively to workers."
+    "text": "restricted access to novels to protect public morals."
    },
    {
     "key": "E",
@@ -1057,9 +1057,9 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "The passage attributes paid-fee access to subscription libraries; being funded entirely by philanthropists is not the stated distinction.",
-   "B": "Nothing restricts subscription libraries to non-fiction; the difference the passage names is that they charged annual fees.",
-   "D": "Subscription libraries were open to those who could pay, not exclusively to workers.",
+   "A": "Philanthropic donations are tied in the passage to the free library movement, not to subscription libraries, which the passage says were distinguished by charging annual fees.",
+   "B": "Equipping workers with practical knowledge is cited as a supporters' argument for free libraries, not as a feature of subscription libraries, which the passage distinguishes by their fee requirement.",
+   "D": "The fear that novels would corrupt public morals was an objection raised in the free-library debate, not a policy of subscription libraries, which the passage says required paying annual fees.",
    "E": "Municipal maintenance describes free public libraries, not the subscription ones, which required paid fees."
   },
   "explanation": "The passage says earlier collections were \"subscription-based, open only to those who could pay annual fees.\"",
@@ -1123,7 +1123,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "uniformly excellent collections across the country."
+    "text": "raising the overall quality of library collections nationwide."
    },
    {
     "key": "B",
@@ -1131,7 +1131,7 @@
    },
    {
     "key": "C",
-    "text": "the end of all philanthropic donations."
+    "text": "reducing philanthropists' incentive to fund new libraries."
    },
    {
     "key": "D",
@@ -1147,8 +1147,8 @@
    "value": "B"
   },
   "distractorRationale": {
-   "A": "The passage says collections varied with local wealth, so uniformly excellent collections contradicts its point.",
-   "C": "It does not claim philanthropic donations ended; the noted result was uneven quality between richer and poorer communities.",
+   "A": "The passage says tax-dependent funding produced unequal quality between richer and poorer communities, not a nationwide rise in quality; it never claims collections improved uniformly.",
+   "C": "The strain described comes from dependence on local tax revenue, not from any stated decline in philanthropic giving; the passage never claims philanthropists reduced their contributions.",
    "D": "Tax funding moved away from subscription fees, so a return to fees is not what the passage describes.",
    "E": "Overall access expanded with free libraries; the passage notes unequal quality, not a reduction in access."
   },

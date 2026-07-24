@@ -7,14 +7,14 @@
       { "key": "A", "text": "prove that octopus arms think entirely independently of the brain" },
       { "key": "B", "text": "describe octopuses' vertebrate-like behaviors and the debate over how to characterize their intelligence" },
       { "key": "C", "text": "compare octopus and vertebrate intelligence point by point" },
-      { "key": "D", "text": "explain the digestive anatomy of the octopus" },
+      { "key": "D", "text": "catalog the specific laboratory feats octopuses have performed, such as opening jars" },
       { "key": "E", "text": "argue that octopuses are smarter than most vertebrates" }
     ],
     "correctAnswer": { "format": "single", "value": "B" },
     "distractorRationale": {
       "A": "Overstates the passage: it presents the debate over whether arms act independently as an open question, not a proven claim that arms think entirely on their own. The purpose is to describe the behaviors and lay out that debate (B).",
       "C": "Too narrow: the passage does not work through a point-by-point comparison of octopus and vertebrate intelligence; it raises a single framing question about distributed cognition. The broader purpose is (B).",
-      "D": "A detail-level distractor about anatomy the passage never makes its focus; digestion is not discussed as the point. The purpose is to describe the behaviors and the intelligence debate (B).",
+      "D": "This captures only the opening list of lab feats (jar-opening, mazes) but omits the passage's larger purpose of laying out the unresolved debate over how to characterize octopus intelligence, which is what the passage as a whole does (B).",
       "E": "Overstates: the passage stays neutral about whether octopuses outrank vertebrates rather than arguing they are smarter. Its aim is to lay out the open debate (B)."
     },
     "explanation": "The passage presents striking octopus behaviors, notes the unusual distributed nervous system, and lays out the open debate about whether the intelligence is best seen as 'one mind or many.' That is (B). (A) and (E) overstate; (C) and (D) are narrow details.",
@@ -47,16 +47,16 @@
     "stem": "The passage suggests that experiments seeming to show an arm acting on its own are difficult to interpret because",
     "choices": [
       { "key": "A", "text": "such results can usually be redescribed as the central brain delegating a routine task" },
-      { "key": "B", "text": "octopuses cannot be observed in laboratory settings" },
+      { "key": "B", "text": "octopuses may simply be recognizing human handlers rather than solving genuine problems" },
       { "key": "C", "text": "the arms contain no neurons of their own" },
-      { "key": "D", "text": "octopuses never repeat the same behavior" },
+      { "key": "D", "text": "biologists have definitively confirmed that the arms possess local intelligence of their own" },
       { "key": "E", "text": "the vertebrate model of cognition applies directly to octopuses" }
     ],
     "correctAnswer": { "format": "single", "value": "A" },
     "distractorRationale": {
-      "B": "Contradicts the passage, which discusses laboratory experiments rather than claiming octopuses cannot be observed. The interpretive difficulty is that an arm's apparent independence can be redescribed as brain delegation (A).",
+      "B": "The passage does not attribute the interpretive difficulty to handler recognition; it opens by stating octopuses have in fact been studied 'in laboratory settings.' The stated reason is that arm-autonomy results can usually be redescribed as brain delegation (A).",
       "C": "Reverses a key premise: the arms contain most of the octopus's neurons, so saying they have none is the opposite of the text. The results are hard to read because the brain may simply be delegating (A).",
-      "D": "Unsupported: the passage never claims octopuses never repeat behaviors. The difficulty lies in redescribing an arm's apparent autonomy as routine delegation by the brain (A).",
+      "D": "The passage explicitly says whether octopus intelligence is 'one mind or many remains unsettled' — the opposite of biologists having 'definitively confirmed' local intelligence. The stated reason for the interpretive difficulty is that results can be redescribed as brain delegation (A).",
       "E": "Contradicts the passage's whole point that the vertebrate model may not transfer cleanly to octopuses. The experiments are ambiguous because brain delegation can explain them (A)."
     },
     "explanation": "The passage notes that the very experiments revealing an arm acting 'on its own' can usually be redescribed as the brain delegating a routine task, which is why the two accounts are hard to separate — (A).",
@@ -91,14 +91,14 @@
       { "key": "A", "text": "argue that patents should be abolished" },
       { "key": "B", "text": "explain the procedure for licensing overlapping patents" },
       { "key": "C", "text": "argue that the value of patents depends on the structure of the industry to which they apply" },
-      { "key": "D", "text": "prove that patents always increase innovation" },
+      { "key": "D", "text": "demonstrate that patent protection is essential for encouraging costly research such as pharmaceutical development" },
       { "key": "E", "text": "describe the pharmaceutical industry" }
     ],
     "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
       "A": "Too strong: the passage critiques patents in some settings but never calls for abolition. Its purpose is that patents' value depends on industry structure (C).",
       "B": "A detail-level distractor: licensing overlapping patents is an example used, not the overall purpose. The passage argues value depends on industry structure (C).",
-      "D": "Overstated and contradicted: the passage shows patents can fail in cumulative fields, not that they always raise innovation. The point is dependence on structure (C).",
+      "D": "This restates only the passage's opening point that patents work well for high-cost, easily copied products like pharmaceuticals — the 'standard example' — but ignores the passage's larger argument about industries where patents backfire. The actual purpose is broader: patent value depends on industry structure (C).",
       "E": "Too narrow: pharmaceuticals are one illustrative case, not the subject of the passage. The purpose is the industry-structure argument (C)."
     },
     "explanation": "The passage grants the standard pro-patent case for pharmaceuticals, then shows it can fail in cumulative-innovation fields, concluding that effects depend on industry structure — (C). (A) and (D) are too strong; (B) and (E) are details.",
@@ -130,16 +130,16 @@
     "groupId": "rc-patents", "orderIndex": 3,
     "stem": "It can be inferred that, in a field where innovation is cumulative, a single patent holder",
     "choices": [
-      { "key": "A", "text": "always accelerates innovation for the whole field" },
-      { "key": "B", "text": "cannot earn any profit from the patent" },
+      { "key": "A", "text": "generally lowers the cost of further invention in the field" },
+      { "key": "B", "text": "profits mainly through litigation rather than through licensing" },
       { "key": "C", "text": "is required to license the patent at no cost" },
       { "key": "D", "text": "has little effect on other firms' work" },
       { "key": "E", "text": "can block another firm's project by withholding a license" }
     ],
     "correctAnswer": { "format": "single", "value": "E" },
     "distractorRationale": {
-      "A": "Overstated and opposite to the cumulative-field worry; a single holder can impede, not reliably accelerate, the whole field. Any one holder can block a project by withholding a license (E).",
-      "B": "Unsupported: nothing says a holder earns no profit; the issue is blocking power over others. A single holder can block another firm's project (E).",
+      "A": "This reverses the passage's specific point that in cumulative fields, broad patents 'can raise the cost of further invention rather than lower it'; a single holder's ability to block a project raises costs for others, not lowers them. The correct inference is that a holder can block another firm's project by withholding a license (E).",
+      "B": "The litigation point in the passage concerns patenting activity in fields like software and semiconductors tracking litigation more than research overall, not how an individual holder profits from blocking a rival. The correct inference is that a holder can block another firm's project by withholding a license (E).",
       "C": "The passage never requires free licensing; that contradicts a holder's leverage. The inference is that a holder can block by withholding a license (E).",
       "D": "Contradicts the cumulative-innovation point that one holder can stop another firm's work entirely. A single holder can block a project (E)."
     },
@@ -152,14 +152,14 @@
     "stem": "The author observes that the patent system is 'largely uniform, while the industries it governs are not' chiefly in order to",
     "choices": [
       { "key": "A", "text": "identify the central difficulty facing patent policymakers" },
-      { "key": "B", "text": "argue that all industries should be regulated identically" },
+      { "key": "B", "text": "credit regulators for deliberately favoring pharmaceutical firms" },
       { "key": "C", "text": "praise the consistency of patent law" },
       { "key": "D", "text": "explain why pharmaceutical research is unprofitable" },
       { "key": "E", "text": "recommend abolishing patents in the software industry" }
     ],
     "correctAnswer": { "format": "single", "value": "A" },
     "distractorRationale": {
-      "B": "Misreads the remark as advocacy for identical regulation; the author notes the mismatch as a difficulty, not a recommendation. The point is to identify the central problem for policymakers (A).",
+      "B": "The passage attributes the industry mismatch to the patent system's uniformity across differing industries, not to any deliberate regulatory favoritism toward pharmaceutical firms. The remark's function is to identify the central difficulty facing policymakers (A).",
       "C": "The author is not praising consistency but flagging it as a source of trouble against varied industries. The remark identifies the policymakers' core difficulty (A).",
       "D": "Off-topic: the line is not about pharmaceutical profitability. It pinpoints the difficulty created by a uniform system over diverse industries (A).",
       "E": "Too specific and unsupported: the author makes no software-abolition recommendation. The observation identifies the central policy difficulty (A)."
@@ -173,15 +173,15 @@
     "stem": "The primary purpose of the passage is to",
     "choices": [
       { "key": "A", "text": "recount the Hawthorne studies and how their accepted interpretation has been complicated" },
-      { "key": "B", "text": "prove that lighting has no effect on worker productivity" },
-      { "key": "C", "text": "argue that workers should never be observed" },
+      { "key": "B", "text": "establish that the Hawthorne effect correctly explains the gains" },
+      { "key": "C", "text": "warn against studies in which subjects know they are observed" },
       { "key": "D", "text": "explain modern standards for factory lighting" },
       { "key": "E", "text": "describe the founding of the Hawthorne Works" }
     ],
     "correctAnswer": { "format": "single", "value": "A" },
     "distractorRationale": {
-      "B": "Overstated: the passage complicates the lighting interpretation rather than proving lighting has no effect at all. Its purpose is to recount the studies and how their accepted reading was challenged (A).",
-      "C": "An extreme prescription the passage never makes; it discusses observation effects, not a ban on observing workers. The purpose is the recounting-and-complicating one (A).",
+      "B": "This mistakes one interpretation recounted in the passage -- the famous 'Hawthorne effect' -- for the passage's conclusion; later paragraphs report reexaminations crediting factors like pay, supervision, and rest breaks instead. The purpose is to recount the studies and how their accepted interpretation has been complicated (A).",
+      "C": "This elevates only the observation half of the passage's 'double lesson' into the primary purpose, leaving out the passage's larger project of recounting the Hawthorne studies and how their tidy explanation was later complicated. The purpose is the broader recounting-and-complicating one (A).",
       "D": "Off-topic: modern lighting standards are not the subject. The passage recounts the studies and the reexamination of their interpretation (A).",
       "E": "Too narrow: the founding of the Hawthorne Works is not the focus. The purpose is to recount the studies and their contested interpretation (A)."
     },
@@ -193,16 +193,16 @@
     "groupId": "rc-hawthorne", "orderIndex": 2,
     "stem": "According to the passage, productivity at the Hawthorne Works rose when the lighting was",
     "choices": [
-      { "key": "A", "text": "brightened only" },
-      { "key": "B", "text": "dimmed only" },
+      { "key": "A", "text": "brightened, though not when it was dimmed" },
+      { "key": "B", "text": "dimmed, though not when it was brightened" },
       { "key": "C", "text": "left completely unchanged from the start" },
       { "key": "D", "text": "brightened, dimmed, and even returned to its original state" },
       { "key": "E", "text": "replaced entirely with natural light" }
     ],
     "correctAnswer": { "format": "single", "value": "D" },
     "distractorRationale": {
-      "A": "Only part of the puzzle: productivity rose under brightening but also under dimming and a return to original conditions, which is what made it puzzling. The full answer is (D).",
-      "B": "Only part of the puzzle: dimming raised productivity, but so did brightening and reverting to the start. The complete answer is (D).",
+      "A": "This is only half right: productivity did rise when the lighting was brightened, but the passage also reports it rose when the lighting was dimmed and when conditions were returned to their original state -- which is what made the results puzzling. The complete answer is (D).",
+      "B": "This is only half right: productivity did rise when the lighting was dimmed, but the passage also reports it rose when the lighting was brightened and when conditions were returned to their original state. The complete answer is (D).",
       "C": "Contradicts the setup: the lighting was changed, not left unchanged; the surprise was that productivity rose across all the changes. The answer is (D).",
       "E": "Unsupported: the passage does not say lighting was replaced with natural light. Productivity rose under brightening, dimming, and a return to the original state (D)."
     },
@@ -235,18 +235,18 @@
     "groupId": "rc-hawthorne", "orderIndex": 4,
     "stem": "The author describes the episode as carrying a \"double lesson\" primarily to",
     "choices": [
-      { "key": "A", "text": "argue that the Hawthorne effect does not exist at all" },
+      { "key": "A", "text": "show that the Hawthorne effect has been proven false" },
       { "key": "B", "text": "praise the rigor of the original researchers" },
       { "key": "C", "text": "note both that observation can change behavior and that an appealing explanation can outrun the evidence" },
       { "key": "D", "text": "recommend that factories dim their lighting" },
-      { "key": "E", "text": "explain why the original data could never be reexamined" }
+      { "key": "E", "text": "argue that the reexaminations settled the matter for good" }
     ],
     "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
-      "A": "Overstates: the double lesson does not deny the Hawthorne effect outright, only notes its limits. One lesson is that observation can change behavior; the other, that an appealing explanation can outrun evidence (C).",
+      "A": "This overstates the passage's hedge that other factors 'better explain' the productivity changes; the passage does not claim the Hawthorne effect has been conclusively disproven. The double lesson instead notes both that observation can change behavior and that an appealing explanation can outrun the evidence (C).",
       "B": "Misses the critical thrust: the lesson is cautionary about an explanation hardening into fact, not praise of the researchers' rigor. The double lesson is (C).",
       "D": "Off-topic prescription: the passage does not recommend dimming lighting. The double lesson concerns observation effects and overreaching explanations (C).",
-      "E": "Contradicts the passage, which describes the data being reexamined. The double lesson is that watching can change behavior and that a tidy explanation can outrun the evidence (C)."
+      "E": "The passage frames the reexaminations as complicating, not settling, the accepted story, and draws a double lesson rather than declaring a final resolution. The double lesson is that observation can change behavior and that an appealing explanation can outrun the evidence (C)."
     },
     "explanation": "The closing paragraph draws two lessons: subjects may behave differently when watched, and an appealing explanation can harden into fact before the data are reexamined — (C).",
     "estimatedTimeSeconds": 105
@@ -278,17 +278,17 @@
     "stem": "According to the passage, before containerization cargo was",
     "choices": [
       { "key": "A", "text": "loaded onto ships piece by piece" },
-      { "key": "B", "text": "transported only by truck" },
+      { "key": "B", "text": "moved mainly by rail, not by sea" },
       { "key": "C", "text": "already packed in standardized steel boxes" },
-      { "key": "D", "text": "handled entirely by machines" },
-      { "key": "E", "text": "shipped only between two ports" }
+      { "key": "D", "text": "handled using cranes built for standardized containers" },
+      { "key": "E", "text": "shipped along routes set by international regulation" }
     ],
     "correctAnswer": { "format": "single", "value": "A" },
     "distractorRationale": {
-      "B": "Contradicts the passage: cargo was not moved only by truck; it was loaded onto ships piece by piece. The answer is (A).",
+      "B": "Rail appears in the passage only as part of the later multimodal container system, not as the primary means of moving cargo before containerization; the passage states cargo was loaded onto ships piece by piece. The answer is (A).",
       "C": "Reverses the timeline: standardized steel boxes came with containerization, not before it. Beforehand, cargo was loaded piece by piece (A).",
-      "D": "Contradicts the labor-intensive picture: handling was manual, not machine-driven, before containers. Cargo was loaded piece by piece (A).",
-      "E": "Unsupported: the passage does not limit prior shipping to two ports. It says cargo was loaded piece by piece (A)."
+      "D": "Cranes built to standardized dimensions are described as part of the system that emerged after containerization succeeded, not as how cargo was handled beforehand; before containerization, cargo was loaded onto ships piece by piece in a labor-intensive process. The answer is (A).",
+      "E": "The passage never mentions government or international regulation of shipping routes; it describes cargo as being loaded onto ships piece by piece, a slow, labor-intensive process, before containerization. The answer is (A)."
     },
     "explanation": "The passage states cargo was loaded piece by piece, a slow, labor-intensive process that kept costs high — (A).",
     "estimatedTimeSeconds": 70
@@ -299,7 +299,7 @@
     "stem": "The passage suggests that incompatible designs delayed the benefits of containerization because",
     "choices": [
       { "key": "A", "text": "steel boxes were too costly to manufacture" },
-      { "key": "B", "text": "ports refused to handle any containers at all" },
+      { "key": "B", "text": "different ports simply preferred different container designs" },
       { "key": "C", "text": "a container is useful only if equipment everywhere shares the same dimensions" },
       { "key": "D", "text": "trucks were physically unable to carry containers" },
       { "key": "E", "text": "shipping firms preferred to keep loading cargo by hand" }
@@ -307,7 +307,7 @@
     "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
       "A": "Misattributes the delay to manufacturing cost, which the passage does not blame; the issue is compatibility. A container helps only if equipment everywhere shares the same dimensions (C).",
-      "B": "Overstated: ports did not refuse all containers; the problem was incompatible designs limiting the benefit. Value depends on shared dimensions everywhere (C).",
+      "B": "This merely restates that container designs were incompatible without explaining why incompatibility mattered; the passage's actual explanation is that a container is useful only if equipment everywhere shares the same dimensions. The answer is (C).",
       "D": "Contradicts the passage, which does not claim trucks could not carry containers. The delay came from a lack of shared dimensions (C).",
       "E": "Unsupported preference claim: the passage attributes the delay to incompatible designs, not firms wanting to load by hand. Shared dimensions are what matter (C)."
     },
@@ -321,14 +321,14 @@
     "choices": [
       { "key": "A", "text": "criticize those firms for making poor business decisions" },
       { "key": "B", "text": "explain what the industry gave up in order to gain a shared network" },
-      { "key": "C", "text": "argue that proprietary systems are always more profitable" },
+      { "key": "C", "text": "shows that proprietary lock-in generally outperforms shared networks" },
       { "key": "D", "text": "describe the engineering details of the container" },
       { "key": "E", "text": "credit government regulation for the change" }
     ],
     "correctAnswer": { "format": "single", "value": "B" },
     "distractorRationale": {
       "A": "Misreads tone: the author explains a trade-off rather than criticizing the firms. The phrase shows what the industry gave up to gain a shared network (B).",
-      "C": "Contradicts the passage's logic, which favors the shared network over proprietary lock-in. The phrase explains the cost the industry accepted (B).",
+      "C": "This reverses the passage's own comparison, which credits the shared, standardized network with 'far larger gains' than any proprietary lock-in the firms gave up. The phrase instead explains what the industry gave up in order to gain a shared network (B).",
       "D": "Off-topic: the phrase is about business strategy, not engineering details. It highlights what firms surrendered for a shared network (B).",
       "E": "Unsupported: the passage credits industry standardization, not government regulation, for the change. The phrase frames the trade-off behind that standardization (B)."
     },

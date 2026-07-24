@@ -207,7 +207,7 @@
    },
    {
     "key": "B",
-    "text": "compare nineteenth-century timekeeping in North America with that in Europe"
+    "text": "recount the legal history of government regulation of standardized time zones"
    },
    {
     "key": "C",
@@ -215,7 +215,7 @@
    },
    {
     "key": "D",
-    "text": "trace the development of mechanical clock-making technology"
+    "text": "outline the scheduling conflicts that arose when neighboring towns kept different local times"
    },
    {
     "key": "E",
@@ -228,9 +228,9 @@
   },
   "distractorRationale": {
    "A": "The passage notes resistance but does not argue that railroads should have been barred.",
-   "B": "Europe is never discussed.",
+   "B": "The passage only briefly notes that formal government adoption came decades after the railroads acted; it offers no legal history of government regulation, and government action is not its focus. Its purpose is to explain how and why the railroads' standard was adopted (E).",
    "C": "Railroad operations are mentioned only as the cause of the timekeeping problem.",
-   "D": "Clock technology is not the passage's subject."
+   "D": "This describes only the passage's opening problem — incompatible local times causing scheduling trouble — but that is merely the motivating conflict, not the passage's overall purpose, which is to explain how and why standardized time zones came to be adopted (E)."
   },
   "explanation": "The passage describes the problem that local times created for railroads and recounts how the railroads' standard time zones were adopted and received. Its purpose is to explain how and why standard time came about, which is choice E.",
   "estimatedTimeSeconds": 90,

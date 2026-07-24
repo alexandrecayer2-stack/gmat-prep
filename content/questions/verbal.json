@@ -135,16 +135,16 @@
     "orderIndex": 2,
     "stem": "According to the passage, the \"graduated sanctions\" used by the communities Ostrom studied are best described as",
     "choices": [
-      { "key": "A", "text": "penalties that can be imposed only by a central authority" },
-      { "key": "B", "text": "rewards given to users who conserve the resource" },
+      { "key": "A", "text": "penalties that escalate with repeat violations, imposed by a central regulatory authority" },
+      { "key": "B", "text": "additional privileges granted to community members who monitor others' use of the resource" },
       { "key": "C", "text": "penalties that begin mildly and become more severe for repeat offenders" },
       { "key": "D", "text": "fees charged for the right to access the shared resource" },
       { "key": "E", "text": "rules that define which individuals are permitted to use a resource" }
     ],
     "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
-      "A": "The passage stresses that these systems were neither private nor state-run, so requiring a central authority contradicts the text. Graduated sanctions are penalties that start mild and stiffen for repeat offenders, which is (C).",
-      "B": "This reverses a penalty into a reward; graduated sanctions are punishments, not incentives for conservation. The passage defines them as escalating penalties, so (C) is correct.",
+      "A": "This half-right trap correctly captures that penalties escalate for repeat offenders but wrongly attributes their imposition to a central regulatory authority; the passage states these arrangements were neither private nor state-run and that communities devised and enforced their own rules. Correct is (C).",
+      "B": "This borrows the real detail that communities 'monitored one another's behavior' but misassigns it to an invented reward system; the passage defines graduated sanctions as escalating penalties imposed on violators, not privileges for monitors. Correct is (C).",
       "D": "Access fees describe a different feature, not graduated sanctions, which the passage defines as mild-then-stiffer penalties. The answer is (C).",
       "E": "Rules defining who may use a resource are a separate design feature mentioned in the passage, not graduated sanctions. Graduated sanctions are escalating penalties, so (C) is correct."
     },

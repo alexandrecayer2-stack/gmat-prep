@@ -39,14 +39,14 @@
    { "key": "B", "text": "The number of volunteer contributors a project attracts" },
    { "key": "C", "text": "The physical servers on which the software runs" },
    { "key": "D", "text": "The expertise to deploy the software and the assurance that it is secure and maintained" },
-   { "key": "E", "text": "The marketing budget devoted to promoting the software" }
+   { "key": "E", "text": "The brand recognition earned by sponsoring popular open-source projects" }
   ],
   "correctAnswer": { "format": "single", "value": "D" },
   "distractorRationale": {
    "A": "The passage says the code itself is not the scarce asset, so exclusive ownership of it is precisely what is not scarce.",
    "B": "Contributors are described as a benefit of releasing code, not as one of the scarce assets a firm sells.",
    "C": "Servers are mentioned only as something open-source software runs, not as a scarce asset.",
-   "E": "Marketing budget is never cited among the scarce assets."
+   "E": "Becoming a sponsor is cited only as evidence of the shift's scale; the passage's scarce assets are the expertise to deploy the software, the assurance that it is secure and maintained, and the speed of fixing problems — brand recognition from sponsorship is not among them."
   },
   "explanation": "The passage lists the scarce assets as the expertise to deploy the software, the assurance that it is secure and maintained, and the speed of fixing problems — captured by D.",
   "estimatedTimeSeconds": 90
@@ -62,17 +62,17 @@
   "stem": "The passage suggests that a shared open-source codebase can benefit the firm that releases it because",
   "choices": [
    { "key": "A", "text": "once it becomes a de facto standard, competitors find it costly to displace" },
-   { "key": "B", "text": "it guarantees that the software will never contain security flaws" },
+   { "key": "B", "text": "it ensures that outside contributors will keep the codebase permanently secure" },
    { "key": "C", "text": "it removes the firm's need to sell any related services" },
-   { "key": "D", "text": "volunteers will always fund the software's ongoing maintenance" },
-   { "key": "E", "text": "it prevents rival firms from reading or modifying the code" }
+   { "key": "D", "text": "most engineers who learn the tool for free will go on to become paying customers" },
+   { "key": "E", "text": "it qualifies the firm for public subsidies that support open-source development" }
   ],
   "correctAnswer": { "format": "single", "value": "A" },
   "distractorRationale": {
-   "B": "The passage warns the opposite — under-maintained libraries have caused security flaws — so no such guarantee exists.",
+   "B": "The passage credits outside contributors with reporting bugs and adding features, but it also warns that under-funded projects can wither and that free software still carries real security costs — nothing in the passage promises permanent security.",
    "C": "Releasing code is compatible with, and even supports, selling services; it does not remove that need.",
-   "D": "The passage cautions that volunteer projects can wither if maintenance goes unfunded, contradicting any guarantee.",
-   "E": "Open-source code is by definition readable and modifiable by anyone, including rivals."
+   "D": "The passage notes that engineers who learn the tool for free arrive as ready customers or employees, but it never claims that most of them do — the text describes a channel, not a guaranteed majority conversion.",
+   "E": "No subsidies are mentioned anywhere in the passage; the benefit described is competitive lock-in from a de facto standard, plus a pipeline of future customers and employees, not external funding."
   },
   "explanation": "The passage states that a shared codebase becomes a de facto standard that is expensive for rivals to displace — a competitive benefit to the releasing firm. A captures this.",
   "estimatedTimeSeconds": 105
@@ -87,17 +87,17 @@
   "orderIndex": 4,
   "stem": "The sentence noting that \"free software still carries costs, merely ones that are easy to ignore until they surface\" primarily serves to",
   "choices": [
-   { "key": "A", "text": "reject the claim that open-source software has any economic value" },
-   { "key": "B", "text": "argue that companies should never rely on components they do not control" },
-   { "key": "C", "text": "prove that proprietary software is always safer than open-source software" },
+   { "key": "A", "text": "conclude that the security risks of open source outweigh its economic benefits" },
+   { "key": "B", "text": "argue that companies should generally avoid depending on components they do not control" },
+   { "key": "C", "text": "imply that proprietary software carries fewer security risks than open-source alternatives" },
    { "key": "D", "text": "recommend a specific way to fund open-source maintenance" },
    { "key": "E", "text": "qualify the passage's favorable account by acknowledging a real limitation" }
   ],
   "correctAnswer": { "format": "single", "value": "E" },
   "distractorRationale": {
-   "A": "The passage affirms open source's value; the sentence tempers that view rather than denying it.",
-   "B": "It flags a risk of depending on uncontrolled components but does not issue a blanket prohibition.",
-   "C": "No general claim about proprietary software's safety is made or proven.",
+   "A": "The sentence flags a real but partial limitation; it does not tip the passage's overall argument, which continues to treat open source as commercially rational, into a conclusion that risks outweigh benefits.",
+   "B": "The sentence flags a risk of losing control over a shared component; it does not go on to recommend that companies generally avoid such dependencies — no policy prescription follows in the passage.",
+   "C": "The passage never compares proprietary and open-source software's relative safety; the sentence's function is to qualify open source's own costs, not to rank it against proprietary alternatives.",
    "D": "The sentence identifies a cost; it does not propose a funding mechanism."
   },
   "explanation": "After several sentences on open source's advantages, this line concedes a genuine downside, balancing the account. Its function is to qualify the favorable case, which is E.",
@@ -114,17 +114,17 @@
   "stem": "Which of the following best expresses the main idea of the passage?",
   "choices": [
    { "key": "A", "text": "Individuals with near-perfect memory are healthier than those who forget normally." },
-   { "key": "B", "text": "Molecular research has finally explained every aspect of how memory works." },
+   { "key": "B", "text": "The passage's central point is that molecular research has revealed why animals shed outdated associations." },
    { "key": "C", "text": "Forgetting is better understood as an active, adaptive process than as a simple failure of memory." },
    { "key": "D", "text": "Digital archives and note-taking systems have made human memory obsolete." },
-   { "key": "E", "text": "The brain retains almost all of the information it acquires each day." }
+   { "key": "E", "text": "A memory system that retained every detail would eventually be overwhelmed by irrelevant information." }
   ],
   "correctAnswer": { "format": "single", "value": "C" },
   "distractorRationale": {
    "A": "The passage says the opposite — people with near-total recall find it exhausting, not beneficial.",
-   "B": "It reports supporting experiments but makes no claim that memory is now fully explained.",
+   "B": "This overreaches: the passage cites molecular erasure only as supporting evidence within animal experiments, not as the passage's central point, which is broader — that forgetting overall is an active, adaptive process (C), not merely a molecular curiosity.",
    "D": "Digital archives are mentioned as marketing a questionable ideal, not as replacing memory.",
-   "E": "The passage stresses that most acquired information is irrelevant and is discarded, not retained."
+   "E": "This restates only the passage's opening rationale for why forgetting is needed (avoiding an overload of trivial detail), but the passage's main idea is broader: that forgetting itself is an active, adaptive, regulated process, not simply a matter of preventing overload (C)."
   },
   "explanation": "The passage reframes forgetting as an active, useful, adaptive process rather than a mere lapse — its central claim, captured by C.",
   "estimatedTimeSeconds": 100
@@ -140,15 +140,15 @@
   "stem": "According to the passage, in people the memories that fade fastest are often those that",
   "choices": [
    { "key": "A", "text": "conflict with newer, more accurate information" },
-   { "key": "B", "text": "were formed during early childhood" },
-   { "key": "C", "text": "are associated with strong emotions" },
+   { "key": "B", "text": "are the trivial details that would swamp memory" },
+   { "key": "C", "text": "are the vivid details that make total recall exhausting" },
    { "key": "D", "text": "have been deliberately written down" },
    { "key": "E", "text": "concern where food or safe routes were located" }
   ],
   "correctAnswer": { "format": "single", "value": "A" },
   "distractorRationale": {
-   "B": "The passage does not single out childhood memories as the fastest to fade.",
-   "C": "Emotional strength is never cited as the factor governing which memories fade fastest.",
+   "B": "This echoes the passage's account of information overload ('swamped by the trivial'), but that describes why forgetting occurs generally, not the specific class the passage names for people's fastest-fading memories, which is those conflicting with newer, more accurate information (A).",
+   "C": "This borrows the passage's anecdote about individuals with near-total recall finding detail 'crowded' and inescapable, but that passage refers to people who do not forget, not to which memories fade fastest in ordinary forgetting, which the passage attributes to conflict with newer information (A).",
    "D": "Written records relate to the perfect-recall ideal, not to which memories decay quickest.",
    "E": "Outdated food or route locations illustrate the benefit of flexibility, not the class of fastest-fading memories."
   },
@@ -166,7 +166,7 @@
   "stem": "The passage implies that the ideal of perfect recall is questionable because",
   "choices": [
    { "key": "A", "text": "no technology can actually store that much information" },
-   { "key": "B", "text": "memory experts have proven it impossible for the brain to achieve" },
+   { "key": "B", "text": "the rare individuals who have it eventually stop forming new memories" },
    { "key": "C", "text": "retaining every detail would make people better at adapting to change" },
    { "key": "D", "text": "forgetting outdated information is itself valuable for adapting to a changing world" },
    { "key": "E", "text": "people who forget normally cannot learn new information" }
@@ -174,7 +174,7 @@
   "correctAnswer": { "format": "single", "value": "D" },
   "distractorRationale": {
    "A": "The passage's objection is about desirability, not storage capacity of technology.",
-   "B": "It cites people who do have near-perfect recall, so it does not claim the feat is impossible.",
+   "B": "The passage never claims these individuals stop forming new memories — only that their experience is exhausting and crowded with detail that will not recede. The stated reason perfect recall is questionable is that forgetting outdated information aids adaptation (D).",
    "C": "The passage argues the reverse: clinging to every detail, including outdated rules, hinders adaptation.",
    "E": "Normal forgetters are not said to be unable to learn; forgetting is presented as aiding, not blocking, updating."
   },

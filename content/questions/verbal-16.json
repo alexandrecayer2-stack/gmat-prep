@@ -1629,11 +1629,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "is the same everywhere along a given migration route"
+        "text": "has been shown by experiment to give birds a precise fix on their location"
       },
       {
         "key": "B",
-        "text": "can be detected only by crystals of iron-bearing mineral in the beak"
+        "text": "is sensed by the same iron-bearing crystals that also give birds their compass direction"
       },
       {
         "key": "C",
@@ -1641,7 +1641,7 @@
       },
       {
         "key": "D",
-        "text": "is stronger at night than during the day"
+        "text": "requires daylight to be detected, just as the retinal mechanism for sensing compass direction does"
       },
       {
         "key": "E",
@@ -1653,9 +1653,9 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "If intensity were the same everywhere along a route it could give no positional information; the passage's point is that it varies predictably with latitude.",
-      "B": "The beak-crystal mechanism is a disputed detection method, not the reason intensity can serve as a map; that reason is its regular variation with latitude.",
-      "D": "Nothing in the passage says intensity is stronger at night, so this is unsupported.",
+      "A": "The passage only speculates, in hedged terms, that intensity 'could serve as a rough map'; no experiment establishing a precise location fix from intensity is described, unlike the field-reversal experiment that confirmed general magnetic sensing.",
+      "B": "The passage says a bird 'might use one [mechanism] to determine compass direction and the other to gauge magnetic intensity,' implying two distinct mechanisms with separate jobs, not a single one serving both; and even so, this describes a detection method, not the reason intensity's latitude-linked variation lets it serve as a map.",
+      "D": "The passage attributes light-activated chemistry to the retinal mechanism used for compass direction, while the mineral-crystal mechanism said to gauge intensity is described as responding mechanically, not to light; nothing ties intensity detection to daylight, and its map-like usefulness comes from its regular variation with latitude.",
       "E": "The passage ties intensity to latitude, not to the rotation of the stars; star rotation is a separate cue."
     },
     "explanation": "The passage states that magnetic intensity varies predictably with latitude, which is why it could supply positional, map-like information. A contradicts that variation; B overstates one disputed mechanism; D and E are unsupported.",
@@ -1677,7 +1677,7 @@
       },
       {
         "key": "B",
-        "text": "prove that the star compass plays no role in migration"
+        "text": "demonstrate that the star compass is a less reliable cue than the Earth's magnetic field"
       },
       {
         "key": "C",
@@ -1698,7 +1698,7 @@
     },
     "distractorRationale": {
       "A": "The detail is not offered to explain navigational failures; it is offered to imply a second compass beyond the stars.",
-      "B": "It does not prove the star compass plays no role; the passage later says birds use both star and magnetic cues, so this contradicts the text.",
+      "B": "The passage never compares the reliability of the two cues; the shielded-sky detail is cited only to show that a cue besides the stars must be at work, not to rank stars against magnetism.",
       "C": "The point is not about the difficulty of keeping birds captive but about what their correct departure implies.",
       "E": "The beak-crystal claim is a separate, disputed mechanism; the shielded-sky result is cited to show a non-star cue must be at work."
     },
@@ -1717,7 +1717,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Network effects guarantee that the first firm to reach a market will dominate it permanently."
+        "text": "Network effects make a firm's early lead in market share the decisive factor in which company comes to dominate a market."
       },
       {
         "key": "B",
@@ -1725,7 +1725,7 @@
       },
       {
         "key": "C",
-        "text": "A product's value to a user has nothing to do with how many other people use it."
+        "text": "A product's value to a user depends on how many other people use it, a pattern the passage confines to messaging services in particular."
       },
       {
         "key": "D",
@@ -1741,9 +1741,9 @@
       "value": "E"
     },
     "distractorRationale": {
-      "A": "\"Permanently\" overstates the passage, which stresses that a network-effect advantage is conditional on switching costs and multihoming.",
+      "A": "This captures only the passage's first half (early share as 'unusually decisive') and drops its second half, which stresses that such dominance can reverse and that the effect's strength depends on switching costs and multihoming — so it cannot be the main point.",
       "B": "Messaging is offered only as an example, not as the main point of the passage.",
-      "C": "Saying a product's value has nothing to do with how many others use it contradicts the very definition of a network effect.",
+      "C": "Messaging is offered only as an illustration of the network effect, not as a limit on which products it applies to; restricting the idea to messaging misstates the passage's general point.",
       "D": "The passage never advocates breaking up firms, so this is not its main point."
     },
     "explanation": "The passage explains how network effects can entrench a firm but then stresses that this advantage is conditional on switching costs and the ability to use more than one network. A overstates permanence, C contradicts the definition, D is never advocated, and B is only an example.",
@@ -1773,7 +1773,7 @@
       },
       {
         "key": "D",
-        "text": "it can be used without any connection to other users"
+        "text": "its value to a user rises as more competing firms begin to offer a similar product"
       },
       {
         "key": "E",
@@ -1787,7 +1787,7 @@
     "distractorRationale": {
       "B": "A falling price as output rises describes economies of scale, not the network effect the passage defines.",
       "C": "Legal protection from competition is a different phenomenon and not the passage's definition of a network effect.",
-      "D": "A product usable with no connection to others is the opposite of one with a network effect.",
+      "D": "The passage defines the network effect as value rising with the number of other users of the same product, not with the number of rival firms offering similar products; this conflates a growing user base with growing competition.",
       "E": "Being sold by a single firm describes a monopoly, not a network effect, which is about value rising with the number of users."
     },
     "explanation": "The passage defines a network effect as occurring when a product's value to each user rises as the number of other users grows. The other options describe different phenomena not given as the definition.",
@@ -1821,7 +1821,7 @@
       },
       {
         "key": "E",
-        "text": "guarantees that the challenger will eventually dominate the market"
+        "text": "makes it likely that the challenger will eventually overtake the incumbent as the dominant firm"
       }
     ],
     "correctAnswer": {
@@ -1832,7 +1832,7 @@
       "A": "The passage attributes the benefit of interoperability to keeping users' contacts, not to lowering the challenger's price.",
       "C": "Forcing the incumbent to improve its product is not the effect the passage assigns to interoperability.",
       "D": "Preventing the market from tipping to any one firm overstates the passage's claim; interoperability helps a challenger by preserving users' contacts.",
-      "E": "The passage guarantees no such dominance; it says interoperability lets users adopt the challenger without giving up existing contacts."
+      "E": "The passage says only that interoperability lets users adopt the challenger without abandoning contacts; it makes no prediction about the challenger going on to overtake the incumbent, so this outcome is unsupported speculation."
     },
     "explanation": "The passage says interoperability lets a user switch without abandoning existing contacts, removing the main barrier created by the network effect. The other options describe effects the passage does not attribute to interoperability.",
     "estimatedTimeSeconds": 105
@@ -1849,11 +1849,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "argue that network effects rarely produce a dominant firm in the first place"
+        "text": "argue that a dominant firm's position will always collapse once its network effect starts working in reverse"
       },
       {
         "key": "B",
-        "text": "show that users always benefit when a dominant firm loses its position"
+        "text": "show that users who defect from a dominant firm typically move to a superior product"
       },
       {
         "key": "C",
@@ -1873,8 +1873,8 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "Arguing network effects rarely produce a dominant firm contradicts the passage, which grants that they can entrench one.",
-      "B": "The passage does not claim users always benefit when a dominant firm falls; the reverse dynamic is mentioned to qualify the firm's security.",
+      "A": "The passage says only that a tipping point 'can be crossed' in reverse, a hedged possibility, not a certainty; and even so, restating this content isn't the reason the reverse dynamic is mentioned, which is to qualify the claim that entrenchment is permanent.",
+      "B": "The passage explains that defection erodes value for those who remain, but says nothing about defectors moving to a superior product; the reverse dynamic is introduced to qualify the idea of permanent dominance, not to compare product quality.",
       "D": "The reverse dynamic is not raised to explain messaging-service profits.",
       "E": "The passage offers no advice that challengers wait for incumbents to collapse; the point qualifies the idea of permanent security."
     },
@@ -1945,11 +1945,11 @@
       },
       {
         "key": "C",
-        "text": "the secrecy with which it guarded its shipbuilding techniques"
+        "text": "the sheer number of workers it employed within a single walled precinct"
       },
       {
         "key": "D",
-        "text": "its reliance on workers brought in from other city-states"
+        "text": "the speed with which a single galley could be fully fitted out, in a matter of hours"
       },
       {
         "key": "E",
@@ -1963,8 +1963,8 @@
     "distractorRationale": {
       "A": "The passage says the Arsenal's distinction was less any new invention than its organization of work, so a new kind of galley misreads the text.",
       "B": "Powered machinery replacing hand labor is not mentioned; the Arsenal relied on arranging hand tasks into stations.",
-      "C": "Secrecy about techniques is not given as the distinguishing feature.",
-      "D": "Reliance on workers from other city-states is not mentioned; what stood out was sequencing tasks with standardized parts."
+      "C": "The passage does report thousands of workers in one precinct, but it explicitly says what distinguished the Arsenal was 'less any single invention than the way it arranged familiar tasks' — its sequencing and standardization, not its workforce size.",
+      "D": "Fast outfitting is a reported consequence of the Arsenal's method, cited to illustrate it; the passage itself names 'the way it arranged familiar tasks' as what distinguished the Arsenal, not the resulting speed."
     },
     "explanation": "The passage says what distinguished the Arsenal was less any invention than how it arranged familiar tasks, moving hulls past stations where standardized, interchangeable parts were fitted in turn. The other options are contradicted or not mentioned.",
     "estimatedTimeSeconds": 75
@@ -1989,7 +1989,7 @@
       },
       {
         "key": "C",
-        "text": "train sailors more thoroughly than other states did"
+        "text": "train shipwrights to a higher level of skill than rival states could match"
       },
       {
         "key": "D",
@@ -2006,7 +2006,7 @@
     },
     "distractorRationale": {
       "B": "The passage does not claim the galleys were faster than rivals'; the military edge came from replacing losses quickly and keeping a reserve fleet.",
-      "C": "Better sailor training is not mentioned as a benefit of the Arsenal's method.",
+      "C": "The passage credits Venice's military edge to rapid replacement of losses and a large reserve fleet enabled by the division of labor, not to any claim about shipwrights being more skilled than rivals'; craftsmanship is mentioned only regarding production method, not as the source of the military advantage.",
       "D": "Lower per-ship cost is not the advantage the passage cites; the edge was rapid replacement and a large reserve fleet.",
       "E": "More advanced weapons are never claimed; the inferred advantage is quick replacement of ships."
     },
@@ -2069,11 +2069,11 @@
     "choices": [
       {
         "key": "A",
-        "text": "Third places matter only because they offer goods and services that homes and offices do not."
+        "text": "Third places matter mainly because they let people obtain goods and services more conveniently than at home or at work."
       },
       {
         "key": "B",
-        "text": "Online forums have fully replaced the third places that neighborhoods once relied on."
+        "text": "The passage concludes that online forums have successfully taken over the role that third places once played in neighborhoods."
       },
       {
         "key": "C",
@@ -2081,7 +2081,7 @@
       },
       {
         "key": "D",
-        "text": "Suburban design is the single cause of the decline of community life."
+        "text": "Suburban design, more than the shift of commerce online, explains the decline of third places."
       },
       {
         "key": "E",
@@ -2093,9 +2093,9 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "Saying third places matter only for goods and services misstates the passage, which locates their value in chance encounters.",
-      "B": "Claiming online forums have fully replaced third places overstates one disputed side of the debate the passage presents.",
-      "D": "Naming suburban design as the single cause of community decline overstates a point the passage does not make central.",
+      "A": "The passage locates the value of third places in the unplanned, recurring social encounters that build a neighborhood's 'fabric of loose ties,' not in any convenience for obtaining goods and services.",
+      "B": "The passage lays out a live dispute — some see the third place's function as migrated online, while critics respond that digital spaces lack the chance encounters that gave third places their power — and never resolves it in favor of online forums.",
+      "D": "The passage names both the shift of commerce online and suburban design favoring private space as joint factors in the decline, without ranking one above the other.",
       "E": "That people form closest friendships at work is not the passage's claim; its main idea concerns third places and the debate over digital substitutes."
     },
     "explanation": "The passage defines third places, locates their value in unplanned recurring encounters, and presents a debate over whether digital spaces can reproduce them. B and D overstate single claims, A misstates their value, and E is unsupported.",
@@ -2113,7 +2113,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "strict enforcement of social rank"
+        "text": "its emphasis on structured recreational activities rather than on open conversation"
       },
       {
         "key": "B",
@@ -2137,7 +2137,7 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "Strict enforcement of social rank is the opposite of the leveling of rank the passage names as a third place's feature.",
+      "A": "The passage states that conversation is the main activity in a third place, not structured recreation; the features that actually distinguish it from home and work are accessibility and the leveling of social rank.",
       "B": "A required membership fee is not given as a distinguishing feature; accessibility is.",
       "C": "Focus on completing scheduled tasks describes the workplace, not the third place the passage contrasts with it.",
       "E": "Being located far from residential neighborhoods is not stated; the distinguishing features are accessibility and the leveling of rank."
@@ -2157,19 +2157,19 @@
     "choices": [
       {
         "key": "A",
-        "text": "are incapable of hosting lively conversation"
+        "text": "reproduce the accessibility of physical third places but not the leveling of social rank that occurs within them"
       },
       {
         "key": "B",
-        "text": "will inevitably decline as suburban design spreads"
+        "text": "will decline in tandem with the spread of suburban design"
       },
       {
         "key": "C",
-        "text": "have entirely eliminated the need for physical gathering spots"
+        "text": "have removed most of the need for physical gathering spots"
       },
       {
         "key": "D",
-        "text": "are accessible only to people who already know one another"
+        "text": "typically require a paid subscription in order to participate"
       },
       {
         "key": "E",
@@ -2181,10 +2181,10 @@
       "value": "E"
     },
     "distractorRationale": {
-      "A": "The critics concede digital spaces can host lively conversation, so saying they cannot overstates their view.",
-      "B": "The critics do not tie online spaces' fate to suburban design; that is not their claim.",
-      "C": "Critics deny, rather than assert, that digital spaces have eliminated the need for physical gathering.",
-      "D": "The passage does not say critics view online spaces as open only to people who already know one another; their point is the lack of chance encounters with near strangers."
+      "A": "The critics' specific objection, per the passage, is that digital spaces 'rarely deliver the chance physical encounters with near strangers' that gave third places their power — not a claim about social-rank leveling, which is described earlier as a general feature of third places, not as the critics' argument here.",
+      "B": "The passage ties suburban design's spread to the decline of physical third places, not to any future decline of online gathering spaces; the critics' argument concerns what online spaces lack now, not a forecast tied to suburban design.",
+      "C": "This is the optimists' position, which the passage's critics explicitly reject; the critics argue that digital spaces rarely deliver the chance encounters that gave physical third places their distinctive power, not that physical spaces are unnecessary.",
+      "D": "Cost or subscription requirements are never discussed; the critics' stated objection to digital spaces is that they lack chance physical encounters with near strangers, not that they are paywalled."
     },
     "explanation": "The critics concede that digital spaces can be lively but argue they rarely deliver the chance physical encounters with near strangers that gave third places their power. That makes E their view; A overstates it, and C, D, and B are unsupported.",
     "estimatedTimeSeconds": 110
@@ -2201,7 +2201,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "demonstrate that conversation is unimportant in third places"
+        "text": "contrast the importance of conversation in third places with its importance in the workplace"
       },
       {
         "key": "B",
@@ -2209,7 +2209,7 @@
       },
       {
         "key": "C",
-        "text": "show that third places are open only to longtime residents"
+        "text": "show that newcomers take longer than regulars to benefit from the ties formed in a third place"
       },
       {
         "key": "D",
@@ -2217,7 +2217,7 @@
       },
       {
         "key": "E",
-        "text": "prove that online forums cannot host any social ties at all"
+        "text": "prove that online forums build a neighborhood's fabric of loose ties just as effectively as physical third places do"
       }
     ],
     "correctAnswer": {
@@ -2225,10 +2225,10 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "Demonstrating that conversation is unimportant contradicts the passage, which values the encounters that conversation builds.",
+      "A": "The workplace is mentioned only as one of the structured institutions that keep certain lines separate; the acquaintance-formation detail explains how third places build a neighborhood's fabric of loose ties, not a comparison of conversation's importance across settings.",
       "B": "The author is not arguing structured institutions are more valuable than informal ones; the point illustrates how third places build loose ties.",
-      "C": "Showing third places are open only to longtime residents contradicts their accessibility; that is not the function of the detail.",
-      "E": "The detail does not aim to prove online forums host no ties; it explains how third places weave a neighborhood's loose ties."
+      "C": "The passage says regulars set a welcoming tone that draws newcomers in, but makes no claim comparing how quickly newcomers versus regulars benefit; the detail instead explains how third places build a neighborhood's fabric of loose ties.",
+      "E": "The passage's critics argue that digital spaces rarely deliver the chance physical encounters with near strangers that gave physical third places their distinctive binding power; the detail explains how physical third places build loose ties, not that online forums do so equally well."
     },
     "explanation": "The point that acquaintances form gradually across lines other institutions keep separate is offered to explain how third places give a neighborhood its fabric of loose ties. The other options contradict the passage or are unsupported.",
     "estimatedTimeSeconds": 105

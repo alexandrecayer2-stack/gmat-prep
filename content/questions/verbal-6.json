@@ -838,7 +838,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "argue that coral reefs cannot recover from any episode of bleaching"
+    "text": "warn that most reefs will not survive future bleaching"
    },
    {
     "key": "B",
@@ -862,7 +862,7 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "This overstates the passage, which says reefs can recover; it does not claim recovery from any bleaching is impossible.",
+   "A": "This overstates the passage's neutral framing, which says recovery depends on the duration of stress and the coral species involved, not that most reefs are predicted to fail. The purpose is to describe the bleaching mechanism and the factors affecting recovery (C).",
    "B": "The passage does not compare reef biodiversity with other ecosystems; it focuses on bleaching and recovery.",
    "D": "No specific government policy is advocated; the passage is explanatory, not prescriptive.",
    "E": "The passage does not trace the history of research into coral algae; it describes the bleaching mechanism and recovery factors."
@@ -940,7 +940,7 @@
    },
    {
     "key": "C",
-    "text": "all of the original algae are permanently expelled"
+    "text": "the coral develops a new algae suited to warmer water"
    },
    {
     "key": "D",
@@ -957,7 +957,7 @@
   },
   "distractorRationale": {
    "A": "Persisting stressful conditions prevent recovery rather than enable it; recovery requires the stress to ease before the polyps die.",
-   "C": "Permanent expulsion of all algae would block recovery; the reef recovers when algae are able to return.",
+   "C": "The passage describes recovery as the original symbiotic algae recolonizing the coral once stress subsides, not the coral developing a new, better-adapted algae; no such adaptation is mentioned. Recovery instead requires elevated temperatures to subside before the polyps die (B).",
    "D": "Distance from other reefs is not mentioned as a factor in recovery.",
    "E": "Replacement of polyps by a different species is not what the passage describes; recovery means the original algae recolonize the surviving polyps."
   },
@@ -979,15 +979,15 @@
   "choices": [
    {
     "key": "A",
-    "text": "prove that bleaching has no lasting effect on reefs"
+    "text": "show that species differences matter more than stress duration"
    },
    {
     "key": "B",
-    "text": "argue that only a few coral species are worth protecting"
+    "text": "suggest conservation efforts should prioritize fast-recovering species"
    },
    {
     "key": "C",
-    "text": "suggest that all coral species will eventually become extinct"
+    "text": "imply that the least resilient species have already died out"
    },
    {
     "key": "D",
@@ -995,7 +995,7 @@
    },
    {
     "key": "E",
-    "text": "explain why scientists cannot study coral reefs directly"
+    "text": "explain why some studies of coral bleaching produce unreliable results"
    }
   ],
   "correctAnswer": {
@@ -1003,10 +1003,10 @@
    "value": "D"
   },
   "distractorRationale": {
-   "A": "Citing species differences does not prove bleaching has no lasting effect; it shows that outcomes vary depending on the corals.",
-   "B": "The passage does not argue that only some species are worth protecting; the point is that recovery varies by species.",
-   "C": "The reference does not suggest all coral species will go extinct; it illustrates variability in recovery.",
-   "E": "The passage does not claim scientists cannot study reefs directly; that is unrelated to the species comparison."
+   "A": "The passage says bleaching outcomes reflect both the duration of the stress and the particular corals involved, without ranking species differences above stress duration; the comparison instead illustrates that outcomes vary and depend on the corals involved (D).",
+   "B": "The passage is descriptive, reporting that species differ in resilience, not prescriptive about how conservation resources should be allocated; no such recommendation appears. The comparison instead illustrates that bleaching outcomes vary and depend on the corals involved (D).",
+   "C": "The passage says some species recover slowly or not at all after bleaching, but it never claims any species have already gone extinct; the comparison illustrates that recovery outcomes vary by species and by stress duration (D).",
+   "E": "The passage never raises doubts about the reliability of bleaching studies; the species comparison instead shows that outcomes vary and depend on both stress duration and the corals involved (D)."
   },
   "explanation": "Noting that species differ in recovery supports the passage's point that bleaching outcomes vary and depend partly on which corals are affected. (D) captures this function. The other options misstate the passage's claims or purpose.",
   "estimatedTimeSeconds": 105,
@@ -1073,11 +1073,11 @@
   "choices": [
    {
     "key": "A",
-    "text": "exporting goods only to distant markets"
+    "text": "using members' dues to support those who fell ill"
    },
    {
     "key": "B",
-    "text": "forbidding members from training any apprentices"
+    "text": "guaranteeing that every finished item was entirely free of defects"
    },
    {
     "key": "C",
@@ -1085,11 +1085,11 @@
    },
    {
     "key": "D",
-    "text": "lowering prices below those of non-members"
+    "text": "inspecting and approving goods sold by merchants outside the guild"
    },
    {
     "key": "E",
-    "text": "requiring all members to work in a single workshop"
+    "text": "protecting the personal reputation of each master individually"
    }
   ],
   "correctAnswer": {
@@ -1097,10 +1097,10 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "Exporting only to distant markets is not mentioned as a quality-control method; guilds set standards members' products had to meet.",
-   "B": "The passage says guilds trained apprentices, so forbidding apprentice training contradicts it.",
-   "D": "Guilds regulated prices rather than slashing them below non-members'; lowering prices is not how they maintained quality.",
-   "E": "Requiring all members to share one workshop is not described; quality was maintained through enforced standards."
+   "A": "The passage says guild dues funded support for sick or bereaved members (paragraph 3), a social function distinct from how the guild maintained the quality of goods, which was through setting and enforcing standards (C).",
+   "B": "The passage states standards were set and enforced through inspection, but never claims every item was guaranteed free of defects; this overstates the assurance beyond what the text supports.",
+   "D": "The passage says guild officers inspected the workshops and wares of guild members, not goods sold by merchants outside the guild; extending inspection to outsiders is not supported.",
+   "E": "The passage says the assurance of quality protected 'the reputation of the trade' as a whole, not the personal reputation of each master individually; this misstates a collective reputation as an individual one."
   },
   "explanation": "The passage states guilds set and enforced quality standards that members' goods had to meet. (C) matches. (A), (B), (D), and (E) describe practices the passage does not attribute to guilds—indeed guilds trained apprentices and regulated, not slashed, prices.",
   "estimatedTimeSeconds": 105,
@@ -1120,7 +1120,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "open to anyone who wished to join without conditions"
+    "text": "typically attained within the first year of an apprenticeship"
    },
    {
     "key": "B",
@@ -1144,7 +1144,7 @@
    "value": "E"
   },
   "distractorRationale": {
-   "A": "Open, unconditional membership contradicts the passage, which describes required training before full status.",
+   "A": "The passage says an apprentice worked 'for years' under a master before advancing to full status, not that status was typically attained within the first year; this overstates how quickly membership was gained.",
    "B": "The passage does not say membership was limited to those born into guild families; it describes earning membership through apprenticeship.",
    "C": "Nothing indicates town authorities discouraged guild membership.",
    "D": "The passage does not say a guild covered a single trade across an entire country; the implication is that membership was controlled and required training."
@@ -1175,15 +1175,15 @@
    },
    {
     "key": "C",
-    "text": "argue that guilds were more important than the church"
+    "text": "suggest that guild dues were used mainly to enforce quality standards"
    },
    {
     "key": "D",
-    "text": "explain why guilds eventually disappeared"
+    "text": "show that guild membership was primarily a financial burden on artisans"
    },
    {
     "key": "E",
-    "text": "prove that guild members were wealthier than non-members"
+    "text": "contrast the guild's social support with its regulation of apprentice training"
    }
   ],
   "correctAnswer": {
@@ -1192,9 +1192,9 @@
   },
   "distractorRationale": {
    "A": "The reference shows guilds had a social side too, not that they functioned only as charities; that overstates the point.",
-   "C": "The passage does not argue guilds were more important than the church; the mutual-aid example illustrates their social role.",
-   "D": "Family support is not offered to explain why guilds disappeared.",
-   "E": "The point is not that members were wealthier than non-members but that guilds served social as well as economic purposes."
+   "C": "The passage attributes dues to funding aid for sick or bereaved members (paragraph 3), not to enforcing quality standards, which it instead ties to inspection of workshops and wares (paragraph 2); the reference illustrates guilds' social role, not a link between dues and quality control (B).",
+   "D": "The reference emphasizes support the guild provided to members, not a burden dues imposed; the passage frames dues positively, as funding aid during illness or hardship, illustrating the guild's social purpose rather than portraying membership as a financial burden (B).",
+   "E": "The passage does not set the guild's social support in contrast to its training role; it presents both as complementary functions ('served social ends as well as economic ones'), so the reference simply illustrates that guilds served social as well as economic purposes (B), not a contrast between two functions."
   },
   "explanation": "Mutual aid to families illustrates the social dimension of guilds, complementing their economic roles—supporting (B). (A) overstates (guilds were not only charities); (C), (D), and (E) are not the point of the reference.",
   "estimatedTimeSeconds": 105,
@@ -1230,7 +1230,7 @@
    },
    {
     "key": "E",
-    "text": "compare radio astronomy unfavorably with space-based observation"
+    "text": "present the daily cycle of the radio static as the passage's most significant finding"
    }
   ],
   "correctAnswer": {
@@ -1241,7 +1241,7 @@
    "A": "The passage does not argue optical telescopes are obsolete; it explains how radio detection opened a new observational window.",
    "B": "It does not describe the engineering of a particular antenna in detail; the focus is on the broader significance of the discovery.",
    "C": "The passage is not a biography of the engineer; it centers on the rise of radio astronomy.",
-   "E": "The passage does not compare radio astronomy unfavorably with space-based observation; its tone toward radio astronomy is appreciative."
+   "E": "The recurring daily cycle is one clue that helped the engineer trace the signal's origin, not the passage's central point; the primary purpose is to explain how the discovery of cosmic radio waves opened a new way of studying the universe (D)."
   },
   "explanation": "The passage recounts the accidental detection of cosmic radio waves and how it gave rise to radio astronomy, a new observational window. (D) fits. (A) and (E) state judgments the passage doesn't make; (B) and (C) are narrower than the passage's purpose.",
   "estimatedTimeSeconds": 120,
@@ -1308,7 +1308,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "observe only objects that emit visible light"
+    "text": "observe regions of the universe that no other method could ever detect"
    },
    {
     "key": "B",
@@ -1332,7 +1332,7 @@
    "value": "C"
   },
   "distractorRationale": {
-   "A": "This is the opposite of the point: radio astronomy detects radio waves, not only objects that emit visible light.",
+   "A": "The passage says radio telescopes reveal what optical instruments 'cannot readily show,' not that no other method whatsoever could ever detect these regions; this overstates the passage's claim into an unsupported absolute.",
    "B": "The passage does not claim radio astronomy eliminates all Earth-based interference; that overstates its capability.",
    "D": "Radio astronomy supplements rather than replaces all other observation; the passage does not claim it makes other methods unnecessary.",
    "E": "Nothing limits radio observation to nighttime; the inference is that it reveals what optical telescopes cannot easily see."
@@ -1363,7 +1363,7 @@
    },
    {
     "key": "C",
-    "text": "alarmed by its cost"
+    "text": "cautious about drawing firm conclusions from a single discovery"
    },
    {
     "key": "D",
@@ -1381,7 +1381,7 @@
   "distractorRationale": {
    "A": "The passage treats radio astronomy as a valuable advance, not with skepticism about its scientific value.",
    "B": "The author is clearly engaged with the discovery's significance, not indifferent to its consequences.",
-   "C": "No alarm about cost appears in the passage; the tone is appreciative.",
+   "C": "The passage describes the discovery in confident, celebratory terms ('opened an entirely new window,' 'has since allowed astronomers to map structures') rather than hedging about drawing conclusions; this cautious tone is not supported by the passage's confident framing.",
    "D": "The passage shows no nostalgia for earlier methods; it welcomes radio astronomy as an advance."
   },
   "explanation": "The passage presents radio astronomy as an important new way of studying the universe, an appreciative stance (E). Nothing signals skepticism, indifference, alarm, or nostalgia.",
