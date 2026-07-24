@@ -17,7 +17,7 @@
       },
       {
         "key": "C",
-        "text": "Most members prefer modern art to ancient art."
+        "text": "Some evening visitors are new patrons, not renewing members."
       },
       {
         "key": "D",
@@ -34,7 +34,7 @@
     },
     "distractorRationale": {
       "A": "Security staffing is an operational detail that does not bear on whether the evening hours caused the rise in renewals. The argument needs the link between night access and members who could not otherwise attend (B).",
-      "C": "Art preferences are irrelevant to whether the new hours drove renewals. The required assumption is that the evening hours reached members who could not visit during the day (B).",
+      "C": "This describes attracting new, non-member visitors, which doesn't supply the link the argument needs between the causal claim and existing members who couldn't attend before. The argument requires assuming that many members who can only visit at night would otherwise be unable to attend (B).",
       "D": "Operating cost is about expenses, not about why renewals rose. The argument depends on the evening hours attracting members who otherwise could not have come (B).",
       "E": "Advertising may help attendance but is not what the causal claim requires; even unadvertised, the hours could work. The needed assumption is that night-only members would otherwise be unable to attend (B)."
     },
@@ -151,11 +151,11 @@
       },
       {
         "key": "B",
-        "text": "Every public charging station downtown is in use."
+        "text": "All downtown facilities are public charging stations."
       },
       {
         "key": "C",
-        "text": "Some public charging stations are located outside the downtown area."
+        "text": "Most downtown facilities are not public charging stations."
       },
       {
         "key": "D",
@@ -163,7 +163,7 @@
       },
       {
         "key": "E",
-        "text": "All downtown facilities are within walking distance of one another."
+        "text": "The town has more than one public charging station."
       }
     ],
     "correctAnswer": {
@@ -171,10 +171,10 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "Whether stations are in use is never stated; the premises only place them downtown. What follows is that some downtown facilities are charging stations (A).",
-      "C": "This contradicts the premise that all charging stations are downtown. The valid inference is that some downtown facilities are charging stations (A).",
+      "B": "This commits the converse error: the premise says charging stations are downtown, not that every downtown facility is a charging station. Downtown could contain many other kinds of facilities too. The supported inference is only that some downtown facilities are charging stations (A).",
+      "C": "This assumes a specific proportion the premises never establish; we know at least one charging station exists downtown, but nothing about what share of downtown facilities they make up. The supported inference is only that some downtown facilities are charging stations (A).",
       "D": "'At least one' does not mean 'exactly one'; there could be many. The supported inference is that some downtown facilities are charging stations (A).",
-      "E": "Walking distance is never mentioned and cannot be derived. The only inference is that some downtown facilities are charging stations (A)."
+      "E": "'At least one' guarantees existence but not plurality; the town could have just a single charging station. The only inference the premises support is that some downtown facilities are charging stations (A)."
     },
     "explanation": "If all charging stations are downtown and at least one exists, then some downtown facilities are public charging stations. Choice A.",
     "estimatedTimeSeconds": 60,
@@ -255,7 +255,7 @@
       },
       {
         "key": "E",
-        "text": "The first is an objection; the second is an assumption."
+        "text": "The first is the conclusion; the second is a consideration that undermines it."
       }
     ],
     "correctAnswer": {
@@ -266,7 +266,7 @@
       "B": "This reverses the roles: the first statement recommends an action and is the conclusion, while the second is the supporting fact, i.e. the premise (A).",
       "C": "The first statement is a recommendation, not a factual premise; it is the conclusion the argument drives toward. Only the second is a premise (A).",
       "D": "The second statement reports a fact used as support, so it is a premise, not a conclusion. The first is the conclusion (A).",
-      "E": "Neither boldface is an objection or an assumption; the first is the recommendation (conclusion) and the second is supporting evidence (premise). Choice A."
+      "E": "The second boldface (matching curriculum and teacher experience) rules out alternative explanations and so supports the recommendation rather than undermining it; it is a premise reinforcing the conclusion, not a counterpoint against it (A)."
     },
     "explanation": "The first boldface sentence is the argument's conclusion: it recommends delaying the start time. The second boldface sentence is a factual statement used as support, so it is a premise. Choice A.",
     "estimatedTimeSeconds": 80,
@@ -331,7 +331,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The bakery reduced the size of the cake while keeping the price constant."
+        "text": "The bakery reduced the size of the cake in addition to raising its price."
       },
       {
         "key": "B",
@@ -355,7 +355,7 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "A smaller cake at the same price is effectively a hidden price increase and does not explain why sales rose after a stated 20% increase. The quality-signal effect resolves the paradox (C).",
+      "A": "This makes the real price increase even steeper while giving customers less, deepening the paradox rather than resolving it. The quality-signal explanation (C) is what actually reconciles the higher price with higher sales.",
       "B": "Competitors also raising prices does not explain why this bakery's higher-priced cake sold more; it gives no reason for increased demand here. The quality-signaling explanation does (C).",
       "D": "Less advertising would tend to lower sales, deepening the paradox rather than resolving it. The resolution is that the higher price signaled higher quality (C).",
       "E": "Fewer cakes bought town-wide makes the rise in this cake's sales more puzzling, not less. The quality-signal effect is what reconciles the higher price with higher sales (C)."
@@ -377,7 +377,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The clinic's patients strongly dislike email."
+        "text": "Text messages cost the clinic less to send than phone calls do."
       },
       {
         "key": "B",
@@ -385,11 +385,11 @@
       },
       {
         "key": "C",
-        "text": "The clinic will never use phone calls again."
+        "text": "The clinic will phase out phone reminders entirely within the next year."
       },
       {
         "key": "D",
-        "text": "All patients own expensive smartphones."
+        "text": "Most patients already own smartphones capable of receiving multimedia text messages."
       },
       {
         "key": "E",
@@ -401,9 +401,9 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "Dislike of email is about a third channel and irrelevant to whether texts can replace calls. The needed assumption is that texts reach patients as reliably as calls (B).",
-      "C": "The argument never claims calls are abandoned forever; permanence is not what the cost conclusion requires. It requires that texts be as reliable as calls (B).",
-      "D": "Texting does not require expensive smartphones, and this overstates what is needed. The required assumption is comparable reliability of texts versus calls (B).",
+      "A": "This merely restates a premise already given in the argument rather than supplying what's missing. The gap the argument needs closed is whether texts reach patients as reliably as calls, not confirmation of the cost difference already stated (B).",
+      "C": "The argument never requires a specific timeline for phasing out calls; permanence or its schedule isn't what the cost conclusion needs. It requires that texts be as reliable as calls (B).",
+      "D": "Basic text reminders only require a phone that can receive SMS, not a smartphone or multimedia messaging; overstating the technology needed doesn't address the actual requirement, which is that texts reach patients as reliably as calls do (B).",
       "E": "Hiring new staff would add cost and cut against the savings claim, so it is not an assumption the argument needs. The needed assumption is that texts reach patients as reliably as calls (B)."
     },
     "explanation": "The cost savings matter only if text reminders are effective enough to replace calls. The argument needs the assumption that texts reach patients as reliably as phone calls. Choice B.",
@@ -527,11 +527,11 @@
       },
       {
         "key": "D",
-        "text": "All certified consultants work remotely."
+        "text": "Most certified consultants work remotely."
       },
       {
         "key": "E",
-        "text": "Some Team Blue consultants are not certified."
+        "text": "Anyone who never works weekends must be a certified consultant."
       }
     ],
     "correctAnswer": {
@@ -541,8 +541,8 @@
     "distractorRationale": {
       "A": "Nothing links remote workers to non-consultants; the premises connect Team Blue, certification, and weekends. The valid inference is that no Team Blue consultant works weekends (C).",
       "B": "This contradicts the chain that certified consultants do not work weekends. The correct inference is the opposite: none of them work weekends (C).",
-      "D": "The premises say some Team Blue consultants work remotely, not that all certified consultants do. The supported inference is that none work weekends (C).",
-      "E": "Every Team Blue consultant is stated to be certified, so this is false. The inference that follows is that none of them work weekends (C)."
+      "D": "The premises only tell us some Team Blue consultants (a subset of certified consultants) work remotely; nothing establishes what proportion of certified consultants generally work remotely. The supported inference is that no Team Blue consultant works weekends (C).",
+      "E": "This reverses the logic: not working weekends does not imply certification, since plenty of other people who never work weekends need not be certified consultants at all. The valid inference is that no Team Blue consultant works weekends, not this converse claim (C)."
     },
     "explanation": "Team Blue consultants are certified, and certified consultants do not work on weekends. Therefore, no Team Blue consultant works on weekends. Choice C.",
     "estimatedTimeSeconds": 65,
@@ -749,7 +749,7 @@
       },
       {
         "key": "B",
-        "text": "Customers never change their dining habits."
+        "text": "The customers who already dine on Tuesdays are more adventurous eaters than weekend diners."
       },
       {
         "key": "C",
@@ -770,7 +770,7 @@
     },
     "distractorRationale": {
       "A": "Lowering the price is never part of the plan and is not something the reasoning needs. The required assumption is that Tuesday demand stays high enough to be profitable (D).",
-      "B": "Claiming customers never change habits is far too strong and not what the argument needs. It needs Tuesday turnout to remain sufficient for the menu to succeed (D).",
+      "B": "Even if Tuesday regulars are not especially adventurous, the plan can still succeed as long as enough diners show up and are generally more willing to try new dishes on a slower night; this comparison between crowds is not something the argument needs. The required assumption is that Tuesday turnout stays high enough to be profitable (D).",
       "C": "How the restaurant advertises is irrelevant to the logic of moving to a slower night. The needed assumption is adequate Tuesday demand (D).",
       "E": "The chef's day preference is beside the point. The argument depends on Tuesdays still drawing enough diners for the tasting menu to be profitable (D)."
     },

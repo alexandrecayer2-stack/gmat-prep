@@ -62,11 +62,11 @@
    },
    {
     "key": "B",
-    "text": "Every employee completed the safety course."
+    "text": "No one who did not complete the safety course received a certificate."
    },
    {
     "key": "C",
-    "text": "Some contractors completed the safety course but did not receive a certificate."
+    "text": "At least one person who completed the safety course was not a contractor."
    },
    {
     "key": "D",
@@ -74,7 +74,7 @@
    },
    {
     "key": "E",
-    "text": "Everyone who completed the safety course is an employee."
+    "text": "Anyone who did not receive a certificate is a contractor."
    }
   ],
   "correctAnswer": {
@@ -83,9 +83,9 @@
   },
   "distractorRationale": {
    "A": "This is the converse; completing guarantees a certificate, but a certificate need not require completing.",
-   "B": "Nothing is said about whether employees completed the course.",
-   "C": "This contradicts the premises: anyone who completed the course received a certificate.",
-   "E": "The passage never restricts course-completers to employees."
+   "B": "This is the invalid inverse of the first statement: completing the course guarantees a certificate, but nothing rules out someone receiving a certificate without completing the course. What must be true is simply that no contractor completed the course (D).",
+   "C": "This sounds like a natural corollary of the premises, but they never establish that anyone actually completed the course, so this existential claim isn't necessitated. What must be true is only that no contractor completed the course (D).",
+   "E": "This is the invalid converse of the second statement: contractors all lack certificates, but the passage never says everyone else without a certificate must be a contractor—other non-certificate holders are possible. What must be true is that no contractor completed the course (D)."
   },
   "explanation": "Anyone who completed the course received a certificate. Since no contractor received a certificate, no contractor can have completed the course (otherwise they would have one). Therefore B must be true.",
   "estimatedTimeSeconds": 105,
@@ -166,7 +166,7 @@
    },
    {
     "key": "D",
-    "text": "Most competing magazines are also published weekly."
+    "text": "Advertisers will pay the same rate per issue for space in the weekly magazine that they currently pay for space in the monthly magazine."
    },
    {
     "key": "E",
@@ -180,7 +180,7 @@
   "distractorRationale": {
    "A": "Reader preference does not directly determine advertising revenue.",
    "B": "Production cost concerns profit, not the advertising-revenue conclusion.",
-   "D": "What competitors do is irrelevant to this publisher's revenue.",
+   "D": "This describes one way revenue could be preserved, but it's stronger than necessary: rates could dip somewhat and the plan would still work, so long as total space sold doesn't fall too much—the actual assumption the correct answer captures.",
    "E": "The argument is about ad space across more issues, not a specific circulation increase."
   },
   "explanation": "More issues only raise total ad revenue if the per-issue advertising does not shrink enough to cancel the gain. Negate A — each weekly issue sells so little ad space that the annual total falls — and the expectation collapses. So A is a necessary assumption.",

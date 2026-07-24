@@ -19,7 +19,7 @@
    },
    {
     "key": "C",
-    "text": "Congestion is caused only by cars, not by trucks."
+    "text": "Rush-hour congestion is caused mainly by delivery trucks rather than by commuter cars."
    },
    {
     "key": "D",
@@ -36,7 +36,7 @@
   },
   "distractorRationale": {
    "A": "Restates the observed correlation as a general rule, but the conclusion is about reducing car congestion, not just raising bike use; the gap that must be bridged is whether new cyclists are former drivers.",
-   "C": "Whether trucks cause congestion is irrelevant; the argument needs the assumption that cyclists are coming out of cars, which is what B supplies.",
+   "C": "The council's conclusion is specifically about car congestion, so what share of overall congestion trucks cause doesn't bear on it; the needed assumption is that new cyclists are former drivers, which is what B supplies.",
    "D": "A logistical detail about signals; the conclusion about cutting car traffic depends on where the new cyclists come from, not on signal timing.",
    "E": "A pre-existing downward trend would actually undermine the claim that repainting causes the reduction; the required assumption is that cyclists are former drivers (B)."
   },
@@ -121,7 +121,7 @@
    },
    {
     "key": "E",
-    "text": "The hospital also increased its parking capacity."
+    "text": "Emergency room wait times had already been trending downward in the months before the checklist was introduced."
    }
   ],
   "correctAnswer": {
@@ -132,7 +132,7 @@
    "B": "A simultaneous renovation introduces an alternative cause for the shorter waits, which weakens rather than strengthens the checklist claim.",
    "C": "That other hospitals kept their procedures says nothing about whether their wait times also fell, so it establishes no comparison that would isolate the checklist's effect.",
    "D": "Staff preference for the old checklist is irrelevant to whether the new one caused shorter waits.",
-   "E": "Parking capacity has nothing to do with in-ER wait times."
+   "E": "A pre-existing downward trend would undercut the claim that the checklist caused the improvement, not support it; the real strengthener is that wait times fell even though patient volume was higher than usual (A)."
   },
   "explanation": "To support the causal claim, B shows the wait-time drop occurred even though patient volume was higher than usual — ruling out 'fewer patients' as the cause and showing the improvement held up against a headwind. (C notes only that other hospitals kept their procedures; without their wait-time outcomes it establishes no comparison.)",
   "estimatedTimeSeconds": 90,
@@ -262,7 +262,7 @@
    },
    {
     "key": "E",
-    "text": "Some riders preferred standing to sitting."
+    "text": "The city's overall population grew significantly during the year."
    }
   ],
   "correctAnswer": {
@@ -273,7 +273,7 @@
    "A": "Adding routes to underserved areas does not explain why average travel time rose; the resolution is that new riders crowded already-congested routes (B).",
    "C": "Bus-only lanes would tend to speed buses up, deepening the paradox rather than resolving it; the answer is the concentration of riders on busy routes (B).",
    "D": "Unchanged fares have no bearing on travel time; the paradox is resolved by where the surge in riders went (B).",
-   "E": "A seating preference does not affect travel time; the resolution is that new ridership piled onto congested routes (B)."
+   "E": "Population growth might explain why more people rode the bus, but it does not explain why the average time per trip increased; the paradox is resolved only by noting where the new riders concentrated (B)."
   },
   "explanation": "The correct answer is B. The new riders were concentrated on a few heavily congested routes.",
   "estimatedTimeSeconds": 90,
@@ -434,7 +434,7 @@
   "choices": [
    {
     "key": "A",
-    "text": "The audio guides were universally popular."
+    "text": "The rise in attendance was caused by the introduction of the audio guides."
    },
    {
     "key": "B",
@@ -446,7 +446,7 @@
    },
    {
     "key": "D",
-    "text": "Paper labels always reduce attendance."
+    "text": "Audio guides are generally more effective than paper labels at engaging museum visitors."
    },
    {
     "key": "E",
@@ -458,10 +458,10 @@
    "value": "E"
   },
   "distractorRationale": {
-   "A": "Contradicted by the survey's mixed opinions, so it cannot be inferred; what follows is that more than one thing changed at once (E).",
+   "A": "Because the museum changed more than one thing at once, the passage does not isolate the audio guides as the cause of the attendance rise; only the more modest inference that multiple aspects changed is supported (E).",
    "B": "The passage never states the guides were cheaper, so this added cause is unsupported; only the multiple-change inference holds (E).",
    "C": "Mixed survey results do not make surveys unreliable in general; that is an overreach beyond the multi-factor inference (E).",
-   "D": "Nothing supports a sweeping claim that paper labels always cut attendance; the supportable inference is that multiple aspects changed (E)."
+   "D": "This overgeneralizes from one museum's experience to a sweeping claim about audio guides versus labels, which the survey's mixed opinions do not support; only the narrower inference that multiple aspects changed at once is warranted (E)."
   },
   "explanation": "The correct answer is E. The museum changed more than one aspect of the visitor experience.",
   "estimatedTimeSeconds": 135,
@@ -771,7 +771,7 @@
    },
    {
     "key": "C",
-    "text": "The Wi-Fi expansion had no effect on app behavior."
+    "text": "The Wi-Fi expansion caused the increase in reported app use."
    },
    {
     "key": "D",
@@ -789,7 +789,7 @@
   "distractorRationale": {
    "A": "Downloads stayed nearly constant, so increased popularity cannot be attributed to more downloads; the inference is that existing users used it more (D).",
    "B": "A redesign is never mentioned, so it cannot be inferred; the supported claim is heavier use by existing users (D).",
-   "C": "Rising app use suggests the expansion did have some effect, so 'no effect' is unsupported; the valid inference is B.",
+   "C": "The passage only shows that the expansion and the rise in reported use occurred in the same period, not that one caused the other; some other factor could equally explain the increase. Since downloads stayed constant, the data support only that existing users are using the app more often, not what caused that shift (D).",
    "E": "Nothing ranks downloads as a better measure; the data point to existing users using the app more often (D)."
   },
   "explanation": "The correct answer is D. More existing users likely used the app more often.",

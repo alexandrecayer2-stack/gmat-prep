@@ -327,7 +327,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The bike lanes will be painted a bright color."
+        "text": "On other avenues, the city painted crosswalks a bright color, and pedestrian injuries there fell somewhat."
       },
       {
         "key": "B",
@@ -351,7 +351,7 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "Bright paint is a detail about the lanes' appearance and does not establish that the lanes will reduce injuries; the parallel evidence from other avenues does.",
+      "A": "This is about painted crosswalks reducing pedestrian injuries, not about protected bike lanes affecting cyclists, so it does not show that adding protected lanes to this avenue will cut cyclist injuries. Only the matching track record in C, with the same kind of lane, does that.",
       "B": "Many residents owning bikes speaks to ridership, not to whether protected lanes cut injuries on this avenue.",
       "D": "The avenue's length is neutral background with no bearing on whether the lanes will lower cyclist injuries.",
       "E": "How fast the project finishes is irrelevant to whether the finished lanes reduce injuries; the strengthener is the track record on comparable avenues."
@@ -421,7 +421,7 @@
       },
       {
         "key": "B",
-        "text": "The native frogs are a different color from the invasive fish."
+        "text": "The invasive fish species is also found in several other lakes in the region."
       },
       {
         "key": "C",
@@ -442,7 +442,7 @@
     },
     "distractorRationale": {
       "A": "When the fish were introduced is background; it does not show that removing them now will let frogs recover. The strengthener links the fish to frog losses directly.",
-      "B": "A color difference between frogs and fish is irrelevant to whether removing the fish helps the frog population rebound.",
+      "B": "That the fish live in other lakes too says nothing about whether they are causing this lake's frog decline or whether removing them here will let the frogs recover; only the predation-and-timing link in E shows that.",
       "C": "The lake's popularity with anglers does not bear on whether the fish are suppressing the frogs or whether removal will help them recover.",
       "D": "Past removal of invasive plants shows general capability but not that removing these fish will revive the frogs; the predation-and-timing evidence does that."
     },
@@ -822,7 +822,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Rotating crops is the only way to keep soil healthy."
+        "text": "Crop rotation, rather than any other difference between the farms, is what makes the rotating farms' soil healthier."
       },
       {
         "key": "B",
@@ -838,7 +838,7 @@
       },
       {
         "key": "E",
-        "text": "Larger farms always rotate their crops."
+        "text": "A farm's large size is what leads it to rotate its crops rather than plant a single crop each year."
       }
     ],
     "correctAnswer": {
@@ -846,10 +846,10 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "Calling rotation the only way to keep soil healthy goes far beyond the data, which compare two groups and never rule out other paths to healthy soil.",
+      "A": "The study never isolates rotation from the size difference between the two groups of farms, so nothing here lets us credit rotation alone rather than size or some other factor; only D's more cautious conclusion is supported.",
       "B": "The study actually shows size is a confound, so claiming size has no effect contradicts the support; the warranted point is that rotation cannot be credited alone.",
       "C": "The passage says nothing about yields, so a yield comparison is unsupported.",
-      "E": "\"Always\" is too strong; the study says rotating farms tend to be larger, not that every large farm rotates."
+      "E": "The study only shows that rotating farms tend to be larger; it gives no evidence about what drives a farm's choice to rotate, so a causal claim about size driving that choice goes beyond the data."
     },
     "explanation": "Because crop-rotating farms also tend to be larger, size is a second difference that could bear on soil health, so the data do not isolate rotation as the cause. The other choices overstate or go beyond what the study supports.",
     "estimatedTimeSeconds": 105
@@ -920,7 +920,7 @@
       },
       {
         "key": "C",
-        "text": "Some musicians in the orchestra play both brass and string instruments."
+        "text": "Everyone in the orchestra who plays a string instrument can read music."
       },
       {
         "key": "D",
@@ -937,7 +937,7 @@
     },
     "distractorRationale": {
       "B": "Nothing tells us how many brass instruments Paula plays; the statements force only that she cannot read music.",
-      "C": "No brass player plays a string instrument, so claiming some do both directly contradicts a premise.",
+      "C": "This reverses the premise that every music-reader plays a string instrument; the passage never says string players can read music, so this is not established. Only Paula's inability to read music, which follows from her playing brass, must be true.",
       "D": "The premise says music-readers play strings, not that they play brass; this reverses and adds to the statements.",
       "E": "We cannot conclude Paula is the only brass player who cannot read music; the premises say nothing about how many such players there are."
     },
@@ -1047,15 +1047,15 @@
     "choices": [
       {
         "key": "A",
-        "text": "Whether neighboring farms have installed solar panels."
+        "text": "Whether the farm's electricity usage will increase in the years after the panels are installed."
       },
       {
         "key": "B",
-        "text": "Whether the panels are manufactured locally."
+        "text": "Whether the farm would qualify for a rebate that lowers the panels' purchase price."
       },
       {
         "key": "C",
-        "text": "Whether the farm grows crops or raises livestock."
+        "text": "Whether the farm could sell any excess electricity the panels generate back to the utility."
       },
       {
         "key": "D",
@@ -1071,9 +1071,9 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "What neighboring farms did does not determine whether the panels save this farm money over time.",
-      "B": "Where the panels are made is irrelevant to whether their lifetime savings exceed their cost.",
-      "C": "Whether the farm grows crops or raises livestock does not bear on the cost-versus-savings comparison that decides the claim.",
+      "A": "Higher future usage could change the size of any savings, but this alone still would not establish whether lifetime savings exceed the cost of buying and installing the panels, as D asks.",
+      "B": "A rebate would lower the cost side of the comparison, but knowing this alone does not establish whether lifetime electricity savings will still exceed that cost.",
+      "C": "Selling excess power could add to the savings side, but this single factor alone does not show whether total lifetime savings will exceed the panels' purchase and installation cost.",
       "E": "Wind resistance touches durability but not directly the money question; the decisive issue is whether lifetime electricity savings exceed purchase and installation cost."
     },
     "explanation": "The argument is about saving money over time, so the key question is whether the electricity savings over the panels' lifetime outweigh their purchase and installation cost; the answer determines whether the claim holds.",
@@ -1092,7 +1092,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "How many pages does each issue of the magazine contain?"
+        "text": "How much does it cost the publisher to print and distribute each issue?"
       },
       {
         "key": "B",
@@ -1100,11 +1100,11 @@
       },
       {
         "key": "C",
-        "text": "How long has the magazine been published?"
+        "text": "Are competing magazines also planning to raise their prices?"
       },
       {
         "key": "D",
-        "text": "What other magazines does the publisher produce?"
+        "text": "Would a higher price let the publisher spend more on marketing to attract new readers?"
       },
       {
         "key": "E",
@@ -1116,10 +1116,10 @@
       "value": "E"
     },
     "distractorRationale": {
-      "A": "Page count is a product detail that does not tell us whether a higher price raises total revenue.",
+      "A": "Printing cost bears on the publisher's expenses, not on whether a price increase raises revenue from sales, which depends on how many buyers stay, as E asks.",
       "B": "Where the magazine is sold does not determine how revenue responds to a price increase; the key is how many buyers are lost.",
-      "C": "How long it has been published is background irrelevant to the revenue effect of a price change.",
-      "D": "The publisher's other magazines do not bear on whether this title's revenue rises; revenue turns on how many readers drop out, as E asks."
+      "C": "Competitors' pricing could influence how many readers stay, but knowing this alone does not tell us how many of this magazine's own readers would stop buying it.",
+      "D": "Future marketing spending is speculative and does not itself indicate whether the price increase will raise revenue; that turns on how many current readers stop buying, as E asks."
     },
     "explanation": "Total revenue is price times copies sold, so whether a price increase raises revenue depends on how many buyers it drives away. Knowing that number is essential to evaluating the publisher's expectation.",
     "estimatedTimeSeconds": 105
@@ -1141,7 +1141,7 @@
       },
       {
         "key": "B",
-        "text": "Whether visitors to the park would be able to see the wolves."
+        "text": "Whether the wolves' presence would draw more visitors to the park."
       },
       {
         "key": "C",
@@ -1149,7 +1149,7 @@
       },
       {
         "key": "D",
-        "text": "Whether the park charges an entrance fee."
+        "text": "Whether the park has enough funding to monitor the wolves' effect on the deer."
       },
       {
         "key": "E",
@@ -1161,9 +1161,9 @@
       "value": "A"
     },
     "distractorRationale": {
-      "B": "Whether visitors can see the wolves concerns the park experience, not whether the wolves will actually reduce the deer.",
+      "B": "Attracting more visitors concerns park tourism, not whether the wolves will actually reduce the deer population, which is what the plan's success depends on.",
       "C": "Whether wolves once lived there is historical background that does not settle whether reintroduction will lower deer numbers now.",
-      "D": "An entrance fee is irrelevant to the predation plan's effectiveness.",
+      "D": "Funding to monitor the outcome does not determine whether that outcome—an actual reduction in deer numbers—will occur in the first place.",
       "E": "What neighboring parks did does not tell us whether wolves will reduce the deer here; the decisive question is whether the deer can evade predation."
     },
     "explanation": "The plan works only if wolves actually reduce the deer; if the deer can readily evade the wolves, their numbers may not fall. Whether the deer can escape predation thus bears directly on whether the plan will succeed.",
@@ -1182,7 +1182,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The bakery is located on a quiet side street."
+        "text": "The bakery has used the same sourdough starter for over fifteen years."
       },
       {
         "key": "B",
@@ -1194,7 +1194,7 @@
       },
       {
         "key": "D",
-        "text": "Sourdough takes longer to bake than ordinary bread."
+        "text": "The bakery raised sourdough's price by less than it raised prices on its other breads."
       },
       {
         "key": "E",
@@ -1206,9 +1206,9 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "A quiet side-street location would not boost sales; it offers no reason sourdough sold more despite a higher price.",
+      "A": "The starter's long history is a constant fact that was already true before the price rose, so it cannot explain why sales increased afterward.",
       "C": "Selling other baked goods does not explain why sourdough specifically sold more after its price rose.",
-      "D": "Sourdough's longer baking time is a production fact that does not account for higher sales at a higher price.",
+      "D": "A smaller relative price increase might soften any drop in demand, but it gives no positive reason sourdough sales actually rose; the magazine's endorsement does.",
       "E": "Using paper bags is an incidental detail with no power to explain the rise in sourdough sales. The magazine endorsement that boosted demand does."
     },
     "explanation": "A prominent magazine naming the sourdough the best in the city would draw many new customers, an increase in demand that can raise sales even as the price rose, resolving the apparent puzzle.",
@@ -1227,7 +1227,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The hospital is located near a major highway."
+        "text": "The hospital's emergency room has always been busiest between 6 p.m. and midnight."
       },
       {
         "key": "B",
@@ -1239,7 +1239,7 @@
       },
       {
         "key": "D",
-        "text": "Building the new emergency room took two years."
+        "text": "The original emergency room had been operating near full capacity for years before the expansion."
       },
       {
         "key": "E",
@@ -1251,9 +1251,9 @@
       "value": "C"
     },
     "distractorRationale": {
-      "A": "Being near a highway is fixed background that does not explain why waits grew after the larger ER opened.",
+      "A": "A recurring evening rush is a pattern that predates the expansion, so it cannot explain why average waits grew worse after the new emergency room opened.",
       "B": "More beds would tend to shorten waits, deepening the puzzle rather than resolving it.",
-      "D": "How long construction took does not explain longer waits once the ER was open.",
+      "D": "Operating near capacity beforehand is a pre-existing condition, not a reason waits grew longer after the larger emergency room opened; the reputation-driven surge in patients does.",
       "E": "Some patients arriving by ambulance is a constant detail that does not account for the rise in average waiting time; the surge in patients drawn by the short-wait reputation does."
     },
     "explanation": "If the reputation for short waits attracted enough extra patients to overwhelm even the larger capacity, average waiting time could rise despite the expansion, resolving the discrepancy. The other choices do not account for longer waits.",
@@ -1276,7 +1276,7 @@
       },
       {
         "key": "B",
-        "text": "The jeans are sold in many colors."
+        "text": "The brand's most loyal customers were already buying several pairs a year before the change."
       },
       {
         "key": "C",
@@ -1288,7 +1288,7 @@
       },
       {
         "key": "E",
-        "text": "The brand has been in business for decades."
+        "text": "The brand raised the price of its jeans when it introduced the more durable version."
       }
     ],
     "correctAnswer": {
@@ -1297,9 +1297,9 @@
     },
     "distractorRationale": {
       "A": "Slightly higher manufacturing cost would, if anything, squeeze revenue, not explain why revenue rose; it deepens the puzzle.",
-      "B": "Selling jeans in many colors is a constant detail that does not explain why revenue rose after the durability change.",
+      "B": "That buying pattern predates the durability change, so it is a constant detail that does not explain why revenue rose afterward.",
       "C": "Also selling jackets says nothing about why jeans revenue specifically increased.",
-      "E": "Decades in business is background that does not resolve why longer-lasting jeans brought in more revenue; the influx of premium-paying new buyers does."
+      "E": "A price increase alone does not establish that revenue rose, since fewer repeat purchases from longer-lasting jeans could still have offset it; the influx of premium-paying new buyers is what closes that gap."
     },
     "explanation": "Even if longer-lasting jeans are replaced less often, a wave of new buyers paying higher prices for the more durable product can raise total jeans revenue, reconciling longer-lasting jeans with rising revenue.",
     "estimatedTimeSeconds": 105
@@ -1325,7 +1325,7 @@
       },
       {
         "key": "C",
-        "text": "The revenue from the fee is used to maintain roads."
+        "text": "The city had already increased its road maintenance budget in the years before the fee began."
       },
       {
         "key": "D",
@@ -1343,7 +1343,7 @@
     "distractorRationale": {
       "A": "The fee applying only on weekdays does not explain why total time in traffic rose; it leaves the increase unaccounted for.",
       "B": "Drivers switching to transit would reduce driving and delay, deepening the puzzle rather than explaining the rise.",
-      "C": "How fee revenue is spent does not bear on why total time stuck in traffic increased.",
+      "C": "An earlier budget increase predates the fee and does not explain why total time stuck in traffic rose after the fee began.",
       "D": "The core containing many offices is background that does not explain the rise; the explanation is rerouting that congests already-busy surrounding streets."
     },
     "explanation": "If drivers reroute around the core onto already-busy surrounding streets, congestion and delay there can grow enough to raise the city's total time in traffic even as traffic within the core falls, resolving the discrepancy.",

@@ -87,14 +87,14 @@
       { "key": "B", "text": "The ferns in the greenhouse will not bloom." },
       { "key": "C", "text": "Any greenhouse plant that receives direct sunlight will bloom." },
       { "key": "D", "text": "The ferns receive less sunlight than the other plants in the greenhouse." },
-      { "key": "E", "text": "No plant outside the greenhouse requires direct sunlight in order to bloom." }
+      { "key": "E", "text": "The ferns will not survive in the greenhouse without direct sunlight." }
     ],
     "correctAnswer": { "format": "single", "value": "B" },
     "distractorRationale": {
       "A": "We are told nothing about whether the other plants receive sunlight, so we cannot conclude they will bloom; sunlight is necessary but we lack evidence it is met for them. The only forced conclusion is (B), that the sunless ferns cannot bloom.",
       "C": "This treats sunlight as sufficient for blooming, but the passage states only that it is necessary, so a sunlit plant is not guaranteed to bloom. The valid inference is (B).",
       "D": "Comparing the ferns' sunlight to the other plants' is unsupported, since we know the ferns get none but nothing about how much the others get. Only (B) must be true.",
-      "E": "This extends the rule to plants outside the greenhouse, which the statements never address. The statements support only (B), that the ferns will not bloom."
+      "E": "The statements establish only that the ferns lack the sunlight needed to bloom, not that sunlight is required for the plant to live; blooming and survival are different outcomes, and nothing said supports a claim about survival. Only (B), that the ferns will not bloom, is guaranteed."
     },
     "explanation": "Direct sunlight is **necessary** for any greenhouse plant to bloom. The ferns are greenhouse plants that get no direct sunlight, so the necessary condition is unmet and they cannot bloom—(B) must be true. (E) confuses necessary with sufficient; (A) and (C) make claims about other plants we can't support; (D) assumes sunlight is the only requirement.",
     "estimatedTimeSeconds": 90

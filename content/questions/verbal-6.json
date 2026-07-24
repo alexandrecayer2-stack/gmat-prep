@@ -343,7 +343,7 @@
    },
    {
     "key": "D",
-    "text": "Printed books will become impossible to produce in the near future."
+    "text": "If the publisher's revenue does not decline, the shift to e-books will increase its profits."
    },
    {
     "key": "E",
@@ -357,7 +357,7 @@
   "distractorRationale": {
    "B": "Future cost increases for e-books are not assumed; the plan relies on present cost savings and on revenue holding up.",
    "C": "Competitors' choices are irrelevant; the profit conclusion depends on the publisher's own revenue and costs, not on rivals.",
-   "D": "The plan does not require that printed books become impossible to produce—only that the shift remains profitable.",
+   "D": "This merely restates the argument's own conditional logic rather than supplying the missing assumption; negating it (revenue holds steady but profits still don't rise, say because transition costs elsewhere eat the savings) does not require the plan to fail, so it isn't something the argument actually depends on. The real gap is that revenue must not fall enough to offset the savings (choice A).",
    "E": "Reader convenience is not necessary to the argument; what matters is that revenue won't fall enough to erase the savings."
   },
   "explanation": "Profit depends on revenue as well as cost. The plan assumes that abandoning print won't drive away enough buyers to wipe out the cost savings (A). The other statements are unnecessary to the profit conclusion.",
@@ -753,7 +753,7 @@
    },
    {
     "key": "C",
-    "text": "the premium software will be updated again in the future"
+    "text": "some salespeople would need weeks of training to use the premium software effectively"
    },
    {
     "key": "D",
@@ -771,7 +771,7 @@
   "distractorRationale": {
    "A": "Cost is a budget concern, not a flaw in the logic; even if the premium software were cheap, the inference that it causes high productivity would remain unsupported.",
    "B": "Some salespeople preferring the standard version does not address whether the software actually drives the top performers' results.",
-   "C": "Future updates to the software are irrelevant to whether the software is what makes top performers productive.",
+   "C": "A training period would only delay the rollout's benefits; it doesn't show that the software itself drives top performers' results. The flaw is assuming causation from a group difference, not a temporary learning curve (D).",
    "E": "Variation in customer response does not pinpoint the flaw, which is assuming the software, rather than skill or experience, causes top performance."
   },
   "explanation": "The manager assumes the premium software is what makes the top performers productive. If their productivity comes from other factors—skill, experience, territory (D)—giving everyone the software won't replicate their results. That overlooked possibility is the flaw.",
@@ -795,7 +795,7 @@
    },
    {
     "key": "B",
-    "text": "It is an express train that makes no stops."
+    "text": "It is an express train that skips every local stop on the line."
    },
    {
     "key": "C",
@@ -815,7 +815,7 @@
    "value": "A"
   },
   "distractorRationale": {
-   "B": "Nothing establishes that the 5:15 is an express making no stops; we can only conclude it is not local and therefore skips Lindenville.",
+   "B": "The passage never establishes an 'express' category or that non-local trains bypass every local stop; the only conclusion we can draw with certainty is that it does not stop at Lindenville (A).",
    "C": "This contradicts the deduction: since the 5:15 is not local, it cannot stop at Lindenville, which only local trains do.",
    "D": "The premises don't say the 5:15 isn't on this line—only that it isn't a local train; a non-local train on this line still wouldn't stop at Lindenville.",
    "E": "We know the 5:15 does not stop at Oakdale, so claiming it does is false; the valid conclusion is that it doesn't stop at Lindenville."

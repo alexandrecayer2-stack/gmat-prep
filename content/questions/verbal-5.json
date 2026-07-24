@@ -361,18 +361,18 @@
     "stem": "The administrators' prediction depends on which of the following assumptions?",
     "passageOrStimulus": "A school will require every student to take a daily 20-minute in-class reading period. Administrators predict that students' reading test scores will rise as a result.",
     "choices": [
-      { "key": "A", "text": "Students currently spend no time reading at all." },
+      { "key": "A", "text": "In-class reading time will be exactly as effective at building reading skill as the reading students already do on their own." },
       { "key": "B", "text": "The teachers support adding the reading period." },
       { "key": "C", "text": "The reading period will not merely replace time students already spent reading on their own." },
-      { "key": "D", "text": "Reading scores are the most important measure of a student's success." },
-      { "key": "E", "text": "Every student enjoys reading." }
+      { "key": "D", "text": "Improving students' reading test scores is a worthwhile goal for the school to pursue." },
+      { "key": "E", "text": "Enjoying the assigned reading is necessary for a student's reading skill to improve." }
     ],
     "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
-      "A": "Too strong: the prediction does not require that students currently read nothing, only that the new period add reading. The needed assumption is that it not merely replace reading students already did (C).",
+      "A": "This claims equal effectiveness between the two kinds of reading, but the prediction doesn't require that—scores could still rise even if in-class reading is somewhat less or more effective, as long as it adds net new reading time. The needed assumption is only that the period not simply replace reading students already did (C).",
       "B": "Teacher support is irrelevant to whether scores will rise. The prediction depends on the new period adding net reading time (C).",
-      "D": "Whether reading scores are the most important measure does not bear on whether they will rise. The required assumption is (C).",
-      "E": "Enjoyment is not necessary for scores to improve. The prediction assumes the mandated period adds to, rather than displaces, existing reading (C)."
+      "D": "Whether raising scores is a worthwhile goal is a value judgment with no bearing on whether the prediction that scores will actually rise is true. The prediction depends instead on the new period adding net reading time (C).",
+      "E": "This ties improvement to enjoyment, but the prediction doesn't depend on that—students could read more and improve regardless of enjoyment. The prediction assumes the mandated period adds to, rather than displaces, existing reading (C)."
     },
     "explanation": "Negate (C): if the mandated period only displaces reading students already did, total reading does not rise and scores need not improve, so the prediction collapses. (A) is too strong; (B), (D), (E) are irrelevant to the score prediction.",
     "estimatedTimeSeconds": 105
@@ -406,14 +406,14 @@
       { "key": "A", "text": "No senior engineer works in the marketing department." },
       { "key": "B", "text": "Anyone in the firm who lacks a graduate degree is in the marketing department." },
       { "key": "C", "text": "Every employee with a graduate degree is one of the firm's senior engineers." },
-      { "key": "D", "text": "At least one senior engineer holds a position in the marketing department." },
+      { "key": "D", "text": "At least one graduate-degree holder at the firm is not one of the senior engineers." },
       { "key": "E", "text": "No senior engineer lacks a graduate degree, so none can be promoted from marketing." }
     ],
     "correctAnswer": { "format": "single", "value": "A" },
     "distractorRationale": {
       "B": "This is the converse and does not follow: people without a graduate degree could be elsewhere in the firm, not necessarily marketing. What must be true is that no senior engineer is in marketing (A).",
       "C": "Reverses the logic: senior engineers all have degrees, but others may hold degrees too, so not every degree-holder is a senior engineer. The valid inference is (A).",
-      "D": "Contradicts the premises: since marketing has no graduate degrees and all senior engineers do, none can be in marketing. The answer is (A).",
+      "D": "This existential claim is never established by the premises—it's possible that the firm's senior engineers are its only graduate-degree holders, so this doesn't have to be true. What must follow is simply that no senior engineer works in marketing (A).",
       "E": "Adds an unsupported claim about promotion that the premises do not establish. What must follow is simply that no senior engineer works in marketing (A)."
     },
     "explanation": "Senior engineers all hold graduate degrees; no one in marketing does. So a senior engineer cannot be in marketing—(A). (B) is the converse; (C) and (D) contradict the premises; (E) is unsupported.",
@@ -468,7 +468,7 @@
     "choices": [
       { "key": "A", "text": "It presumes, without justification, that no readers who drink herbal tea also use other stress-reduction methods." },
       { "key": "B", "text": "It takes for granted that the readers surveyed accurately reported their own stress levels." },
-      { "key": "C", "text": "It concludes that herbal tea raises stress when the evidence concerns only the readers who avoid it." },
+      { "key": "C", "text": "It fails to consider whether the survey respondents were representative of the blog's readership as a whole." },
       { "key": "D", "text": "It draws a causal, general conclusion from a correlation found among a self-selected group of readers." },
       { "key": "E", "text": "It relies on a sample of readers who were already more health-conscious than the general population." }
     ],
@@ -476,7 +476,7 @@
     "distractorRationale": {
       "A": "This is a minor, unstated concern; the central flaw is the leap from correlation to a general causal claim, not an assumption about other methods. The main vulnerability is (D).",
       "B": "Self-report accuracy is a secondary worry, not the core error. The argument's main flaw is inferring causation and generalizing from a correlation in a self-selected group (D).",
-      "C": "Misstates the conclusion: the argument claims tea reduces stress, not that it raises stress. The real flaw is the correlation-to-causation generalization (D).",
+      "C": "This raises a narrower sampling concern within the survey itself, but the argument's central weakness is generalizing a correlation found in a self-selected group of readers into a causal claim about people in general—the flaw the correct answer identifies.",
       "E": "Health-consciousness of readers is one facet, but the central flaw is drawing a causal, general conclusion from a correlation in a self-selected readership (D)."
     },
     "explanation": "The argument leaps from a correlation in a self-selected readership to a causal claim about people in general—(D), a correlation-causation plus generalization flaw. The others are minor or irrelevant.",

@@ -150,7 +150,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "The hybrid engines reduced the fleet's maintenance needs over time."
+        "text": "The increase in maintenance costs was larger than the savings from reduced fuel use."
       },
       {
         "key": "B",
@@ -174,7 +174,7 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "The passage says maintenance costs rose, not fell, so claiming the engines reduced maintenance needs contradicts the text.",
+      "A": "The passage never gives figures comparing the size of the maintenance increase to the fuel savings, so asserting that one outweighs the other goes beyond what is stated; only the hedged 'may offset some' claim in B is safely supported.",
       "C": "The passage gives no figures comparing total fuel savings to the maintenance increase, so concluding total cost fell overall goes beyond what is supported; only the partial-offset statement is safe.",
       "D": "Nothing in the passage says the new training must be repeated annually; this invents a detail.",
       "E": "The passage never compares the 18% drop to previous efficiency gains, so this is unsupported."
@@ -299,7 +299,7 @@
       },
       {
         "key": "C",
-        "text": "It assumes that what worked for this company will work for every company."
+        "text": "It assumes that the same campaign strategy would work equally well for other companies."
       },
       {
         "key": "D",
@@ -316,7 +316,7 @@
     },
     "distractorRationale": {
       "B": "The argument does not address the size of the increase; its error is inferring cause from mere sequence, not dismissing a small effect.",
-      "C": "No generalization to other companies is made; the flaw is the causal leap within this single case.",
+      "C": "The argument only draws a causal conclusion about this one company's own profit change; it never claims or needs anything about how the strategy would perform elsewhere. The flaw actually committed is treating the post-campaign profit increase as proof the campaign caused it, i.e., correlation versus causation (A).",
       "D": "The argument never claims the campaign was cheap, so misreading profit as proof of low cost is not the flaw.",
       "E": "Nothing turns on a missing definition of success; the clear flaw is treating after-the-campaign profit as caused by the campaign, i.e., correlation versus causation."
     },
@@ -526,7 +526,7 @@
     "choices": [
       {
         "key": "A",
-        "text": "Tutoring caused every improvement in math scores."
+        "text": "Attending at least four tutoring sessions caused the students' math scores to improve."
       },
       {
         "key": "B",
@@ -534,15 +534,15 @@
       },
       {
         "key": "C",
-        "text": "Students who attended fewer than four sessions never improved."
+        "text": "Students who attended fewer than four sessions showed no meaningful improvement in their math scores."
       },
       {
         "key": "D",
-        "text": "The district should eliminate all tutoring."
+        "text": "Most students in the district attend after-school tutoring."
       },
       {
         "key": "E",
-        "text": "The students who attended four sessions had the same scores as others."
+        "text": "The gap in improvement between the two groups was due to differences in the students' starting math ability rather than the number of sessions attended."
       }
     ],
     "correctAnswer": {
@@ -550,10 +550,10 @@
       "value": "B"
     },
     "distractorRationale": {
-      "A": "The data support a comparison between groups, not the sweeping claim that tutoring caused every improvement.",
-      "C": "Saying lower-attendance students never improved overstates the data, which only say they improved less on average.",
-      "D": "Eliminating tutoring is a recommendation the report does not support; the findings, if anything, point the other way.",
-      "E": "Equal scores contradicts the report, which says four-session students improved more; the supported inference is the comparison in choice B."
+      "A": "The data show only that attendance and improvement are correlated across the two groups; nothing rules out some other factor linked to attendance as the real cause, so asserting tutoring itself caused the gains claims more than the passage supports. The safely supported claim is the comparison in B.",
+      "C": "The passage says this group improved less than the four-session group, not that they failed to improve at all; claiming no meaningful improvement goes beyond what is stated. The supported comparison is in B.",
+      "D": "The passage describes only the students already enrolled in tutoring, not what share of the whole student body attends; assuming most district students attend the program reads in a fact the passage never gives. The supported claim is the comparison in B.",
+      "E": "The passage gives no information about students' starting ability levels, so attributing the gap to that rather than to attendance is an unsupported alternative explanation. The comparison that is actually supported is in B."
     },
     "explanation": "The report supports a comparison: students with at least four sessions improved more than those with fewer sessions. It does not prove causation for every improvement, but it does support the comparison in choice B.",
     "estimatedTimeSeconds": 110,
@@ -726,7 +726,7 @@
       },
       {
         "key": "D",
-        "text": "It draws a conclusion from a clearly random sample."
+        "text": "It generalizes from this one class's experience to how the app affects student performance in general."
       },
       {
         "key": "E",
@@ -740,7 +740,7 @@
     "distractorRationale": {
       "A": "The argument makes no claim about every score needing to rise; its flaw is ignoring other causes of the higher average.",
       "C": "No analogy is used, so an overly broad analogy is not the flaw.",
-      "D": "There is no appeal to a random sample; the issue is overlooking alternative explanations for the increase.",
+      "D": "The argument only claims something about this single class; it never extends the claim to students or classes in general, so overgeneralization isn't demonstrated. The actual flaw is ignoring other possible causes of this class's rise (B).",
       "E": "The argument does not confuse sufficient and necessary conditions; it simply assumes the app caused the rise while ignoring other possible causes."
     },
     "explanation": "The score increase could have been caused by many factors besides the app, such as easier material or more study time. Ignoring those alternatives is the flaw.",

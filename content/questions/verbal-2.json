@@ -15,14 +15,14 @@
       { "key": "A", "text": "The sanitation department will collect at least as much trash next year as it does this year." },
       { "key": "B", "text": "The lower fuel and maintenance costs of the electric trucks will not be fully offset by other operating expenses associated with using those trucks." },
       { "key": "C", "text": "Electric garbage trucks can carry more trash per trip than gasoline garbage trucks can." },
-      { "key": "D", "text": "No neighboring town currently uses electric trucks for garbage collection." },
+      { "key": "D", "text": "Electric garbage trucks need less frequent engine servicing than gasoline trucks do." },
       { "key": "E", "text": "The purchase price of an electric garbage truck is lower than the purchase price of a gasoline garbage truck." }
     ],
     "correctAnswer": { "format": "single", "value": "B" },
     "distractorRationale": {
       "A": "Workload could affect costs, but the argument does not require trash volume to stay the same or increase.",
       "C": "Greater capacity might further reduce costs, but the argument's stated basis is fuel and maintenance savings, not carrying capacity.",
-      "D": "Neighboring towns are irrelevant to whether Lydon's own fleet operating costs will decline.",
+      "D": "This restates a fact the argument already gives rather than an assumption it depends on, and it does not address whether other costs of using the trucks could offset those savings, as B does.",
       "E": "This is tempting because it concerns cost, but the conclusion is about operating costs, not purchase prices."
     },
     "explanation": "The argument compares fuel and maintenance savings with total fleet operating costs. The flaw is an incomplete cost comparison: other operating expenses for electric trucks could offset the savings. Choice B is necessary because, if those other operating expenses fully offset the fuel and maintenance savings, the conclusion would not follow.",
@@ -134,14 +134,14 @@
     "choices": [
       { "key": "A", "text": "The digital signs were most frequently checked by drivers entering downtown during the morning rush hour." },
       { "key": "B", "text": "After the signs were installed, many drivers converged on the same garages showing a small number of open spaces, creating queues that often lasted until those spaces were gone." },
-      { "key": "C", "text": "Several private garages downtown installed brighter lighting during the same year." },
+      { "key": "C", "text": "Occupancy at the downtown garages has stayed about the same as it was before the signs were installed." },
       { "key": "D", "text": "Most drivers surveyed said the new signs were easier to read than the old static maps of downtown garages." },
       { "key": "E", "text": "The hourly fee at one downtown garage was lower than fees at most other garages both before and after the signs were installed." }
     ],
     "correctAnswer": { "format": "single", "value": "B" },
     "distractorRationale": {
       "A": "Frequent use of the signs shows that drivers noticed them, but it does not explain why search times increased.",
-      "C": "Garage lighting is not connected to the amount of time spent looking for parking.",
+      "C": "Occupancy holding steady is a constant fact that does not by itself explain why average search times specifically rose after the signs went in.",
       "D": "Easier-to-read signs would more naturally predict shorter search times, not longer ones.",
       "E": "A fee difference that existed both before and after the signs were installed does not explain the new increase in average search time."
     },
@@ -192,7 +192,7 @@
     "stem": "Which of the following, if true, most strengthens the developer's conclusion?",
     "passageOrStimulus": "A game developer added a short tutorial before the first level of a mobile puzzle game. In the first month after the change, a larger percentage of new players completed level 5. The developer concludes that the tutorial improved player retention.",
     "choices": [
-      { "key": "A", "text": "The tutorial version of the game had a slightly larger download size than the earlier version." },
+      { "key": "A", "text": "The percentage of new players completing level 5 in the tutorial month was the highest the developer had ever recorded for that milestone." },
       { "key": "B", "text": "Players who saw the tutorial spent less time on level 1 than players who did not see it." },
       { "key": "C", "text": "Players in the tutorial month had about the same prior gaming experience as players in the previous month, and the only intentional design change was the tutorial." },
       { "key": "D", "text": "The game offered a new cosmetic prize in the month after the tutorial was added." },
@@ -200,7 +200,7 @@
     ],
     "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
-      "A": "Could slightly affect downloads, but not the retention claim.",
+      "A": "A record-high completion rate shows a large effect size, but size alone doesn't establish that the tutorial specifically caused it—other explanations could still account for the record. The stronger support comes from ruling out other causes, as the correct answer does.",
       "B": "Shows faster early play, not necessarily better retention.",
       "D": "Introduces a confounding change that would weaken, not strengthen.",
       "E": "Does not show whether the tutorial itself caused higher completion."
@@ -226,14 +226,14 @@
       { "key": "B", "text": "The complex has recently added more video cameras in the lobby." },
       { "key": "C", "text": "Most package thefts at the complex occur after packages are removed from lockers and left outside apartment doors." },
       { "key": "D", "text": "Residents who receive many packages tend to be home during the day." },
-      { "key": "E", "text": "The lockers are made of metal and are difficult to move." }
+      { "key": "E", "text": "Several residents have complained that the new lockers are less convenient to use than simply carrying packages up to their apartments." }
     ],
     "correctAnswer": { "format": "single", "value": "C" },
     "distractorRationale": {
       "A": "Supports the idea that the lockers are secure.",
       "B": "Could reduce theft independently, but does not attack the locker argument as directly.",
       "D": "Irrelevant to whether lockers reduce theft.",
-      "E": "Describes durability, which is not the weak point in the reasoning."
+      "E": "Convenience complaints are a real concern about the plan, but they say nothing about whether theft will actually decline, since they don't address where or how packages get stolen. The argument is weakened only by showing the theft problem persists after pickup, as the correct answer does."
     },
     "explanation": "The argument assumes lockers will stop theft by removing packages from the lobby. Choice C shows that theft mainly happens later, after packages leave the lockers, so the lockers would not address the real source of the problem. That directly weakens the reasoning.",
     "estimatedTimeSeconds": 90,
@@ -254,16 +254,16 @@
     "choices": [
       { "key": "A", "text": "It treats a short-term survey as though it proved a long-term result." },
       { "key": "B", "text": "It assumes, without support, that people who chose annual memberships may already have been more committed to exercise than people who chose monthly memberships." },
-      { "key": "C", "text": "It ignores the fact that all gym members eventually stop exercising." },
+      { "key": "C", "text": "It draws a general conclusion about exercise commitment from a survey of members at a single gym." },
       { "key": "D", "text": "It relies on attendance data that could not have been measured accurately." },
-      { "key": "E", "text": "It concludes that monthly memberships are more expensive than annual memberships." }
+      { "key": "E", "text": "It concludes that annual memberships cause members to exercise for the rest of their lives." }
     ],
     "correctAnswer": { "format": "single", "value": "B" },
     "distractorRationale": {
       "A": "The study is about three months later, but the flaw is not mainly about time span.",
-      "C": "Overstates the argument; the conclusion is not about all members stopping.",
+      "C": "This points to a possible sample-size limitation, but the argument's central weakness is failing to rule out that annual-membership buyers were already more committed before joining—the flaw the correct answer identifies.",
       "D": "No accuracy problem was stated; the issue is interpretation of the comparison.",
-      "E": "Pricing is irrelevant to the causal claim."
+      "E": "This overstates what the marketing team actually concluded—their claim is only about greater commitment during the surveyed months, not lifelong exercise. The real flaw is failing to rule out that annual-membership buyers were already more committed before joining, as the correct answer explains."
     },
     "explanation": "The team infers that annual memberships cause commitment, but the observed difference may simply reflect self-selection: people already more committed to exercise may be more likely to buy annual memberships. That is a correlation-versus-causation flaw.",
     "estimatedTimeSeconds": 120,
