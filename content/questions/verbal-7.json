@@ -297,11 +297,11 @@
       },
       {
         "key": "D",
-        "text": "It draws a conclusion about individuals from a comparison of group averages."
+        "text": "It treats a difference in average pay as evidence of a difference in productivity, without giving any reason to link the two."
       },
       {
         "key": "E",
-        "text": "It ignores all numerical evidence."
+        "text": "It fails to specify how the average salary figures were calculated at each company."
       }
     ],
     "correctAnswer": {
@@ -309,12 +309,12 @@
       "value": "D"
     },
     "distractorRationale": {
-      "A": "Necessary-versus-sufficient confusion is not present; no conditional is being misread. The actual error is inferring individual productivity from group averages (D).",
-      "B": "No authority is cited, so this misnames the flaw. The reasoning's real defect is moving from group averages to a claim about employees (D).",
-      "C": "The argument does not assume its conclusion in its premises; it draws an unsupported leap instead. That leap is from group averages to individuals (D).",
-      "E": "The argument actually uses numerical evidence (the averages); it does not ignore it. Its flaw is generalizing from those averages to individuals (D)."
+      "A": "Necessary-versus-sufficient confusion is not present; no conditional is being misread. The actual error is treating salary as evidence of productivity with no stated link between them (D).",
+      "B": "No authority is cited, so this misnames the flaw. The reasoning's real defect is inferring a productivity difference from a pay difference alone (D).",
+      "C": "The argument does not assume its conclusion in its premises; it draws an unsupported leap instead, from a pay difference to a productivity difference (D).",
+      "E": "How the averages were computed is a data-methodology detail, not a defect in the argument's inference; the reasoning flaw is assuming pay indicates productivity with no stated link (D)."
     },
-    "explanation": "The argument jumps from a difference in group averages to a claim about productivity of employees. That is a flawed inference from group statistics to a conclusion about individuals. Choice D.",
+    "explanation": "The argument treats a pay difference as if it were evidence of a productivity difference, without giving any reason the two should track each other (pay could instead reflect industry, seniority, cost of living, and so on). Choice D.",
     "estimatedTimeSeconds": 70,
     "tags": [
       "flaw"
