@@ -171,3 +171,9 @@ Covers the grading/scoring core (`gradeAnswer`, `isAnswerComplete`, `emptySelect
 - ⏳ **Phase 7** — scale the question bank, tags, spaced repetition, import/export.
 
 Seed content is intentionally a small but complete slice (every section, type, and difficulty represented) so the app is usable immediately and the bank is easy to grow by editing JSON.
+
+## License
+
+Code and content (questions, explanations and lessons) are released under the [MIT License](LICENSE).
+
+GMAT is a trademark of the Graduate Management Admission Council (GMAC). This project is independent and is not affiliated with or endorsed by GMAC.
